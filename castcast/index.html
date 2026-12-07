@@ -251,7 +251,94 @@ footer a{color:#dbe5f2}
   body{padding-bottom:0}
   footer{padding-bottom:76px}
 }
-.reveal{opacity:1}
+/* ===== scroll reveal ===== */
+.js [data-r]{opacity:0;transform:translateY(32px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--rd,0s)}
+.js [data-r].is-in{opacity:1;transform:none}
+.js .split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.js .split .w>i{display:inline-block;font-style:inherit;transform:translateY(105%);transition:transform 1s var(--ease);transition-delay:calc(var(--i)*55ms)}
+.js .split.is-in .w>i{transform:none}
+.svc__ico path{stroke-dasharray:1;stroke-dashoffset:0}
+.js .svc[data-r] .svc__ico path{stroke-dashoffset:1;transition:stroke-dashoffset 1.4s var(--ease) .35s}
+.js .svc.is-in .svc__ico path{stroke-dashoffset:0}
+.svc__ico rect{transition:transform .4s var(--ease);transform-origin:center}
+.svc:hover .svc__ico rect{transform:rotate(-6deg) scale(1.04)}
+
+/* ===== marquee ===== */
+.marquee{overflow:hidden;padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
+.marquee__row{white-space:nowrap;font:400 clamp(56px,9vw,140px)/1.05 var(--f-d);letter-spacing:-.03em;will-change:transform}
+.marquee__row span{display:inline-block}
+.marquee__row--out{color:transparent;-webkit-text-stroke:1.2px var(--blue);font-style:italic}
+
+/* ===== pinned story ===== */
+.story{position:relative;height:420vh;background:#0e1a2b;color:#f4f0e8}
+.story__pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden;padding-top:76px}
+.story__grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center;width:100%}
+.story .label{color:#9cc0ea;margin-bottom:18px}
+.story h2{font-size:clamp(30px,3.4vw,48px);margin-bottom:28px}
+.story__bar{height:2px;background:#26374e;margin-bottom:8px;border-radius:2px;overflow:hidden}
+.story__bar i{display:block;height:100%;width:100%;background:#7fa9dc;transform-origin:left;transform:scaleX(0)}
+.story__steps{list-style:none;margin:0;padding:0}
+.story__steps li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid #22324a;opacity:.38;transition:opacity .5s var(--ease)}
+.story__steps li.is-on{opacity:1}
+.story__steps .step__n{font:300 30px/1 var(--f-d);color:#7fa9dc}
+.story__steps h3{font-size:21px;margin-bottom:4px}
+.story__steps p{color:#b9bcc2;font-size:15.5px;max-height:0;overflow:hidden;transition:max-height .6s var(--ease)}
+.story__steps li.is-on p{max-height:120px}
+.story__sheet{background:#13243b;border:1px solid #26374e;border-radius:var(--r);overflow:hidden;aspect-ratio:640/520;width:100%}
+.story__sheet svg{width:100%;height:100%}
+.sd{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:var(--o,1)}
+.sd--ground{stroke:#7fa9dc;stroke-width:2}
+.sd--sketch{stroke:#e9d9b8;stroke-width:1.6;opacity:var(--sk,1);transition:opacity .6s}
+.sd--dim{stroke:#9cc0ea;stroke-width:1}
+.sd--plot{stroke:#9cc0ea;stroke-width:1;opacity:.5}
+.sd--wall{stroke:#ffffff;stroke-width:2.6}
+.sd--line{stroke:#d6e4f5;stroke-width:1.4}
+.sd--crane{stroke:#f2b84b;stroke-width:2}
+.st{font-family:var(--f-t);fill:#9cc0ea;opacity:var(--o2,0);transition:opacity .4s}
+.st--dim{font-size:12px;letter-spacing:.08em}
+.st--title{font:500 15px var(--f-d);fill:#f4f0e8;opacity:1}
+.story text[data-story-phase]{opacity:1;fill:#7fa9dc}
+.tb{fill:#0e1a2b;stroke:#26374e}
+.sf{opacity:var(--f,0);transition:opacity .5s}
+.sf--roof{fill:#004ea1}
+.sf--wall{fill:rgba(127,169,220,.22)}
+.stamp{opacity:0;transform:rotate(-8deg) scale(1.5);transform-origin:386px 114px;transform-box:view-box;transition:opacity .35s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+.stamp.is-on{opacity:1;transform:rotate(-8deg) scale(1)}
+.stamp rect{fill:none;stroke:#ef6b5b;stroke-width:2.4}
+.stamp text{font:700 13px var(--f-t);letter-spacing:.12em;fill:#ef6b5b;text-anchor:middle}
+.cert{opacity:0;transform:scale(.6);transform-origin:110px 110px;transform-box:view-box;transition:opacity .4s,transform .5s cubic-bezier(.3,1.6,.5,1)}
+.cert.is-on{opacity:1;transform:none}
+.cert circle{fill:#1f9d55}
+.cert path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:900px){
+  .story{height:400vh}
+  .story__pin{align-items:flex-start;padding-top:92px}
+  .story__grid{grid-template-columns:1fr;gap:18px}
+  .story__sheet{order:-1;max-height:38svh;aspect-ratio:auto;height:38svh}
+  .story h2{font-size:26px;margin-bottom:14px}
+  .story .label{margin-bottom:10px}
+  .story__steps li{display:none;padding:12px 0;border:0}
+  .story__steps li.is-on{display:grid}
+}
+@media (prefers-reduced-motion:reduce){.story{height:auto}.story__pin{position:relative;height:auto;padding:96px 0}.sd{--o:0!important}.sf{--f:1!important}.stamp,.cert{opacity:1;transform:none}.story__steps li{opacity:1;display:grid}.story__steps p{max-height:none}.marquee__row{transform:none!important}}
+
+/* ===== stats ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line)}
+.stat{padding:28px 24px 0 0}
+.stat b{display:block;font:300 clamp(48px,6vw,88px)/1 var(--f-d);letter-spacing:-.03em;color:var(--blue)}
+.stat span{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+@media (max-width:800px){.stats{grid-template-columns:1fr 1fr}}
+
+/* ===== hero crosshair ===== */
+.cross{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s}
+.sheet:hover .cross{opacity:1}
+.cross i{position:absolute;background:rgba(0,78,161,.45)}
+.cross .cx{top:0;bottom:0;width:1px;left:var(--x)}
+.cross .cy{left:0;right:0;height:1px;top:var(--y)}
+.cross b{position:absolute;left:calc(var(--x) + 10px);top:calc(var(--y) + 10px);font:600 11px var(--f-t);letter-spacing:.06em;color:var(--blue);background:#fff;border:1px solid var(--line);padding:3px 6px;border-radius:4px}
+@media (hover:none){.cross{display:none}}
+.sheet svg{transition:transform .2s linear}
+
 </style>
 </head>
 <body>
@@ -383,20 +470,65 @@ footer a{color:#dbe5f2}
     </div>
   </section>
 
-  <!-- PROCESS -->
-  <section class="sec band" id="proceso" aria-labelledby="proc-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="label">Cómo trabajamos</p>
-        <h2 id="proc-h">Cuatro pasos, sin sorpresas.</h2>
-        <p class="muted">Sabes en cada momento qué toca, cuánto cuesta y cuándo empieza la obra.</p>
+  <!-- MARQUEE -->
+  <section class="marquee" aria-label="Lo que hacemos" data-marquee>
+    <div class="marquee__row" data-dir="-1"><span>Proyecto · Licencia · Dirección de obra · Rehabilitación · Interiorismo · Proyecto · Licencia · Dirección de obra · Rehabilitación · Interiorismo ·</span></div>
+    <div class="marquee__row marquee__row--out" data-dir="1"><span>Toledo · Desde 1970 · Toda España · Toledo · Desde 1970 · Toda España · Toledo · Desde 1970 · Toda España ·</span></div>
+  </section>
+
+  <!-- PROCESS: pinned story, the house draws itself with the scroll -->
+  <section class="story" id="proceso" aria-labelledby="proc-h" data-story>
+    <div class="story__pin">
+      <div class="wrap story__grid">
+        <div class="story__text">
+          <p class="label">Cómo trabajamos</p>
+          <h2 id="proc-h">De la primera idea al certificado final.</h2>
+          <div class="story__bar" aria-hidden="true"><i data-story-bar></i></div>
+          <ol class="story__steps">
+            <li data-step="0" class="is-on"><span class="step__n">01</span><div><h3>Cita con el arquitecto</h3><p>En el estudio, por videollamada o en tu parcela. Nos cuentas la idea y el presupuesto que manejas.</p></div></li>
+            <li data-step="1"><span class="step__n">02</span><div><h3>Propuesta y honorarios</h3><p>Medimos, te enviamos por escrito qué incluye el trabajo, los plazos y el precio de nuestros honorarios.</p></div></li>
+            <li data-step="2"><span class="step__n">03</span><div><h3>Proyecto y licencia</h3><p>Dibujamos el proyecto contigo y lo tramitamos en el ayuntamiento hasta tener la licencia.</p></div></li>
+            <li data-step="3"><span class="step__n">04</span><div><h3>Dirección de obra</h3><p>Visitamos la obra, controlamos calidades y plazos y te entregamos el certificado final.</p></div></li>
+          </ol>
+        </div>
+        <div class="story__sheet" role="img" aria-label="Plano de una casa que se dibuja en cuatro fases: boceto, medidas, proyecto con licencia y obra terminada">
+          <svg viewBox="0 0 640 520" aria-hidden="true">
+            <defs><pattern id="g2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1e3a5f" stroke-width=".6"/></pattern></defs>
+            <rect width="640" height="520" fill="url(#g2)" opacity=".55"/>
+            <!-- phase 0: the sketch -->
+            <g data-ph="0">
+              <path class="sd sd--ground" pathLength="1" d="M20 430 H620"/>
+              <path class="sd sd--sketch" pathLength="1" d="M152 432 C150 380 154 300 151 262 L318 152 C380 190 440 232 492 262 C489 320 493 380 490 432"/>
+              <path class="sd sd--sketch" pathLength="1" d="M206 296 l44 2 l-1 38 l-44 -1 z M392 296 l44 1 l0 38 l-45 -1 z M298 432 l1 -58 l40 1 l0 57"/>
+              <circle class="sd sd--sketch" pathLength="1" cx="250" cy="96" r="22"/>
+            </g>
+            <!-- phase 1: measures -->
+            <g data-ph="1">
+              <path class="sd sd--dim" pathLength="1" d="M160 470 H480 M160 462 v16 M480 462 v16"/>
+              <path class="sd sd--dim" pathLength="1" d="M530 430 V160 M522 430 h16 M522 160 h16"/>
+              <path class="sd sd--plot" pathLength="1" d="M70 450 H590 V60 H70 Z"/>
+              <text class="st st--dim" x="300" y="496">12,40 m</text>
+              <text class="st st--dim" x="545" y="300">8,60 m</text>
+            </g>
+            <!-- phase 2: the project -->
+            <g data-ph="2">
+              <path class="sd sd--wall" pathLength="1" d="M160 430 V264 H480 V430"/>
+              <path class="sd sd--wall" pathLength="1" d="M140 272 L320 160 L500 272"/>
+              <path class="sd sd--line" pathLength="1" d="M160 344 H480 M160 352 H480"/>
+              <path class="sd sd--line" pathLength="1" d="M204 288 h52 v42 h-52 z M230 288 v42 M384 288 h52 v42 h-52 z M410 288 v42 M204 372 h52 v58 h-52 z M384 372 h52 v58 h-52 z M296 430 V368 H344 V430 M420 208 V172 H446 V224"/>
+              <g class="stamp" data-stamp><rect x="300" y="92" width="172" height="44" rx="6"/><text x="386" y="120">LICENCIA CONCEDIDA</text></g>
+            </g>
+            <!-- phase 3: the build -->
+            <g data-ph="3">
+              <path class="sf sf--roof" d="M140 272 L320 160 L500 272 Z"/>
+              <path class="sf sf--wall" d="M160 264 H480 V430 H160 Z"/>
+              <path class="sd sd--crane" pathLength="1" d="M586 430 V70 M540 70 H632 M586 70 L620 92 M620 92 V150 M612 150 h16 M576 430 h20 M586 100 l-12 -12 M586 130 l-12 -12 M586 160 l-12 -12"/>
+              <g class="cert" data-cert><circle cx="110" cy="110" r="34"/><path d="M94 110 l11 11 l22 -24"/></g>
+            </g>
+            <g transform="translate(24 24)"><rect width="196" height="46" rx="4" class="tb"/><text class="st st--title" x="12" y="20">Vivienda unifamiliar</text><text class="st st--dim" x="12" y="37" data-story-phase>FASE 1 · BOCETO</text></g>
+          </svg>
+        </div>
       </div>
-      <ol class="steps" style="list-style:none;margin:0;padding:0">
-        <li class="step"><span class="step__n">01</span><h3>Cita con el arquitecto</h3><p>En el estudio, por videollamada o en tu parcela. Nos cuentas la idea y el presupuesto que manejas.</p></li>
-        <li class="step"><span class="step__n">02</span><h3>Propuesta y honorarios</h3><p>Te enviamos por escrito qué incluye el trabajo, los plazos y el precio de nuestros honorarios.</p></li>
-        <li class="step"><span class="step__n">03</span><h3>Proyecto y licencia</h3><p>Dibujamos el proyecto contigo y lo tramitamos en el ayuntamiento hasta tener la licencia.</p></li>
-        <li class="step"><span class="step__n">04</span><h3>Dirección de obra</h3><p>Visitamos la obra, controlamos calidades y plazos y te entregamos el certificado final.</p></li>
-      </ol>
     </div>
   </section>
 
@@ -523,6 +655,12 @@ footer a{color:#dbe5f2}
         <div><dt>Además</dt><dd>Certificados energéticos y valoraciones</dd></div>
       </dl>
     </div>
+    <div class="wrap"><div class="stats">
+      <div class="stat"><b data-to="1970" data-from="1900">1970</b><span>Año de fundación</span></div>
+      <div class="stat"><b data-to="56">56</b><span>Años de oficio en Toledo</span></div>
+      <div class="stat"><b data-to="5">5</b><span>Tipos de obra</span></div>
+      <div class="stat"><b data-to="3">3</b><span>Formas de reunirnos contigo</span></div>
+    </div></div>
   </section>
 
   <!-- FAQ -->
@@ -638,6 +776,51 @@ footer a{color:#dbe5f2}
     const x=f.querySelector('#q-msg').value.trim();if(x)msg+=` Más detalles: ${x}`;
     open(wa(msg),'_blank','noopener');document.getElementById('q-ok').classList.add('is-on');
   });
+  // ===== motion layer =====
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!RM){
+    document.documentElement.classList.add('js');
+    // word split for section titles
+    document.querySelectorAll('.sec-head h2, .studio blockquote, .contact h2').forEach(h=>{
+      let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(t);return}const w=document.createElement('span');w.className='w';const k=document.createElement('i');k.style.setProperty('--i',i++);k.textContent=t;w.append(k);f.append(w)});c.replaceWith(f)}else if(c.nodeType===1)walk(c)})};
+      walk(h);h.classList.add('split');h.setAttribute('data-r','');h.style.opacity=1;h.style.transform='none';
+    });
+    document.querySelectorAll('.sec-head .label,.sec-head p,.svc,.panel,.faq__item,.studio__meta div,.contact__grid>div,.stat,.btn-row').forEach((e,k)=>{if(!e.closest('.hero'))e.setAttribute('data-r','')});
+    document.querySelectorAll('.services .svc').forEach((e,k)=>e.style.setProperty('--rd',(k%3)*.1+'s'));
+    document.querySelectorAll('.faq__item').forEach((e,k)=>e.style.setProperty('--rd',(k%2)*.1+'s'));
+    document.querySelectorAll('.stat').forEach((e,k)=>e.style.setProperty('--rd',k*.1+'s'));
+    document.querySelectorAll('.svc__ico path').forEach(p=>p.setAttribute('pathLength','1'));
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);if(e.target.matches('.stat'))count(e.target.querySelector('b'))}}),{rootMargin:'0px 0px -12% 0px'});
+    document.querySelectorAll('[data-r]').forEach(e=>io.observe(e));
+  }
+  function count(b){const to=+b.dataset.to,pre=b.dataset.pre||'',t0=performance.now(),dur=1600,from=+(b.dataset.from||0);const f=t=>{const k=Math.min(1,(t-t0)/dur),v=Math.round(from+(to-from)*(1-Math.pow(1-k,3)));b.textContent=pre+v;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+  // hero crosshair
+  const sh=document.querySelector('.hero .sheet');
+  if(sh&&matchMedia('(hover:hover)').matches){const c=document.createElement('div');c.className='cross';c.innerHTML='<i class="cx"></i><i class="cy"></i><b></b>';sh.append(c);const lb=c.querySelector('b');
+    sh.addEventListener('mousemove',e=>{const r=sh.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty('--x',x+'px');c.style.setProperty('--y',y+'px');lb.textContent=`X ${(x/r.width*54).toFixed(1)} m · Y ${((1-y/r.height)*46).toFixed(1)} m`;
+      if(!RM)sh.querySelector('svg').style.transform=`translate(${(x/r.width-.5)*-10}px,${(y/r.height-.5)*-8}px) scale(1.03)`});
+    sh.addEventListener('mouseleave',()=>{sh.querySelector('svg').style.transform=''});}
+
+  // marquee + story, scroll-linked
+  const mq=document.querySelector('[data-marquee]'),rows=mq?[...mq.querySelectorAll('.marquee__row')]:[];
+  const st=document.querySelector('[data-story]');
+  const steps=st?[...st.querySelectorAll('[data-step]')]:[],sbar=st&&st.querySelector("[data-story-bar]"),phl=st&&st.querySelector('[data-story-phase]');
+  const PH=['FASE 1 · BOCETO','FASE 2 · MEDIDAS','FASE 3 · PROYECTO','FASE 4 · OBRA'];
+  const groups=st?[...st.querySelectorAll('[data-ph]')].map(g=>({sd:[...g.querySelectorAll('.sd')],st:[...g.querySelectorAll('.st')],sf:[...g.querySelectorAll('.sf')]})):[];
+  const stamp=st&&st.querySelector('[data-stamp]'),cert=st&&st.querySelector('[data-cert]'),sketch=st?[...st.querySelectorAll('.sd--sketch')]:[];
+  const cl=v=>Math.max(0,Math.min(1,v));
+  let last=-1;
+  const frame=()=>{
+    if(mq){const r=mq.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const k=(innerHeight-r.top)/(innerHeight+r.height);rows.forEach(rw=>{const d=+rw.dataset.dir;rw.style.transform=`translateX(${d<0?-k*40:-40+k*40}%)`})}}
+    if(st){const r=st.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight));if(Math.abs(p-last)>.0005){last=p;
+      const pp=p*4;
+      groups.forEach((g,i)=>{const lp=cl((pp-i)/.75);const n=g.sd.length;g.sd.forEach((s,j)=>{const a=j/n*.5;s.style.setProperty('--o',1-cl((lp-a)/(1-a)))});g.st.forEach(t=>t.style.setProperty('--o2',lp>.6?1:0));g.sf.forEach(f=>f.style.setProperty('--f',lp))});
+      sketch.forEach(s=>s.style.setProperty('--sk',pp>2.3?.25:1));
+      stamp.classList.toggle('is-on',pp>2.75);cert.classList.toggle('is-on',pp>3.7);
+      const a=Math.min(3,Math.floor(pp));steps.forEach((s,i)=>s.classList.toggle('is-on',i===a));phl.textContent=PH[a];sbar.style.transform=`scaleX(${p})`}}
+    requestAnimationFrame(frame)};
+  if(!RM)requestAnimationFrame(frame);
 })();
 </script>
 </body>

@@ -885,7 +885,7 @@ $$('.rv').forEach(el=>io.observe(el));
 const layers=$$('[data-l]'),cap=$('#build-cap');
 const setBuild=n=>{layers.forEach(l=>l.classList.toggle('on',+l.dataset.l<=n));$$('.step').forEach(s=>s.classList.toggle('on',+s.dataset.s===n));cap.textContent=`Gremio ${n} de 7`};
 if(RM){layers.forEach(l=>l.classList.add('on'));$$('.step').forEach(s=>s.classList.add('on'))}
-else{const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setBuild(+e.target.dataset.s)}),{rootMargin:'-45% 0px -45% 0px'});$$('.step').forEach(s=>so.observe(s));setBuild(1)}
+else{const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setBuild(+e.target.dataset.s)}),{rootMargin:matchMedia('(max-width:900px)').matches?'-62% 0px -22% 0px':'-45% 0px -45% 0px'});$$('.step').forEach(s=>so.observe(s));setBuild(1)}
 
 /* helpers */
 const wa=t=>window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank','noopener');

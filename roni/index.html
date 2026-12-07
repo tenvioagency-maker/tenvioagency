@@ -189,8 +189,9 @@ p{margin:0 0 14px}
 .filters button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--ink)}
 .gal{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
 .pj{margin:0;position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:var(--ink3);grid-column:span 4;grid-row:span 2;border:0;padding:0;color:#fff;text-align:left;font:inherit;transition:opacity .4s,transform .4s var(--ease)}
-.pj.big{grid-column:span 8;grid-row:span 3}
-.pj.tall{grid-row:span 3}
+.pj.big{grid-column:span 8;grid-row:span 4}
+.pj.tall{grid-row:span 4}
+.pj.wide{grid-column:span 8}
 .pj img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s}
 .pj:hover img{transform:scale(1.06)}
 .pj:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,22,23,.9) 0%,rgba(20,22,23,0) 55%);pointer-events:none}
@@ -359,7 +360,7 @@ a.ci:hover{border-color:var(--y);transform:translateY(-3px)}
   .step{min-height:48svh}
   .gal{grid-template-columns:1fr 1fr;grid-auto-rows:120px;gap:10px}
   .pj,.pj.tall{grid-column:span 1;grid-row:span 2}
-  .pj.big{grid-column:span 2;grid-row:span 2}
+  .pj.big,.pj.wide{grid-column:span 2;grid-row:span 2}
   .pj figcaption{left:12px;right:12px;bottom:12px}
   .pj figcaption b{font-size:15px}.pj figcaption span{display:none}
   .times-band{grid-template-columns:minmax(0,1fr)}
@@ -848,14 +849,14 @@ const P=[
  {f:'Pladur-en-local-comercial.jpeg',t:'Pladur en local comercial',z:'Techos y tabiques',c:'loc',k:'Local'},
  {f:'Nuevos-suelos-y-pintura.jpeg',t:'Nuevos suelos y pintura',z:'Escalera y acabados',c:'viv',k:'Vivienda'},
  {f:'Eliminamos-filtraciones.jpg',t:'Terraza sin filtraciones',z:'Impermeabilización',c:'ext',k:'Terraza'},
- {f:'tecnicas-avanzadas-que-aumentan-la-resistencia-y-la-vida-util-del-suelo.jpg',t:'Alicatado con técnicas que alargan su vida útil',z:'Solados y alicatados',c:'viv',k:'Vivienda'}
+ {f:'tecnicas-avanzadas-que-aumentan-la-resistencia-y-la-vida-util-del-suelo.jpg',t:'Alicatado con técnicas que alargan su vida útil',z:'Solados y alicatados',c:'viv',k:'Vivienda',s:'wide'}
 ];
 const gal=$('#gal');
 gal.innerHTML=P.map((p,i)=>`<figure class="pj rv ${p.s||''}" data-c="${p.c}" data-i="${i}" tabindex="0" role="button" aria-label="Ampliar: ${p.t}"><img src="${U+p.f}" alt="${p.t}, ${p.z}" loading="lazy"><figcaption><small>${p.k}</small><b>${p.t}</b><span>${p.z}</span></figcaption></figure>`).join('');
 $$('.filters button').forEach(b=>b.addEventListener('click',()=>{
   $$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   const f=b.dataset.f;
-  $$('.pj',gal).forEach(el=>{const show=f==='all'||el.dataset.c===f;el.classList.toggle('hidden',!show);el.classList.toggle('big',show&&f==='all'&&P[el.dataset.i].s==='big');el.classList.toggle('tall',show&&f==='all'&&P[el.dataset.i].s==='tall');if(show){el.classList.add('in')}});
+  $$('.pj',gal).forEach(el=>{const show=f==='all'||el.dataset.c===f;el.classList.toggle('hidden',!show);el.classList.toggle('big',show&&f==='all'&&P[el.dataset.i].s==='big');el.classList.toggle('tall',show&&f==='all'&&P[el.dataset.i].s==='tall');el.classList.toggle('wide',show&&f==='all'&&P[el.dataset.i].s==='wide');if(show){el.classList.add('in')}});
 }));
 const lb=$('#lb'),lbi=$('img',lb),lbc=$('figcaption',lb);let cur=0,lastFocus;
 const vis=()=>$$('.pj:not(.hidden)',gal).map(e=>+e.dataset.i);

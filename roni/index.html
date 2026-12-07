@@ -26,6 +26,7 @@
   --r:14px; --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--f);overflow-x:clip}
 img{display:block;max-width:100%}
@@ -266,7 +267,10 @@ legend{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:upperca
 .q-steps i.on{background:var(--y)}
 .q-page{display:none}
 .q-page.on{display:block;animation:fadeUp .45s var(--ease)}
-.q-nav{display:flex;gap:10px;margin-top:auto;padding-top:10px}
+.q-nav{display:flex;gap:10px;padding-top:10px}
+.q-trust{margin-top:auto;padding-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.q-trust div{background:var(--paper);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.35;color:var(--muted)}
+.q-trust b{display:block;color:var(--ink);font-size:17px;font-weight:850;font-stretch:85%;text-transform:uppercase}
 .q-nav .btn{flex:1}
 .q-nav .back{flex:0 0 auto;--bg:var(--paper);--fg:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
 .q-nav .back:hover{background:#fff;box-shadow:inset 0 0 0 1.5px var(--ink)}
@@ -718,6 +722,7 @@ a.ci:hover{border-color:var(--y);transform:translateY(-3px)}
           <div class="field"><label for="q-name">Nombre</label><input id="q-name" autocomplete="name"><span class="field__err" hidden>Escribe tu nombre.</span></div>
           <div class="field"><label for="q-msg">Cuéntanos algo más (opcional)</label><textarea id="q-msg" placeholder="Ej.: quiero cambiar la bañera por plato de ducha"></textarea></div>
         </div>
+        <div class="q-trust"><div><b>24 h</b>para responderte</div><div><b>Gratis</b>y sin compromiso</div><div><b>Garantía</b>por escrito</div></div>
         <div class="q-nav">
           <button class="btn back" type="button" id="q-back" hidden>Atrás</button>
           <button class="btn btn--dark" type="button" id="q-next">Siguiente</button>

@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reformas Roni · Reformas integrales y parciales en Toledo</title>
+<meta name="description" content="Reformas integrales y parciales en Toledo, Madrid y alrededores con equipo propio de todos los gremios. Presupuesto gratis, garantía por escrito y urgencias 24/7.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reformas Roni · Tu hogar, nuestro compromiso">
+<meta property="og:description" content="Reformas integrales y parciales en Toledo. Presupuesto gratis y sin compromiso.">
+<meta property="og:image" content="https://tenvioagency.es/roni/img/compartir.jpg">
+<meta name="theme-color" content="#141617">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141617; --ink2:#1d2023; --ink3:#2a2e32;
+  --paper:#f5f3ee; --white:#fff; --line:#e1ddd3; --muted:#5f6368; --muted-d:#a9adb2;
+  --y:#ffb600; --y-d:#e6a400; --y-l:#fff4d6;
+  --wa:#1fa855; --wa-d:#178a45;
+  --f:"Archivo",system-ui,-apple-system,sans-serif;
+  --wrap:1240px; --pad:clamp(20px,4vw,40px);
+  --r:14px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--f);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f);margin:0;line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5vw,60px);font-weight:850;font-stretch:88%;text-transform:uppercase}
+h3{font-size:21px;font-weight:750;letter-spacing:-.01em;line-height:1.15}
+p{margin:0 0 14px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.label{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.label:before{content:"";width:22px;height:4px;background:var(--y)}
+.dark .label{color:var(--muted-d)}
+.muted{color:var(--muted)}
+.dark{background:var(--ink);color:#fff}
+.dark .muted{color:var(--muted-d)}
+.sec{padding:clamp(80px,11vw,140px) 0}
+.sec-head{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:56px}
+.sec-head p{font-size:18.5px;max-width:52ch;margin:0}
+.hl{background:linear-gradient(transparent 62%,var(--y) 62%);padding:0 .08em}
+.dark .hl{background:none;color:var(--y)}
+
+/* buttons */
+.btn{--bg:var(--y);--fg:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;background:var(--bg);color:var(--fg);font:700 16px var(--f);text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),background .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{background:var(--y-d);transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(255,182,0,.7)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn--wa{--bg:var(--wa);--fg:#fff}.btn--wa:hover{background:var(--wa-d);box-shadow:0 10px 24px -10px rgba(31,168,85,.7)}
+.btn--ghost{--bg:transparent;--fg:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}.btn--ghost:hover{background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px #fff}
+.btn--dark{--bg:var(--ink);--fg:#fff}.btn--dark:hover{background:var(--ink3);box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px;border-radius:6px}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s,transform .35s var(--ease)}
+.top.solid{background:rgba(20,22,23,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top.hide{transform:translateY(-100%)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:78px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
+.mark{width:52px;height:24px;flex:none}
+.brand-txt{font-weight:900;font-stretch:85%;font-size:21px;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.brand-txt small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;color:var(--y);margin-top:4px;font-stretch:100%}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{white-space:nowrap;color:#fff;text-decoration:none;font-size:15px;font-weight:600;opacity:.82;transition:opacity .2s;position:relative}
+.nav a:hover{opacity:1}
+.nav a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover:after{transform:scaleX(1)}
+.top .tel{color:#fff;text-decoration:none;font-size:14px;line-height:1.2;text-align:right;flex:none}
+.top .tel small{display:block;color:var(--y);font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+.top .tel b{font-size:16px}
+.top .btn{min-height:46px;padding:0 20px;font-size:15px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:12px;border:0;background:rgba(255,255,255,.1);color:#fff;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:currentColor;margin:5px auto;transition:transform .3s,opacity .3s}
+.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-open .burger span:nth-child(2){opacity:0}
+.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{position:fixed;inset:78px 0 0;background:var(--ink);z-index:49;padding:28px var(--pad);display:flex;flex-direction:column;gap:6px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:.3s var(--ease)}
+.menu-open .mnav{transform:none;opacity:1;visibility:visible}
+.mnav a{color:#fff;text-decoration:none;font-size:30px;font-weight:850;font-stretch:85%;text-transform:uppercase;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mnav .btn{margin-top:22px;font-size:17px;text-transform:none;font-stretch:100%;border:0}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--ink);overflow:hidden;isolation:isolate}
+.hero__img{position:absolute;inset:0;z-index:-2}
+.hero__img img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:heroZoom 9s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,22,23,.92) 0%,rgba(20,22,23,.72) 45%,rgba(20,22,23,.25) 100%),linear-gradient(0deg,rgba(20,22,23,.9) 0%,transparent 45%)}
+.hero .wrap{width:100%;padding-top:140px;padding-bottom:clamp(40px,7vw,80px)}
+.hero__kick{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600;margin-bottom:26px}
+.hero__kick i{width:8px;height:8px;border-radius:50%;background:var(--y);box-shadow:0 0 0 4px rgba(255,182,0,.25);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,182,0,0)}}
+.hero h1{font-size:clamp(50px,8.2vw,128px);font-weight:900;font-stretch:78%;text-transform:uppercase;line-height:.92;letter-spacing:-.02em;max-width:14ch}
+.hero h1 .ln span{padding-bottom:.04em}
+.hero h1 .y{color:var(--y)}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln span{display:block;transform:translateY(105%);animation:up .9s var(--ease) forwards}
+.hero h1 .ln:nth-child(2) span{animation-delay:.12s}
+@keyframes up{to{transform:none}}
+.hero__sub{font-size:clamp(18px,1.6vw,21px);max-width:44ch;margin:26px 0 34px;color:rgba(255,255,255,.86)}
+.hero__cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero__facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(48px,7vw,84px);border-top:1px solid rgba(255,255,255,.18)}
+.hero__facts div{padding:20px 20px 0 0;font-size:14.5px;color:rgba(255,255,255,.75);line-height:1.4}
+.hero__facts b{display:block;color:#fff;font-size:clamp(22px,2.2vw,30px);font-weight:850;font-stretch:85%;text-transform:uppercase;margin-bottom:4px}
+.fade{opacity:0;transform:translateY(16px);animation:fadeUp .8s var(--ease) forwards}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+
+/* marquee */
+.marquee{background:var(--y);color:var(--ink);overflow:hidden;padding:20px 0;border-block:1px solid var(--ink)}
+.marquee__track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.marquee__track span{font-size:clamp(22px,2.6vw,34px);font-weight:900;font-stretch:80%;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:30px;padding-right:30px}
+.marquee__track span:after{content:"";width:14px;height:14px;background:var(--ink);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.about__imgs{position:relative;aspect-ratio:4/5}
+.about__imgs figure{margin:0;position:absolute;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.about__imgs figure img{width:100%;height:100%;object-fit:cover}
+.about__imgs .a1{inset:0 18% 22% 0}
+.about__imgs .a2{inset:46% 0 0 34%;border:8px solid var(--paper)}
+.about__badge{position:absolute;left:-14px;bottom:8%;background:var(--ink);color:#fff;padding:18px 22px;border-radius:var(--r);font-size:14px;line-height:1.35;max-width:220px;z-index:2}
+.about__badge b{display:block;color:var(--y);font-size:30px;font-weight:900;font-stretch:80%;line-height:1}
+.about h2{margin-bottom:24px}
+.about .lead{font-size:20px;line-height:1.5}
+.pillars{display:grid;gap:10px;margin:28px 0}
+.pillar{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-weight:650}
+.pillar svg{width:28px;height:28px;flex:none;color:var(--ink);background:var(--y);border-radius:8px;padding:5px}
+.quote{border-left:4px solid var(--y);padding:6px 0 6px 20px;font-size:22px;font-weight:700;font-stretch:92%;line-height:1.3;margin:28px 0 0}
+.quote small{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:6px;font-stretch:100%}
+
+/* build story */
+.build{position:relative}
+.build__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px)}
+.build__stage{position:sticky;top:110px;height:calc(100svh - 150px);max-height:680px;display:flex;align-items:center;justify-content:center}
+.build__stage svg{width:100%;height:auto;max-height:100%}
+.build__steps{padding:10vh 0 30vh}
+.step{min-height:56vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
+.step.on{opacity:1}
+.step .n{font-size:14px;font-weight:800;letter-spacing:.12em;color:var(--y)}
+.step h3{font-size:clamp(30px,3.4vw,44px);font-weight:900;font-stretch:82%;text-transform:uppercase;margin:10px 0 14px}
+.step p{color:var(--muted-d);font-size:18px;max-width:42ch}
+.L{opacity:0;transition:opacity .7s var(--ease),transform .7s var(--ease);transform:translateY(14px)}
+.L.on{opacity:1;transform:none}
+.draw{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);transition:stroke-dashoffset 1.4s var(--ease)}
+.L.on .draw{stroke-dashoffset:0}
+.build__cap{position:absolute;left:0;bottom:0;font-size:13px;color:var(--muted-d);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(0,0,0,.35);border-color:transparent}
+.card__img{aspect-ratio:16/10;overflow:hidden;background:var(--ink)}
+.card__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card:hover .card__img img{transform:scale(1.06)}
+.card__body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.card__tag{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.card h3{margin-bottom:10px}
+.card p{font-size:15.5px;color:var(--muted);margin:0 0 16px}
+.card ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:9px;font-size:15px}
+.card li{display:grid;grid-template-columns:22px 1fr;gap:8px;line-height:1.4}
+.card li b{display:block}
+.card li:before{content:"";width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--y) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.4l2.6 2.6L13 6.6' fill='none' stroke='%23141617' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.card .more{margin-top:auto;font-weight:700;font-size:15px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.card .more svg{width:18px;transition:transform .3s var(--ease)}
+.card:hover .more svg{transform:translateX(4px)}
+.card--feat{grid-row:span 1}
+.svc-list{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:18px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
+.svc-item{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .3s}
+.svc-item:hover{background:var(--y-l)}
+.svc-item .ic{width:46px;height:46px;border-radius:12px;background:var(--ink);color:var(--y);display:grid;place-items:center;margin-bottom:16px;transition:transform .4s var(--ease)}
+.svc-item:hover .ic{transform:rotate(-8deg) scale(1.06)}
+.svc-item .ic svg{width:24px;height:24px}
+.svc-item h3{font-size:19px;margin-bottom:8px}
+.svc-item p{font-size:15px;color:var(--muted);margin:0;line-height:1.5}
+.svc-list .svc-item:nth-child(4n){border-right:0}
+.svc-list .svc-item:nth-last-child(-n+3){border-bottom:0}
+
+/* projects */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{border:1.5px solid rgba(255,255,255,.2);background:transparent;color:#fff;border-radius:99px;padding:10px 18px;font:600 15px var(--f);cursor:pointer;transition:.25s}
+.filters button:hover{border-color:#fff}
+.filters button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--ink)}
+.gal{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.pj{margin:0;position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:var(--ink3);grid-column:span 4;grid-row:span 2;border:0;padding:0;color:#fff;text-align:left;font:inherit;transition:opacity .4s,transform .4s var(--ease)}
+.pj.big{grid-column:span 8;grid-row:span 4}
+.pj.tall{grid-row:span 4}
+.pj.wide{grid-column:span 8}
+.pj img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s}
+.pj:hover img{transform:scale(1.06)}
+.pj:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,22,23,.9) 0%,rgba(20,22,23,0) 55%);pointer-events:none}
+.pj figcaption{position:absolute;left:18px;right:18px;bottom:16px;z-index:1}
+.pj figcaption small{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px;margin-bottom:8px}
+.pj figcaption b{display:block;font-size:18px;font-weight:750;line-height:1.2}
+.pj figcaption span{font-size:14px;color:rgba(255,255,255,.75)}
+.pj.hidden{display:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,11,12,.94);display:grid;place-items:center;padding:24px;opacity:0;visibility:hidden;transition:.3s}
+.lb.open{opacity:1;visibility:visible}
+.lb figure{margin:0;max-width:min(1200px,100%);color:#fff}
+.lb img{max-height:78vh;width:auto;margin:0 auto;border-radius:10px}
+.lb figcaption{margin-top:14px;text-align:center;font-size:17px}
+.lb figcaption small{display:block;color:var(--y);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:26px;cursor:pointer;transition:background .2s}
+.lb button:hover{background:var(--y);color:var(--ink)}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:p}
+.pc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;position:relative;overflow:hidden}
+.pc:before{counter-increment:p;content:"0" counter(p);display:block;font-size:64px;font-weight:900;font-stretch:75%;line-height:1;color:var(--y);margin-bottom:18px;-webkit-text-stroke:1.5px var(--ink);color:transparent;transition:color .4s}
+.pc:hover:before{color:var(--y)}
+.pc h3{margin-bottom:10px}
+.pc p{font-size:15.5px;color:var(--muted);margin:0}
+.times-band{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:18px;background:var(--ink);color:#fff;border-radius:var(--r);overflow:hidden}
+.times-band div{padding:28px;border-right:1px solid rgba(255,255,255,.1)}
+.times-band div:last-child{border:0}
+.times-band b{display:block;font-size:clamp(30px,3.4vw,46px);font-weight:900;font-stretch:78%;color:var(--y);line-height:1;text-transform:uppercase;margin-bottom:6px}
+.times-band span{font-size:15.5px;color:var(--muted-d)}
+
+/* tools */
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column}
+.panel h3{font-size:26px;font-weight:850;font-stretch:88%;text-transform:uppercase;margin-bottom:6px}
+.panel > .muted{font-size:15.5px;margin-bottom:22px}
+.fieldset{border:0;padding:0;margin:0 0 20px}
+legend{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);font-size:15px;font-weight:600;cursor:pointer;transition:.2s;background:var(--paper)}
+.chip span:hover{border-color:var(--ink)}
+.chip input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--y);outline-offset:2px}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.day{border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 4px;text-align:center;cursor:pointer;font:600 13px var(--f);color:var(--ink);transition:.2s}
+.day b{display:block;font-size:22px;font-weight:850;line-height:1.1}
+.day:hover{border-color:var(--ink)}
+.day[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.day[aria-pressed=true] b{color:var(--y)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.time{border:1.5px solid var(--line);background:var(--paper);border-radius:10px;min-height:44px;cursor:pointer;font:600 15px var(--f);color:var(--ink);transition:.2s}
+.time:hover{border-color:var(--ink)}
+.time[aria-pressed=true]{background:var(--y);border-color:var(--y)}
+.summary{display:flex;gap:10px;align-items:center;background:var(--y-l);border-radius:12px;padding:12px 14px;font-size:15px;font-weight:600;margin-bottom:18px}
+.summary svg{width:22px;height:22px;flex:none}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-size:14px;font-weight:700}
+.field input,.field textarea,.field select{font:400 16px var(--f);padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);transition:border-color .2s,background .2s;width:100%}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:0;border-color:var(--ink);background:#fff}
+.field.err input,.field.err textarea{border-color:#d33}
+.field__err{font-size:13px;color:#c22}
+.form-actions{margin-top:auto;padding-top:6px}
+.form-actions .btn{width:100%}
+.ok{display:none;margin:14px 0 0;background:#e8f6ee;color:#11592f;padding:12px 14px;border-radius:10px;font-size:15px}
+.ok.show{display:block}
+.fine{font-size:13px;color:var(--muted);margin:12px 0 0}
+.q-steps{display:flex;gap:6px;margin-bottom:22px}
+.q-steps i{flex:1;height:5px;border-radius:5px;background:var(--line);transition:background .3s}
+.q-steps i.on{background:var(--y)}
+.q-page{display:none}
+.q-page.on{display:block;animation:fadeUp .45s var(--ease)}
+.q-nav{display:flex;gap:10px;padding-top:10px}
+.q-trust{margin-top:auto;padding-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.q-trust div{background:var(--paper);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.35;color:var(--muted)}
+.q-trust b{display:block;color:var(--ink);font-size:17px;font-weight:850;font-stretch:85%;text-transform:uppercase}
+.q-nav .btn{flex:1}
+.q-nav .back{flex:0 0 auto;--bg:var(--paper);--fg:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.q-nav .back:hover{background:#fff;box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+/* urgent */
+.urgent{background:var(--y);color:var(--ink)}
+.urgent .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:34px;flex-wrap:wrap}
+.urgent h2{font-size:clamp(28px,3.6vw,46px)}
+.urgent p{margin:6px 0 0;font-size:17px;font-weight:500}
+.urgent .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.siren{display:inline-block;width:12px;height:12px;border-radius:50%;background:#d42;margin-right:10px;vertical-align:middle;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px)}
+.faq-side .promises{display:grid;gap:10px;margin-top:30px}
+.faq-side .promises div{display:flex;gap:12px;align-items:center;font-weight:700;font-size:17px}
+.faq-side .promises svg{width:26px;height:26px;color:var(--y);flex:none}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-size:20px;font-weight:700;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:34px;height:34px;border-radius:50%;background:#fff;border:1.5px solid var(--line);position:relative;transition:transform .35s var(--ease),background .3s}
+.faq summary i:before,.faq summary i:after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+.faq summary i:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .35s var(--ease)}
+.faq details[open] summary i{background:var(--y);border-color:var(--y)}
+.faq details[open] summary i:after{transform:translate(-50%,-50%) rotate(0)}
+.faq .ans{padding:0 50px 24px 0;color:var(--muted);font-size:17px}
+.faq .ans ul,.faq .ans ol{margin:0 0 12px;padding-left:20px}
+.faq .ans p:last-child{margin:0}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cinfo{display:grid;gap:14px;align-content:start}
+.ci{display:flex;gap:16px;align-items:flex-start;background:var(--ink2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:22px;text-decoration:none;color:#fff;transition:border-color .3s,transform .3s var(--ease)}
+a.ci:hover{border-color:var(--y);transform:translateY(-3px)}
+.ci .ic{width:48px;height:48px;border-radius:12px;background:var(--y);color:var(--ink);display:grid;place-items:center;flex:none}
+.ci .ic svg{width:24px;height:24px}
+.ci small{display:block;font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-d);margin-bottom:2px}
+.ci b{font-size:19px;font-weight:700;display:block;line-height:1.35}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,.08);min-height:240px;background:var(--ink2)}
+.map iframe{width:100%;height:100%;min-height:240px;border:0;display:block;filter:grayscale(.6) contrast(1.05)}
+.dark .panel{background:#fff;color:var(--ink)}
+
+/* footer */
+.foot{background:#0d0f10;color:var(--muted-d);padding:70px 0 40px;font-size:15px}
+.foot__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px}
+.foot h4{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px}
+.foot a{text-decoration:none;display:block;padding:4px 0;transition:color .2s}
+.foot a:hover{color:var(--y)}
+
+.foot__bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px}
+.soc{display:flex;gap:10px;margin-top:18px}
+.soc a{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;color:#fff;padding:0}
+.soc a:hover{background:var(--y);color:var(--ink)}
+.soc svg{width:20px;height:20px}
+
+/* float wa */
+.fwa{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);transition:transform .3s var(--ease);text-decoration:none}
+.fwa:hover{transform:scale(1.08)}
+.fwa svg{width:32px;height:32px}
+.fwa:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv-d1{transition-delay:.08s}.rv-d2{transition-delay:.16s}.rv-d3{transition-delay:.24s}
+
+/* responsive */
+@media(max-width:1100px){
+  .nav,.top .tel{display:none}.burger{display:block}.top .btn{display:none}
+  .svc-list{grid-template-columns:repeat(2,1fr)}
+  .svc-list .svc-item:nth-child(4n){border-right:1px solid var(--line)}
+  .svc-list .svc-item:nth-child(2n){border-right:0}
+  .svc-list .svc-item:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .svc-list .svc-item:nth-last-child(-n+1){border-bottom:0}
+  .proc{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px){
+  body{font-size:16.5px}
+  .sec-head,.about,.build__grid,.tools,.faq-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .sec-head{gap:18px;margin-bottom:38px}
+  .svc{grid-template-columns:minmax(0,1fr)}
+  .hero__facts{grid-template-columns:1fr 1fr}
+  .about__imgs{max-width:520px;width:100%;margin:0 auto 10px}
+  .about__badge{left:0}
+  .build__stage{position:sticky;top:78px;height:46svh;z-index:2;background:var(--ink);margin:0 calc(var(--pad)*-1);padding:14px var(--pad) 6px}
+  .build__cap{display:none}
+  .build__steps{padding:4vh 0 10vh}
+  .step{min-height:48svh}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:120px;gap:10px}
+  .pj,.pj.tall{grid-column:span 1;grid-row:span 2}
+  .pj.big,.pj.wide{grid-column:span 2;grid-row:span 2}
+  .pj figcaption{left:12px;right:12px;bottom:12px}
+  .pj figcaption b{font-size:15px}.pj figcaption span{display:none}
+  .times-band{grid-template-columns:minmax(0,1fr)}
+  .times-band div{border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .foot__grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .hero h1{font-size:clamp(38px,12.4vw,64px)}
+  .hero__facts b{font-size:20px}
+  .hero__kick{font-size:13px}
+  .hero__cta .btn{width:100%}
+  .svc-list,.proc{grid-template-columns:minmax(0,1fr)}
+  .svc-list .svc-item{border-right:0!important;border-bottom:1px solid var(--line)!important}
+  .svc-list .svc-item:last-child{border-bottom:0!important}
+  .days{grid-template-columns:repeat(3,1fr)}
+  .times{grid-template-columns:repeat(3,1fr)}
+  .row2{grid-template-columns:minmax(0,1fr)}
+  .faq summary{font-size:18px}.faq .ans{padding-right:0}
+  .urgent .ctas,.urgent .ctas .btn{width:100%}
+  .foot__grid{grid-template-columns:minmax(0,1fr)}
+  .lb .pv,.lb .nx{top:auto;bottom:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,.L,.fade,.hero h1 .ln span{opacity:1!important;transform:none!important}
+  .draw{stroke-dashoffset:0!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Reformas Roni, inicio">
+<svg class="mark" viewBox="0 0 100 46" aria-hidden="true"><path d="M5 40 21 24l7 7M30 44 50 24l20 20M72 31l7-7 16 16" fill="none" stroke="#ffb600" stroke-width="8.5" stroke-linejoin="miter"/></svg>
+      <span class="brand-txt">Reformasroni<small>Damos forma a tus ideas</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#obras">Obras</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="tel" href="tel:+34631002081"><small>Urgencias 24/7</small><b>631 00 20 81</b></a>
+    <a class="btn" href="#presupuesto">Presupuesto gratis</a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Menú móvil">
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#obras">Obras</a>
+  <a href="#proceso">Cómo trabajamos</a>
+  <a href="#preguntas">Preguntas</a>
+  <a href="#contacto">Contacto</a>
+  <a class="btn" href="#presupuesto">Pedir presupuesto gratis</a>
+  <a class="btn btn--wa" href="https://wa.me/34631002081?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+</nav>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="hero-h">
+  <div class="hero__img"><img src="img/piso-reformado.webp" srcset="img/piso-reformado-800.webp 800w, img/piso-reformado.webp 1600w" sizes="100vw" alt="Piso reformado por Reformas Roni: salón abierto con suelo de madera en espiga" fetchpriority="high"></div>
+  <div class="wrap">
+    <p class="hero__kick fade"><i></i>Reformas integrales y parciales · Toledo y Madrid</p>
+    <h1 id="hero-h"><span class="ln"><span>Tu hogar,</span></span><span class="ln"><span class="y">nuestro compromiso.</span></span></h1>
+    <p class="hero__sub fade" style="animation-delay:.35s">Calidad, confianza y detalle en cada reforma. Un solo equipo propio con todos los gremios: diseño, presupuesto, materiales y obra, sin subcontratas.</p>
+    <div class="hero__cta fade" style="animation-delay:.5s">
+      <a class="btn" href="#presupuesto">Pedir presupuesto gratis
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn--ghost" href="#obras">Ver obras reales</a>
+    </div>
+    <div class="hero__facts fade" style="animation-delay:.7s">
+      <div><b>Gratis</b>Presupuesto y visita sin compromiso</div>
+      <div><b>Por escrito</b>Garantía en todos los trabajos</div>
+      <div><b>24/7</b>Servicio de emergencias</div>
+      <div><b>7 provincias</b>Base en Toledo, obras en toda España</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Albañilería</span><span>Fontanería</span><span>Electricidad</span><span>Carpintería</span><span>Pintura</span><span>Pladur</span><span>Solados y alicatados</span><span>Aislamientos</span><span>Impermeabilización</span>
+    <span>Albañilería</span><span>Fontanería</span><span>Electricidad</span><span>Carpintería</span><span>Pintura</span><span>Pladur</span><span>Solados y alicatados</span><span>Aislamientos</span><span>Impermeabilización</span>
+  </div>
+</div>
+
+<!-- NOSOTROS -->
+<section class="sec" id="nosotros" aria-labelledby="ab-h">
+  <div class="wrap about">
+    <div class="about__imgs rv">
+      <figure class="a1"><img src="img/cocina-blanca.webp" alt="Cocina blanca reformada con horno en columna" loading="lazy"></figure>
+      <figure class="a2"><img src="img/bano-resina.webp" alt="Baño con plato de ducha de resina y mampara de cristal" loading="lazy"></figure>
+      <div class="about__badge"><b>Todos</b>los gremios con equipo propio, sin depender de terceros</div>
+    </div>
+    <div>
+      <p class="label rv">Sobre nosotros</p>
+      <h2 id="ab-h" class="rv">Reformas en Toledo con <span class="hl">un solo equipo</span>.</h2>
+      <p class="lead rv">En Reformas Roni somos una empresa especializada en reformas integrales y parciales con sede en Toledo. Damos soluciones completas para viviendas, locales y comunidades.</p>
+      <p class="muted rv">Contamos con profesionales cualificados en todos los gremios: albañilería, fontanería, electricidad, carpintería, pintura y más. Desde el primer contacto escuchamos lo que necesitas y te asesoramos para encontrar la mejor solución técnica y estética. Nos encargamos de todo el proceso: diseño, presupuesto, gestión de materiales y ejecución.</p>
+      <p class="muted rv">Usamos materiales de alta calidad y colaboramos con marcas de confianza. Y nuestro compromiso no termina al entregar la obra: tienes servicio posventa para cualquier duda o ajuste.</p>
+      <div class="pillars">
+        <div class="pillar rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Calidad en los acabados</div>
+        <div class="pillar rv rv-d1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Compromiso con los plazos</div>
+        <div class="pillar rv rv-d2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11l3-3a2.5 2.5 0 0 1 3.5 0L18 12.5M3 12l4-4 3 1M21 12l-4-4M9 15l2 2a1.5 1.5 0 0 0 2.1 0l3.4-3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Trato cercano y honesto con cada cliente</div>
+      </div>
+      <p class="quote rv">«Cada proyecto es único. Nosotros lo hacemos realidad.»<small>C/ Río Cascajoso Nº2, 45007 Toledo · Presentes en 7 provincias</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- CASA GREMIO A GREMIO -->
+<section class="sec dark build" aria-labelledby="bd-h" data-build>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label">Una obra, todos los gremios</p><h2 id="bd-h">Así levantamos <span class="hl">tu reforma</span>.</h2></div>
+      <p class="muted">Sin coordinar a cinco empresas distintas. Cada gremio es de nuestro equipo, así que los plazos dependen de nosotros y la garantía también.</p>
+    </div>
+    <div class="build__grid">
+      <div class="build__stage" aria-hidden="true">
+        <svg viewBox="0 0 520 480" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <!-- suelo -->
+          <path d="M20 440h480" stroke="#3a3f45" stroke-width="2"/>
+          <!-- 1 albañilería: muros -->
+          <g class="L" data-l="1">
+            <path class="draw" style="--len:1200" d="M90 440V220h340v220" stroke="#fff" stroke-width="4"/>
+            <g stroke="#555b62" stroke-width="1.5">
+              <path d="M92 250h336M92 280h336M92 310h336M92 340h336M92 370h336M92 400h336"/>
+              <path d="M140 220v30M220 220v30M300 220v30M380 220v30M180 250v30M260 250v30M340 250v30M140 280v30M220 280v30M300 280v30M380 280v30M180 310v30M260 310v30M340 310v30M140 340v30M220 340v30M300 340v30M380 340v30M180 370v30M260 370v30M340 370v30M140 400v40M300 400v40M380 400v40"/>
+            </g>
+          </g>
+          <!-- 2 impermeabilización: cubierta -->
+          <g class="L" data-l="2">
+            <path class="draw" style="--len:700" d="M60 230 260 90l200 140" stroke="#ffb600" stroke-width="6"/>
+            <path d="M84 222 260 100l176 122" stroke="#ffb600" stroke-width="2" stroke-dasharray="6 8" opacity=".6"/>
+          </g>
+          <!-- 3 fontanería -->
+          <g class="L" data-l="3">
+            <path class="draw" style="--len:600" d="M130 440V330h80v-50h90v60h70" stroke="#4fa3ff" stroke-width="5"/>
+            <circle cx="210" cy="330" r="7" fill="#4fa3ff"/><circle cx="300" cy="280" r="7" fill="#4fa3ff"/><circle cx="370" cy="340" r="7" fill="#4fa3ff"/>
+          </g>
+          <!-- 4 electricidad -->
+          <g class="L" data-l="4">
+            <path class="draw" style="--len:700" d="M400 440V260H160v40M250 260v-20M330 260v50" stroke="#ffd34d" stroke-width="3" stroke-dasharray="0"/>
+            <circle cx="250" cy="234" r="10" fill="#ffd34d"/><path d="M243 222l7-14 7 14" stroke="#ffd34d" stroke-width="2"/>
+            <rect x="154" y="298" width="12" height="16" rx="2" fill="#ffd34d"/><rect x="324" y="308" width="12" height="16" rx="2" fill="#ffd34d"/>
+          </g>
+          <!-- 5 pladur y aislamiento -->
+          <g class="L" data-l="5">
+            <rect x="100" y="228" width="320" height="204" rx="2" fill="#e8e4da" opacity=".95"/>
+            <path d="M100 330h320M260 228v204" stroke="#cfc9bb" stroke-width="2"/>
+            <path d="M100 228h320" stroke="#f08ab0" stroke-width="8" opacity=".7"/>
+          </g>
+          <!-- 6 carpintería -->
+          <g class="L" data-l="6">
+            <rect x="290" y="330" width="70" height="110" rx="3" fill="#a0703f"/><circle cx="348" cy="388" r="4" fill="#ffb600"/>
+            <rect x="140" y="270" width="90" height="70" rx="3" fill="#cfe5f5" stroke="#a0703f" stroke-width="6"/><path d="M185 270v70M140 305h90" stroke="#a0703f" stroke-width="4"/>
+          </g>
+          <!-- 7 solados y pintura -->
+          <g class="L" data-l="7">
+            <rect x="100" y="420" width="320" height="18" fill="#c99a62"/>
+            <path d="M120 420v18M150 420v18M180 420v18M210 420v18M240 420v18M270 420v18M300 420v18M330 420v18M360 420v18M390 420v18" stroke="#a37845" stroke-width="2"/>
+            <rect x="372" y="268" width="36" height="52" rx="3" fill="#ffb600"/><path d="M380 284h20M380 296h14" stroke="#141617" stroke-width="2"/>
+            <path d="M60 230 260 90l200 140" stroke="#ffb600" stroke-width="6"/>
+          </g>
+        </svg>
+        <span class="build__cap" id="build-cap">Gremio 1 de 7</span>
+      </div>
+      <div class="build__steps">
+        <div class="step" data-s="1"><span class="n">01 · Albañilería</span><h3>La estructura, bien hecha.</h3><p>Demoliciones, tabiques y redistribución de espacios. La base de cualquier reforma integral o parcial.</p></div>
+        <div class="step" data-s="2"><span class="n">02 · Impermeabilización</span><h3>Ni una gota dentro.</h3><p>Terrazas, cubiertas y azoteas protegidas frente a filtraciones y humedades con materiales avanzados y duraderos.</p></div>
+        <div class="step" data-s="3"><span class="n">03 · Fontanería</span><h3>Agua y saneamiento.</h3><p>Instalaciones, reparaciones y mantenimiento en viviendas, locales y comunidades, cumpliendo la normativa.</p></div>
+        <div class="step" data-s="4"><span class="n">04 · Electricidad</span><h3>Luz segura y eficiente.</h3><p>Desde pequeñas reparaciones hasta instalaciones completas, con estándares de seguridad y eficiencia energética.</p></div>
+        <div class="step" data-s="5"><span class="n">05 · Pladur y aislamientos</span><h3>Silencio y confort.</h3><p>Techos, tabiques y trasdosados de pladur, con aislamiento térmico y acústico que reduce calor, ruido y humedad.</p></div>
+        <div class="step" data-s="6"><span class="n">06 · Carpintería</span><h3>A medida, al milímetro.</h3><p>Puertas, armarios, muebles, tarimas y estructuras fabricadas e instaladas con acabado artesanal.</p></div>
+        <div class="step" data-s="7"><span class="n">07 · Solados y pintura</span><h3>El acabado que se ve.</h3><p>Suelos y alicatados nivelados con juntas perfectas y pintura profesional lavable y de alta cobertura. Lista para entrar a vivir.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="sec" id="servicios" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Servicios</p><h2 id="svc-h" class="rv">Todo lo que necesita <span class="hl">tu reforma</span>.</h2></div>
+      <p class="muted rv">Trabajamos en viviendas, locales, oficinas y comunidades. Nos encargamos de todo el proceso, desde la planificación hasta la entrega final.</p>
+    </div>
+    <div class="svc">
+      <article class="card rv">
+        <div class="card__img"><img src="img/suelos-pintura.webp" alt="Escalera y suelos nuevos con pintura blanca" loading="lazy"></div>
+        <div class="card__body">
+          <span class="card__tag">Integral y parcial</span>
+          <h3>Reformas y pintura</h3>
+          <p>Realizamos todo tipo de reformas integrales y parciales. Nos encargamos de cada fase: diseño, planificación, albañilería, instalaciones, acabados y pintura final.</p>
+          <ul>
+            <li><span><b>Experiencia integral</b>Todas las áreas del proceso, sin subcontratar.</span></li>
+            <li><span><b>Acabados perfectos</b>Pintura profesional resistente, lavable y de alta cobertura.</span></li>
+            <li><span><b>Cumplimiento total</b>Entregamos en plazo, sin sorpresas ni costes ocultos.</span></li>
+          </ul>
+          <a class="more" href="#presupuesto">Pedir presupuesto <svg viewBox="0 0 20 20"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card rv rv-d1">
+        <div class="card__img"><img src="img/cocina-madrid.webp" alt="Cocina moderna con encimera blanca e iluminación LED" loading="lazy"></div>
+        <div class="card__body">
+          <span class="card__tag">Llave en mano</span>
+          <h3>Cocinas y baños</h3>
+          <p>Los espacios más importantes de una vivienda. Los transformamos combinando funcionalidad, confort y diseño: fontanería, electricidad, alicatados, mobiliario, iluminación y acabados.</p>
+          <ul>
+            <li><span><b>Diseño personalizado</b>Adaptado a tu estilo, espacio y presupuesto.</span></li>
+            <li><span><b>Materiales de calidad</b>Porcelánicos, griferías y mobiliario duradero y moderno.</span></li>
+            <li><span><b>Llave en mano</b>Tú eliges los detalles, nosotros nos encargamos del resto.</span></li>
+          </ul>
+          <a class="more" href="#presupuesto">Pedir presupuesto <svg viewBox="0 0 20 20"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        </div>
+      </article>
+      <article class="card rv rv-d2">
+        <div class="card__img"><img src="img/tienda-cosmetica.webp" alt="Muebles a medida para una tienda de cosmética" loading="lazy"></div>
+        <div class="card__body">
+          <span class="card__tag">A medida</span>
+          <h3>Carpintería</h3>
+          <p>Soluciones personalizadas para todo tipo de espacios. Fabricamos e instalamos puertas, armarios, muebles, tarimas y estructuras con precisión.</p>
+          <ul>
+            <li><span><b>Trabajo a medida</b>Adaptado a tus gustos y dimensiones exactas.</span></li>
+            <li><span><b>Materiales selectos</b>Maderas naturales, laminados o sintéticos de gran resistencia.</span></li>
+            <li><span><b>Detalle artesanal</b>Cada pieza se instala con cuidado y precisión.</span></li>
+          </ul>
+          <a class="more" href="#presupuesto">Pedir presupuesto <svg viewBox="0 0 20 20"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="svc-list">
+      <div class="svc-item rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 3h8v8h-8zM3 13h8v8H3zM13 13h8v8h-8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Solados y alicatados</h3><p>Interiores y exteriores con materiales de primera. Cuidamos nivelación, cortes y juntas para superficies resistentes, seguras y perfectas.</p></div>
+      <div class="svc-item rv rv-d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V6l8-3 8 3v14M4 11h16M12 3v17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><h3>Pladur</h3><p>Techos, tabiques, trasdosados y muebles decorativos. Una solución versátil, rápida y limpia para redistribuir o decorar.</p></div>
+      <div class="svc-item rv rv-d2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 4v6a4 4 0 0 0 4 4h6a4 4 0 0 1 4 4v2M3 4h4M17 20h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/></svg></div><h3>Fontanería</h3><p>Instalaciones, reparaciones y mantenimiento de agua y saneamiento en viviendas, locales y comunidades, con eficacia y limpieza.</p></div>
+      <div class="svc-item rv rv-d3"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><h3>Electricidad</h3><p>Instalaciones y reparaciones con estándares de seguridad y eficiencia, desde arreglos pequeños hasta proyectos completos.</p></div>
+      <div class="svc-item rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12c2-3 4-3 6 0s4 3 6 0 4-3 6 0M3 18c2-3 4-3 6 0s4 3 6 0 4-3 6 0M3 6c2-3 4-3 6 0s4 3 6 0 4-3 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Aislamientos</h3><p>Térmicos y acústicos de alto rendimiento: menos pérdida de calor, menos ruido y menos humedad en casa o en tu local.</p></div>
+      <div class="svc-item rv rv-d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h10M14 8v8l6-4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 9v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Perforación</h3><p>Perforación profesional y controlada en hormigón, ladrillo, piedra o yeso.</p></div>
+      <div class="svc-item rv rv-d2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Impermeabilización de terrazas</h3><p>Terrazas, cubiertas y azoteas protegidas frente a filtraciones con materiales avanzados y duraderos.</p></div>
+      <div class="svc-item rv rv-d3"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v3M5 5l2 2M19 5l-2 2M3 12h3M18 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M8 21h8l-1-6a3 3 0 1 0-6 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div><h3>Urgencias 24/7</h3><p>Llámanos en cualquier momento. Servicio de emergencia todos los días del año.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OBRAS -->
+<section class="sec dark" id="obras" aria-labelledby="pj-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Proyectos realizados</p><h2 id="pj-h" class="rv">Obras reales, <span class="hl">no fotos de catálogo</span>.</h2></div>
+      <p class="muted rv">Damos forma a las ideas de nuestros clientes con resultados visibles. Desde pequeñas reformas hasta obras completas, con profesionalidad, puntualidad y pasión por lo bien hecho.</p>
+    </div>
+    <div class="filters rv" role="group" aria-label="Filtrar obras">
+      <button type="button" data-f="all" aria-pressed="true">Todas</button>
+      <button type="button" data-f="cb" aria-pressed="false">Cocinas y baños</button>
+      <button type="button" data-f="viv" aria-pressed="false">Viviendas</button>
+      <button type="button" data-f="loc" aria-pressed="false">Locales y oficinas</button>
+      <button type="button" data-f="ext" aria-pressed="false">Exteriores y cubiertas</button>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<!-- URGENCIAS -->
+<section class="urgent" aria-label="Urgencias">
+  <div class="wrap">
+    <div><h2><span class="siren" aria-hidden="true"></span>¿Una urgencia? Te atendemos 24/7.</h2><p>Fugas, averías eléctricas, filtraciones… Llámanos en cualquier momento.</p></div>
+    <div class="ctas">
+      <a class="btn btn--dark" href="tel:+34631002081"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>631 00 20 81</a>
+      <a class="btn btn--dark" href="tel:+34614440805" style="--bg:transparent;--fg:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)">614 44 08 05</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="sec" id="proceso" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Cómo trabajamos</p><h2 id="pr-h" class="rv">Del primer mensaje <span class="hl">a la llave</span>.</h2></div>
+      <p class="muted rv">Un servicio cercano, transparente y adaptado a ti. Calendario claro y plazos cumplidos.</p>
+    </div>
+    <div class="proc">
+      <div class="pc rv"><h3>Nos escribes</h3><p>Por WhatsApp, por teléfono o con el formulario. En menos de 24 horas tienes una respuesta personalizada.</p></div>
+      <div class="pc rv rv-d1"><h3>Visita gratuita</h3><p>Vamos a ver el trabajo, escuchamos lo que necesitas y te asesoramos sobre la mejor solución técnica y estética.</p></div>
+      <div class="pc rv rv-d2"><h3>Presupuesto detallado</h3><p>Según materiales, tamaño y mano de obra. Gratis, sin compromiso y sin costes ocultos ni sorpresas.</p></div>
+      <div class="pc rv rv-d3"><h3>Obra y posventa</h3><p>Ejecutamos con nuestro equipo y garantía por escrito. Después seguimos ahí para cualquier duda o ajuste.</p></div>
+    </div>
+    <div class="times-band rv">
+      <div><b>1–3 semanas</b><span>Baños y cocinas</span></div>
+      <div><b>4–8 semanas</b><span>Reformas integrales, según la complejidad</span></div>
+      <div><b>24 horas</b><span>Para responderte con una propuesta personalizada</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CITA Y PRESUPUESTO -->
+<section class="sec" id="presupuesto" aria-labelledby="cita-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Visita y presupuesto gratis</p><h2 id="cita-h" class="rv">Elige tu visita <span class="hl">o cuéntanos tu obra</span>.</h2></div>
+      <p class="muted rv">Sin esperas: lo eliges aquí y nos llega por WhatsApp con todos los datos. Te confirmamos enseguida.</p>
+    </div>
+    <div class="tools">
+      <form class="panel rv" id="booking" novalidate>
+        <h3>Reservar visita gratuita</h3>
+        <p class="muted">Vamos a tu casa o local, vemos el trabajo y te damos presupuesto sin compromiso.</p>
+        <fieldset class="fieldset"><legend>Día</legend><div class="days" id="days"></div></fieldset>
+        <fieldset class="fieldset"><legend>Franja</legend><div class="times" id="times"></div></fieldset>
+        <div class="summary" aria-live="polite"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="3" y="4" width="16" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h16M7 2v4M15 2v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span id="b-summary">Elige un día y una hora.</span></div>
+        <div class="row2">
+          <div class="field"><label for="b-name">Nombre</label><input id="b-name" autocomplete="name" required><span class="field__err" hidden>Escribe tu nombre.</span></div>
+          <div class="field"><label for="b-tel">Teléfono</label><input id="b-tel" type="tel" inputmode="tel" autocomplete="tel" required><span class="field__err" hidden>Escribe un teléfono de 9 cifras.</span></div>
+        </div>
+        <div class="field"><label for="b-zona">Población o dirección</label><input id="b-zona" autocomplete="address-level2" placeholder="Ej.: Toledo, Polígono"></div>
+        <div class="form-actions"><button class="btn btn--wa" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Confirmar por WhatsApp</button></div>
+        <p class="ok" id="b-ok" role="status">Se ha abierto WhatsApp con tu visita. Envía el mensaje y te la confirmamos.</p>
+        <p class="fine">Usamos tus datos solo para responderte. <a href="privacidad.html">Privacidad</a></p>
+      </form>
+
+      <form class="panel rv rv-d1" id="quiz" novalidate>
+        <h3>Presupuesto en 30 segundos</h3>
+        <p class="muted">Cinco preguntas y te respondemos con una primera idea de precio y plazos.</p>
+        <div class="q-steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <div class="q-page on" data-p="1"><fieldset class="fieldset"><legend>1 · ¿Qué quieres reformar?</legend><div class="chips">
+          <label class="chip"><input type="radio" name="tipo" value="Reforma integral"><span>Reforma integral</span></label>
+          <label class="chip"><input type="radio" name="tipo" value="Cocina"><span>Cocina</span></label>
+          <label class="chip"><input type="radio" name="tipo" value="Baño"><span>Baño</span></label>
+          <label class="chip"><input type="radio" name="tipo" value="Local u oficina"><span>Local u oficina</span></label>
+          <label class="chip"><input type="radio" name="tipo" value="Terraza o cubierta"><span>Terraza o cubierta</span></label>
+          <label class="chip"><input type="radio" name="tipo" value="Pintura o suelos"><span>Pintura o suelos</span></label>
+          <label class="chip"><input type="radio" name="tipo" value="Otro trabajo"><span>Otro</span></label>
+        </div></fieldset></div>
+        <div class="q-page" data-p="2"><fieldset class="fieldset"><legend>2 · ¿Dónde está?</legend><div class="chips">
+          <label class="chip"><input type="radio" name="zona" value="Toledo capital"><span>Toledo capital</span></label>
+          <label class="chip"><input type="radio" name="zona" value="Provincia de Toledo"><span>Provincia de Toledo</span></label>
+          <label class="chip"><input type="radio" name="zona" value="Madrid"><span>Madrid</span></label>
+          <label class="chip"><input type="radio" name="zona" value="Otra provincia"><span>Otra provincia</span></label>
+        </div></fieldset></div>
+        <div class="q-page" data-p="3"><fieldset class="fieldset"><legend>3 · ¿Cuántos metros, más o menos?</legend><div class="chips">
+          <label class="chip"><input type="radio" name="m2" value="Menos de 10 m²"><span>Menos de 10 m²</span></label>
+          <label class="chip"><input type="radio" name="m2" value="10 a 50 m²"><span>10 a 50 m²</span></label>
+          <label class="chip"><input type="radio" name="m2" value="50 a 100 m²"><span>50 a 100 m²</span></label>
+          <label class="chip"><input type="radio" name="m2" value="Más de 100 m²"><span>Más de 100 m²</span></label>
+          <label class="chip"><input type="radio" name="m2" value="No lo sé"><span>No lo sé</span></label>
+        </div></fieldset></div>
+        <div class="q-page" data-p="4"><fieldset class="fieldset"><legend>4 · ¿Cuándo quieres empezar?</legend><div class="chips">
+          <label class="chip"><input type="radio" name="plazo" value="Es urgente"><span>Es urgente</span></label>
+          <label class="chip"><input type="radio" name="plazo" value="Este mes"><span>Este mes</span></label>
+          <label class="chip"><input type="radio" name="plazo" value="En 1 a 3 meses"><span>En 1 a 3 meses</span></label>
+          <label class="chip"><input type="radio" name="plazo" value="Solo estoy mirando"><span>Solo estoy mirando</span></label>
+        </div></fieldset></div>
+        <div class="q-page" data-p="5">
+          <div class="field"><label for="q-name">Nombre</label><input id="q-name" autocomplete="name"><span class="field__err" hidden>Escribe tu nombre.</span></div>
+          <div class="field"><label for="q-msg">Cuéntanos algo más (opcional)</label><textarea id="q-msg" placeholder="Ej.: quiero cambiar la bañera por plato de ducha"></textarea></div>
+        </div>
+        <div class="q-trust"><div><b>24 h</b>para responderte</div><div><b>Gratis</b>y sin compromiso</div><div><b>Garantía</b>por escrito</div></div>
+        <div class="q-nav">
+          <button class="btn back" type="button" id="q-back" hidden>Atrás</button>
+          <button class="btn btn--dark" type="button" id="q-next">Siguiente</button>
+          <button class="btn btn--wa" type="submit" id="q-send" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+        </div>
+        <p class="ok" id="q-ok" role="status">Se ha abierto WhatsApp con tu solicitud. Envía el mensaje y te respondemos en menos de 24 horas.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="preguntas" aria-labelledby="faq-h" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <p class="label rv">Preguntas frecuentes</p>
+      <h2 id="faq-h" class="rv">Lo que nos preguntan <span class="hl">antes de empezar</span>.</h2>
+      <p class="muted rv" style="margin-top:20px">Si no encuentras tu respuesta, escríbenos. Estaremos encantados de ayudarte.</p>
+      <div class="promises rv">
+        <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Nunca llegamos tarde</div>
+        <div><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Servicio de emergencia 24/7</div>
+        <div><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Satisfacción garantizada</div>
+      </div>
+    </div>
+    <div class="faq rv">
+      <details><summary>¿Qué tipo de servicios ofrecéis?<i></i></summary><div class="ans"><p>Todo tipo de reformas integrales y parciales para viviendas, locales y oficinas: reformas y pintura, cocinas y baños, solados y alicatados, pladur, fontanería, electricidad, carpintería, aislamientos e impermeabilización de terrazas.</p><p>Nos encargamos de todo el proceso, desde la planificación hasta la entrega final.</p></div></details>
+      <details><summary>¿Cuánto tarda una reforma?<i></i></summary><div class="ans"><p>Depende del tipo y tamaño del proyecto. Baños o cocinas: entre 1 y 3 semanas. Reformas integrales: entre 4 y 8 semanas, según la complejidad.</p><p>Siempre trabajamos con un calendario claro y transparente, cumpliendo los plazos acordados.</p></div></details>
+      <details><summary>¿Puedo seguir viviendo en casa durante la reforma?<i></i></summary><div class="ans"><p>Depende del tipo de obra. En reformas pequeñas o parciales, como pintura o cambio de suelo, puedes quedarte en casa. Para reformas integrales recomendamos buscar alojamiento temporal para mayor comodidad.</p><p>En cualquier caso, te asesoramos sobre la mejor opción para tu proyecto.</p></div></details>
+      <details><summary>¿Ofrecéis garantía por los trabajos?<i></i></summary><div class="ans"><p>Por supuesto. Todos nuestros trabajos tienen garantía por escrito, según el tipo de servicio. Nuestra prioridad es tu satisfacción y confianza a largo plazo.</p></div></details>
+      <details><summary>¿Trabajáis solo en Toledo?<i></i></summary><div class="ans"><p>Nuestra base está en Toledo (C/ Río Cascajoso Nº2, 45007), pero también hacemos reformas en poblaciones cercanas, en toda la provincia y en otras provincias, como Madrid. Consulta tu ubicación y te confirmamos disponibilidad sin compromiso.</p></div></details>
+      <details><summary>¿Hacéis presupuestos sin compromiso?<i></i></summary><div class="ans"><p>Sí. Los presupuestos son gratuitos y sin compromiso. Llámanos, escríbenos o rellena el formulario con algunos detalles del proyecto y te enviamos una propuesta personalizada lo antes posible.</p></div></details>
+      <details><summary>¿Cómo se calcula el precio de una reforma?<i></i></summary><div class="ans"><p>Según los materiales, el tamaño del espacio y la mano de obra necesaria. Hacemos presupuestos detallados, sin costes ocultos ni sorpresas, y nos adaptamos a tu presupuesto con la mejor relación calidad-precio en Toledo.</p></div></details>
+      <details><summary>¿Trabajáis con materiales de calidad?<i></i></summary><div class="ans"><p>Sí, solo usamos materiales certificados y de primeras marcas, y colaboramos con proveedores de confianza que garantizan durabilidad, resistencia y acabados profesionales. Cumplimos todas las normas y garantías de seguridad.</p></div></details>
+      <details><summary>¿Puedo pedir un diseño personalizado para mi cocina o baño?<i></i></summary><div class="ans"><p>Sí. Nuestro equipo te ayuda a diseñar y planificar tu nuevo espacio según tus gustos, estilo y presupuesto: ambientes modernos, clásicos o minimalistas, siempre adaptados a ti.</p></div></details>
+      <details><summary>¿Cómo pido una visita o presupuesto?<i></i></summary><div class="ans"><ol><li>Rellena el formulario de esta web o reserva tu visita arriba.</li><li>O llámanos o escríbenos por WhatsApp.</li><li>Concertamos una visita gratuita para evaluar el trabajo.</li></ol><p>En menos de 24 horas tendrás una respuesta personalizada.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="sec dark" id="contacto" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="label rv">Contacto</p><h2 id="ct-h" class="rv">Tu reforma empieza <span class="hl">con un mensaje</span>.</h2></div>
+      <p class="muted rv">Estamos listos para ayudarte con tu proyecto. Escríbenos y te respondemos lo antes posible.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="cinfo">
+        <a class="ci rv" href="tel:+34631002081"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span><small>Llámanos en cualquier momento · 24/7</small><b>+34 631 002 081<br>+34 614 440 805</b></span></a>
+        <a class="ci rv" href="https://wa.me/34631002081?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener"><span class="ic" style="background:var(--wa);color:#fff"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>Escríbenos ahora</b></span></a>
+        <a class="ci rv" href="mailto:Reformasroni@gmail.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span><small>Correo</small><b>Reformasroni@gmail.com</b></span></a>
+        <a class="ci rv" href="https://www.google.com/maps/search/?api=1&query=C%2F%20R%C3%ADo%20Cascajoso%202%2C%2045007%20Toledo" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span><small>Dirección</small><b>C/ Río Cascajoso Nº2<br>45007 Toledo</b></span></a>
+        <div class="map rv"><iframe title="Mapa de Reformas Roni en Toledo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=C%2F%20R%C3%ADo%20Cascajoso%202%2C%2045007%20Toledo&z=15&output=embed"></iframe></div>
+      </div>
+      <form class="panel rv rv-d1" id="contact" novalidate>
+        <h3>Escríbenos</h3>
+        <p class="muted">Rellena el formulario y te responderemos lo antes posible.</p>
+        <div class="field"><label for="c-name">Nombre</label><input id="c-name" autocomplete="name" required><span class="field__err" hidden>Escribe tu nombre.</span></div>
+        <div class="row2">
+          <div class="field"><label for="c-mail">Correo electrónico</label><input id="c-mail" type="email" autocomplete="email"></div>
+          <div class="field"><label for="c-tel">Teléfono</label><input id="c-tel" type="tel" inputmode="tel" autocomplete="tel" required><span class="field__err" hidden>Escribe un teléfono de 9 cifras.</span></div>
+        </div>
+        <div class="field"><label for="c-msg">Tu mensaje</label><textarea id="c-msg" required placeholder="Cuéntanos qué necesitas"></textarea><span class="field__err" hidden>Escribe tu mensaje.</span></div>
+        <div class="form-actions" style="display:grid;gap:10px">
+          <button class="btn btn--wa" type="submit" data-via="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+          <button class="btn btn--dark" type="submit" data-via="mail">Enviar por correo</button>
+        </div>
+        <p class="ok" id="c-ok" role="status">Gracias por tu mensaje. Envíalo desde la ventana que se ha abierto y te respondemos enseguida.</p>
+        <p class="fine">Usamos tus datos solo para responderte. <a href="privacidad.html">Privacidad</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Reformas Roni, inicio"><svg class="mark" viewBox="0 0 100 46" aria-hidden="true"><path d="M5 40 21 24l7 7M30 44 50 24l20 20M72 31l7-7 16 16" fill="none" stroke="#ffb600" stroke-width="8.5" stroke-linejoin="miter"/></svg>
+      <span class="brand-txt">Reformasroni<small>Damos forma a tus ideas</small></span></a>
+        <p style="margin-top:18px;max-width:34ch">Reformas integrales y parciales en Toledo. Calidad, confianza y detalle en cada reforma.</p>
+        <div class="soc"><a href="https://www.tiktok.com/@reformasroni" target="_blank" rel="noopener" aria-label="TikTok de Reformas Roni"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3a4.3 4.3 0 0 1-3.2-1.5z"/></svg></a>
+        <a href="https://wa.me/34631002081" target="_blank" rel="noopener" aria-label="WhatsApp de Reformas Roni"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a></div>
+      </div>
+      <div><h4>Empresa</h4><a href="#nosotros">Sobre nosotros</a><a href="#obras">Proyectos</a><a href="#proceso">Cómo trabajamos</a><a href="#preguntas">Preguntas frecuentes</a></div>
+      <div><h4>Servicios</h4><a href="#servicios">Reformas y pintura</a><a href="#servicios">Cocinas y baños</a><a href="#servicios">Carpintería</a><a href="#servicios">Impermeabilización</a></div>
+      <div><h4>Contacto</h4><a href="tel:+34631002081">+34 631 002 081</a><a href="tel:+34614440805">+34 614 440 805</a><a href="mailto:Reformasroni@gmail.com">Reformasroni@gmail.com</a><a href="https://www.google.com/maps/search/?api=1&query=C%2F%20R%C3%ADo%20Cascajoso%202%2C%2045007%20Toledo" target="_blank" rel="noopener">C/ Río Cascajoso Nº2, Toledo</a></div>
+    </div>
+    <div class="foot__bottom"><span>© 2026 Reformasroni · Todos los derechos reservados.</span><span><a href="privacidad.html" style="display:inline">Política de privacidad</a> · <a href="privacidad.html#seguridad" style="display:inline">Política de seguridad</a></span></div>
+  </div>
+</footer>
+
+<a class="fwa" href="https://wa.me/34631002081?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20reforma." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto de la obra">
+  <button class="x" type="button" aria-label="Cerrar">×</button>
+  <button class="pv" type="button" aria-label="Anterior">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="nx" type="button" aria-label="Siguiente">›</button>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol></svg>
+
+<script>
+(()=>{
+const WA='34631002081';
+const U='img/';
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* header */
+const top=$('#top');let last=0;
+addEventListener('scroll',()=>{const y=scrollY;top.classList.toggle('solid',y>40);top.classList.toggle('hide',y>last&&y>500&&!document.body.classList.contains('menu-open'));last=y},{passive:true});
+const burger=$('.burger');
+burger.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');burger.setAttribute('aria-expanded',o)});
+$$('.mnav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');burger.setAttribute('aria-expanded',false)}));
+
+/* projects */
+const P=[
+ {f:'cocina-madrid.webp',t:'Cocina moderna',z:'Madrid',c:'cb',k:'Cocina'},
+ {f:'piso-reformado.webp',t:'De piso antiguo a hogar moderno y funcional',z:'Reforma integral',c:'viv',k:'Vivienda',s:'big'},
+ {f:'bano-resina.webp',t:'Baño completo con plato de resina y cerámica de gran formato',z:'Mampara de cristal',c:'cb',k:'Baño',s:'tall'},
+ {f:'piscina-toledo.webp',t:'Reforma integral de piscina particular',z:'Toledo',c:'ext',k:'Exterior'},
+ {f:'oficina-madrid.webp',t:'Reforma integral de oficina de telecomunicaciones',z:'Madrid',c:'loc',k:'Oficina'},
+ {f:'cocina-blanca.webp',t:'Cocina limpia, moderna y totalmente funcional',z:'Llave en mano',c:'cb',k:'Cocina',s:'tall'},
+ {f:'cubierta-getafe.webp',t:'Impermeabilización y acondicionamiento de cubierta',z:'Getafe',c:'ext',k:'Cubierta'},
+ {f:'tienda-cosmetica.webp',t:'Puertas, armarios y muebles a medida para tienda de cosmética',z:'Carpintería',c:'loc',k:'Local'},
+ {f:'pladur-local.webp',t:'Pladur en local comercial',z:'Techos y tabiques',c:'loc',k:'Local'},
+ {f:'suelos-pintura.webp',t:'Nuevos suelos y pintura',z:'Escalera y acabados',c:'viv',k:'Vivienda'},
+ {f:'terraza-filtraciones.webp',t:'Terraza sin filtraciones',z:'Impermeabilización',c:'ext',k:'Terraza'},
+ {f:'alicatado.webp',t:'Alicatado con técnicas que alargan su vida útil',z:'Solados y alicatados',c:'viv',k:'Vivienda',s:'wide'}
+];
+const gal=$('#gal');
+gal.innerHTML=P.map((p,i)=>`<figure class="pj rv ${p.s||''}" data-c="${p.c}" data-i="${i}" tabindex="0" role="button" aria-label="Ampliar: ${p.t}"><img src="${U+p.f}" alt="${p.t}, ${p.z}" loading="lazy"><figcaption><small>${p.k}</small><b>${p.t}</b><span>${p.z}</span></figcaption></figure>`).join('');
+$$('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  $$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;
+  $$('.pj',gal).forEach(el=>{const show=f==='all'||el.dataset.c===f;el.classList.toggle('hidden',!show);el.classList.toggle('big',show&&f==='all'&&P[el.dataset.i].s==='big');el.classList.toggle('tall',show&&f==='all'&&P[el.dataset.i].s==='tall');el.classList.toggle('wide',show&&f==='all'&&P[el.dataset.i].s==='wide');if(show){el.classList.add('in')}});
+}));
+const lb=$('#lb'),lbi=$('img',lb),lbc=$('figcaption',lb);let cur=0,lastFocus;
+const vis=()=>$$('.pj:not(.hidden)',gal).map(e=>+e.dataset.i);
+const show=i=>{cur=i;const p=P[i];lbi.src=U+p.f;lbi.alt=p.t;lbc.innerHTML=`<small>${p.k} · ${p.z}</small>${p.t}`};
+const open=i=>{lastFocus=document.activeElement;show(i);lb.classList.add('open');$('.x',lb).focus()};
+const close=()=>{lb.classList.remove('open');lastFocus&&lastFocus.focus()};
+const step=d=>{const v=vis();show(v[(v.indexOf(cur)+d+v.length)%v.length])};
+gal.addEventListener('click',e=>{const f=e.target.closest('.pj');f&&open(+f.dataset.i)});
+gal.addEventListener('keydown',e=>{const f=e.target.closest('.pj');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+f.dataset.i)}});
+$('.x',lb).onclick=close;$('.pv',lb).onclick=()=>step(-1);$('.nx',lb).onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* build story */
+const layers=$$('[data-l]'),cap=$('#build-cap');
+const setBuild=n=>{layers.forEach(l=>l.classList.toggle('on',+l.dataset.l<=n));$$('.step').forEach(s=>s.classList.toggle('on',+s.dataset.s===n));cap.textContent=`Gremio ${n} de 7`};
+if(RM){layers.forEach(l=>l.classList.add('on'));$$('.step').forEach(s=>s.classList.add('on'))}
+else{const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setBuild(+e.target.dataset.s)}),{rootMargin:matchMedia('(max-width:900px)').matches?'-62% 0px -22% 0px':'-45% 0px -45% 0px'});$$('.step').forEach(s=>so.observe(s));setBuild(1)}
+
+/* helpers */
+const wa=t=>window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank','noopener');
+const err=(inp,bad)=>{const f=inp.closest('.field');f.classList.toggle('err',bad);const m=$('.field__err',f);if(m)m.hidden=!bad;return bad};
+const telOk=v=>v.replace(/\D/g,'').replace(/^34/,'').length>=9;
+
+/* booking */
+const days=$('#days'),times=$('#times'),sum=$('#b-summary');let dSel=null,tSel=null;
+const DN=['dom','lun','mar','mié','jue','vie','sáb'],MN=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const list=[];const d=new Date();d.setDate(d.getDate()+1);
+while(list.length<6){if(d.getDay()!==0)list.push(new Date(d));d.setDate(d.getDate()+1)}
+days.innerHTML=list.map((x,i)=>`<button type="button" class="day" data-i="${i}" aria-pressed="false">${DN[x.getDay()]}<b>${x.getDate()}</b>${MN[x.getMonth()]}</button>`).join('');
+const slots=['9:00','10:30','12:00','13:30','16:00','17:30','19:00','Me da igual'];
+times.innerHTML=slots.map(s=>`<button type="button" class="time" aria-pressed="false">${s}</button>`).join('');
+const upd=()=>{if(dSel!==null&&tSel){const x=list[dSel];sum.textContent=`Visita el ${['domingo','lunes','martes','miércoles','jueves','viernes','sábado'][x.getDay()]} ${x.getDate()} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][x.getMonth()]}${tSel==='Me da igual'?', a cualquier hora':' a las '+tSel}.`}else sum.textContent=dSel===null?'Elige un día y una hora.':'Ahora elige una hora.'};
+days.addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;$$('.day',days).forEach(x=>x.setAttribute('aria-pressed',x===b));dSel=+b.dataset.i;upd()});
+times.addEventListener('click',e=>{const b=e.target.closest('.time');if(!b)return;$$('.time',times).forEach(x=>x.setAttribute('aria-pressed',x===b));tSel=b.textContent;upd()});
+$('#booking').addEventListener('submit',e=>{e.preventDefault();
+  const n=$('#b-name'),t=$('#b-tel'),z=$('#b-zona');
+  const b1=err(n,!n.value.trim()),b2=err(t,!telOk(t.value));
+  if(dSel===null||!tSel){sum.textContent='Elige primero un día y una hora.';sum.parentElement.animate?.([{transform:'translateX(-4px)'},{transform:'translateX(4px)'},{transform:'none'}],{duration:250});return}
+  if(b1||b2)return;
+  wa(`Hola, soy ${n.value.trim()}. Quiero una visita gratuita para presupuesto.\n${sum.textContent}\n${z.value.trim()?'Lugar: '+z.value.trim()+'\n':''}Teléfono: ${t.value.trim()}`);
+  $('#b-ok').classList.add('show')});
+
+/* quiz */
+const quiz=$('#quiz'),pages=$$('.q-page',quiz),bars=$$('.q-steps i',quiz),next=$('#q-next'),back=$('#q-back'),send=$('#q-send');let qp=1;
+const go=n=>{qp=n;pages.forEach(p=>p.classList.toggle('on',+p.dataset.p===n));bars.forEach((b,i)=>b.classList.toggle('on',i<n));back.hidden=n===1;next.hidden=n===5;send.hidden=n!==5;if(n===5)$('#q-name').focus()};
+const answered=()=>{const p=pages[qp-1];const r=$$('input[type=radio]',p);return !r.length||r.some(x=>x.checked)};
+next.onclick=()=>{if(!answered()){pages[qp-1].animate?.([{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'none'}],{duration:260});return}go(qp+1)};
+back.onclick=()=>go(qp-1);
+quiz.addEventListener('change',e=>{if(e.target.type==='radio'&&qp<5)setTimeout(()=>go(qp+1),RM?0:260)});
+quiz.addEventListener('submit',e=>{e.preventDefault();const n=$('#q-name');if(err(n,!n.value.trim()))return;
+  const v=k=>(quiz.querySelector(`input[name=${k}]:checked`)||{}).value||'-';
+  const urg=v('plazo')==='Es urgente'?'⚠️ URGENTE\n':'';
+  wa(`${urg}Hola, soy ${n.value.trim()}. Quiero presupuesto:\n• Obra: ${v('tipo')}\n• Zona: ${v('zona')}\n• Metros: ${v('m2')}\n• Cuándo: ${v('plazo')}${$('#q-msg').value.trim()?'\n• Detalles: '+$('#q-msg').value.trim():''}`);
+  $('#q-ok').classList.add('show')});
+
+/* contact */
+let via='wa';$$('#contact [data-via]').forEach(b=>b.addEventListener('click',()=>via=b.dataset.via));
+$('#contact').addEventListener('submit',e=>{e.preventDefault();
+  const n=$('#c-name'),t=$('#c-tel'),m=$('#c-msg'),em=$('#c-mail');
+  const a=err(n,!n.value.trim()),b=err(t,!telOk(t.value)),c=err(m,!m.value.trim());if(a||b||c)return;
+  const txt=`Hola, soy ${n.value.trim()}.\n${m.value.trim()}\nTeléfono: ${t.value.trim()}${em.value.trim()?'\nCorreo: '+em.value.trim():''}`;
+  if(via==='mail')location.href=`mailto:Reformasroni@gmail.com?subject=${encodeURIComponent('Solicitud de reforma · '+n.value.trim())}&body=${encodeURIComponent(txt)}`;else wa(txt);
+  $('#c-ok').classList.add('show')});
+})();
+</script>
+</body>
+</html>

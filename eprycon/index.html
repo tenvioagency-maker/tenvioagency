@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EPRYCON · Constructora y promotora en Toledo desde 1989</title>
+<meta name="description" content="Constructora y promotora familiar de Mocejón (Toledo). Viviendas en venta en Toledo y Olías del Rey, parcelas en Villaseca de la Sagra y Mocejón, reformas y obra pública. Llama al 925 360 236.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d1b3a">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --ink:#1d1b3a; --ink2:#4b4a63; --indigo:#3a35a0; --indigo-l:#c9c7f2;
+  --brick:#c4532c; --brick-d:#a3401e; --brick-l:#f6dfd4;
+  --bg:#fbfbf9; --stone:#eceae5; --line:#d8d5ce; --white:#fff;
+  --f:"Archivo",system-ui,sans-serif; --m:"IBM Plex Mono",ui-monospace,monospace;
+  --wrap:1280px; --pad:clamp(18px,4vw,56px); --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--f);font-stretch:118%;font-weight:700;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(40px,5vw,74px)}
+h2{font-size:clamp(32px,3.5vw,50px)}
+h3{font-size:clamp(20px,1.7vw,24px);letter-spacing:-.015em;line-height:1.15}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--m);font-size:12.5px;letter-spacing:.02em;text-transform:uppercase}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--m);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--brick);margin-bottom:20px}
+.eyebrow b{font-weight:500;color:var(--ink2)}
+.lead{font-size:clamp(18px,1.4vw,20px);line-height:1.55;color:var(--ink2);max-width:52ch}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;z-index:200}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;font:600 16px/1 var(--f);text-decoration:none;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),transform .2s var(--ease)}
+.btn:hover{background:var(--brick);border-color:var(--brick)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.brick{background:var(--brick);border-color:var(--brick)}
+.btn.brick:hover{background:var(--brick-d);border-color:var(--brick-d)}
+.btn svg{width:18px;height:18px;flex:none}
+.arrow{transition:transform .25s var(--ease)}
+a:hover .arrow,button:hover .arrow{transform:translateX(4px)}
+
+/* cabecera */
+header{position:sticky;top:0;z-index:50;background:rgba(251,251,249,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-color:var(--line)}
+.hbar{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo .w{font:800 27px/1 var(--f);font-stretch:125%;letter-spacing:.01em;color:var(--indigo);position:relative}
+.logo .w i{font-style:normal;color:var(--brick);position:relative}
+.logo .w i::before{content:"";position:absolute;left:50%;top:-6px;width:20px;height:7px;transform:translateX(-50%);border-top:3px solid var(--brick);border-left:3px solid transparent;border-right:3px solid transparent;clip-path:polygon(0 100%,50% 0,100% 100%,82% 100%,50% 35%,18% 100%)}
+.logo .s{font-family:var(--m);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-top:5px}
+nav.main{display:flex;gap:26px;margin-left:auto}
+nav.main a{text-decoration:none;font-size:15px;font-weight:500;position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--brick);transition:right .3s var(--ease)}
+nav.main a:hover::after{right:0}
+.hcall{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.15}
+.hcall small{font-family:var(--m);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.hcall b{font-size:18px;font-stretch:110%}
+.menu-btn{display:none;margin-left:auto;background:none;border:1.5px solid var(--ink);height:44px;padding:0 14px;font:600 15px var(--f);cursor:pointer}
+@media(max-width:1020px){nav.main,.hcall{display:none}.menu-btn{display:block}
+  header.open nav.main{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px var(--pad) 18px}
+  header.open nav.main a{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px}}
+
+/* hero */
+.hero{position:relative;padding:clamp(30px,5vw,64px) 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,64px);align-items:stretch}
+.hero h1 .br{color:var(--brick)}
+.hero .lead{margin:26px 0 30px}
+.finder{background:var(--white);border:1px solid var(--line);padding:20px 22px 22px;max-width:560px}
+.finder .mono{color:var(--ink2);margin-bottom:12px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:11px 16px;font:600 15px var(--f);cursor:pointer;text-decoration:none;display:inline-flex;gap:8px;align-items:center;transition:border-color .2s,background .2s,color .2s}
+.chip:hover{border-color:var(--ink);background:var(--ink);color:#fff}
+.chip small{font-family:var(--m);font-size:11px;font-weight:400;opacity:.7}
+.hero-img{position:relative;min-height:520px;overflow:hidden;background:var(--stone)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:38% 50%;transform:scale(1.06);animation:settle 1.8s var(--ease) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.tag{position:absolute;left:18px;bottom:18px;right:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;background:var(--white);padding:14px 16px;border-left:4px solid var(--brick)}
+.tag b{display:block;font-size:17px;font-stretch:110%;line-height:1.2}
+.tag span{font-size:14px;color:var(--ink2)}
+.tag .pr{text-align:right;white-space:nowrap}
+.tag .pr small{display:block;font-family:var(--m);font-size:11px;text-transform:uppercase;color:var(--ink2)}
+.tag .pr strong{font-size:24px;font-stretch:115%}
+.dims{position:absolute;inset:0;pointer-events:none}
+.facts{margin-top:clamp(36px,5vw,64px);border-top:1.5px solid var(--ink);display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:20px 20px 22px 0;border-right:1px solid var(--line)}
+.facts div+div{padding-left:20px}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:clamp(28px,2.8vw,40px);font-stretch:120%;font-weight:700;letter-spacing:-.02em;line-height:1}
+.facts span{display:block;font-size:14.5px;color:var(--ink2);margin-top:8px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-img{aspect-ratio:4/3;min-height:0;order:-1}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:0}.facts div:nth-child(3){padding-left:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+section{padding:clamp(72px,9vw,130px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+@media(max-width:900px){.sec-head{grid-template-columns:1fr}}
+
+/* en venta */
+.sale{display:grid;gap:clamp(20px,2.5vw,32px)}
+.listing{display:grid;grid-template-columns:1.25fr 1fr;background:var(--white);border:1px solid var(--line);transition:box-shadow .35s var(--ease)}
+.listing:hover{box-shadow:0 24px 50px -30px rgba(29,27,58,.35)}
+.listing:nth-child(even){grid-template-columns:1fr 1.25fr}
+.listing:nth-child(even) .l-img{order:2}
+.l-img{position:relative;overflow:hidden;background:var(--stone);min-height:340px}
+.l-img.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.l-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.listing:hover .l-img img{transform:scale(1.035)}
+.badge{position:absolute;top:16px;left:16px;background:var(--ink);color:#fff;font-family:var(--m);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:7px 10px}
+.badge.new{background:var(--brick)}
+.l-img.plan .badge{left:auto;right:16px;top:auto;bottom:16px}
+.l-body{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column}
+.l-body .mono{color:var(--brick);margin-bottom:12px}
+.l-body h3{font-size:clamp(26px,2.4vw,36px);margin-bottom:12px}
+.l-body p{color:var(--ink2);font-size:16px}
+.spec{margin:22px 0 26px;display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.spec div{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.spec div:nth-child(odd){padding-right:16px;border-right:1px solid var(--line)}
+.spec div:nth-child(even){padding-left:16px}
+.spec dt{font-family:var(--m);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2);align-self:center}
+.spec dd{margin:0;font-weight:600;text-align:right}
+.l-foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.price small{display:block;font-family:var(--m);font-size:11px;text-transform:uppercase;color:var(--ink2)}
+.price b{font-size:clamp(28px,2.4vw,36px);font-stretch:118%;letter-spacing:-.02em}
+.price em{font-style:normal;font-size:14px;color:var(--ink2)}
+@media(max-width:860px){.listing,.listing:nth-child(even){grid-template-columns:1fr}.listing:nth-child(even) .l-img{order:0}.l-img{min-height:0;aspect-ratio:16/10}}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.5vw,32px)}
+.mini{background:var(--white);border:1px solid var(--line);padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center}
+.mini>svg{width:150px;height:150px}
+.mini h3{margin:6px 0 8px}
+.mini p{color:var(--ink2);font-size:15.5px;margin-bottom:16px}
+.mini .mono{color:var(--brick)}
+.tlink{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--brick);padding-bottom:2px;display:inline-flex;gap:8px;align-items:center}
+@media(max-width:860px){.extra{grid-template-columns:1fr}.mini{grid-template-columns:96px 1fr;gap:18px}.mini>svg{width:96px;height:96px}}
+
+/* familia */
+.family{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.family .eyebrow{color:#ff9a76}.family .eyebrow b{color:var(--indigo-l)}
+.fam-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.family .lead{color:#cfcde3;margin-top:24px}
+.people{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3d3b63}
+.people div{padding:18px 16px 0 0}
+.people b{display:block;font-size:20px;font-stretch:112%}
+.people span{font-size:14px;color:#a9a7c6}
+.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.values span{border:1px solid #4a4878;padding:7px 12px;font-size:14px;color:#dcdaf0}
+.ruler{position:relative;border:1px dashed #5c5a8c;padding:30px 26px 26px}
+.ruler .cota{position:absolute;top:-10px;left:22px;background:var(--ink);padding:0 8px;font-family:var(--m);font-size:11.5px;letter-spacing:.06em;color:var(--indigo-l);text-transform:uppercase}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:90px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid #34325a}
+.tl li:last-child{border-bottom:0}
+.tl .y{font-family:var(--m);font-size:13px;color:#ff9a76;padding-top:3px}
+.tl b{display:block;font-size:18px;font-stretch:110%;margin-bottom:3px}
+.tl p{font-size:15px;color:#b9b7d4}
+@media(max-width:900px){.fam-grid{grid-template-columns:1fr}.people{grid-template-columns:1fr}.people div{padding:14px 0;border-bottom:1px solid #34325a}}
+
+/* archivo de obras */
+.tabs{display:flex;flex-wrap:wrap;gap:0;border:1.5px solid var(--ink);width:max-content;max-width:100%}
+.tabs button{background:none;border:0;border-right:1.5px solid var(--ink);padding:12px 18px;font:600 15px var(--f);cursor:pointer;display:flex;gap:8px;align-items:center;color:var(--ink)}
+.tabs button:last-child{border-right:0}
+.tabs button small{font-family:var(--m);font-size:11.5px;font-weight:400;color:var(--ink2)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.tabs button[aria-selected=true] small{color:var(--indigo-l)}
+@media(max-width:700px){.tabs{width:100%;display:grid;grid-template-columns:1fr 1fr}.tabs button{border-right:0;border-bottom:1.5px solid var(--ink)}.tabs button:nth-child(odd){border-right:1.5px solid var(--ink)}.tabs button:nth-last-child(-n+2){border-bottom:0}}
+.archive{margin-top:28px;border-top:1.5px solid var(--ink);position:relative}
+.row{display:grid;grid-template-columns:64px 1.6fr 1fr 1fr 28px;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative;transition:padding .3s var(--ease),background .3s}
+.row:hover{padding-left:14px;background:var(--white)}
+.row .n{font-family:var(--m);font-size:12.5px;color:var(--ink2)}
+.row .t{font-size:clamp(17px,1.5vw,21px);font-weight:600;font-stretch:108%;letter-spacing:-.01em;line-height:1.25}
+.row .p,.row .k{font-size:15px;color:var(--ink2)}
+.row .k{font-family:var(--m);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.row .th{display:none}
+.row svg{width:20px;height:20px;color:var(--brick);opacity:0;transform:translateX(-8px);transition:.3s var(--ease)}
+.row:hover svg{opacity:1;transform:none}
+.row[hidden],.archive.short .row.x{display:none}
+.peek{position:fixed;left:0;top:0;width:300px;aspect-ratio:4/3;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .25s,transform .35s var(--ease);background:var(--stone);box-shadow:0 30px 60px -20px rgba(29,27,58,.45);overflow:hidden}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.peek img{width:100%;height:100%;object-fit:cover}
+@media(hover:none),(max-width:820px){.peek{display:none}
+  .row{grid-template-columns:84px 1fr;gap:4px 16px;padding:14px 0}.row:hover{padding-left:0}
+  .row .th{display:block;grid-row:span 3;width:84px;height:84px;object-fit:cover;background:var(--stone)}
+  .row .n,.row svg{display:none}.row .t{font-size:17px}}
+.more{margin-top:26px;display:flex;gap:16px;flex-wrap:wrap;align-items:center;color:var(--ink2);font-size:15px}
+
+/* casco */
+.casco{background:var(--stone)}
+.casco-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,20px)}
+.ph{position:relative;overflow:hidden;background:#dcd8cf;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.ph:hover img{transform:scale(1.04)}
+.ph figcaption{position:absolute;left:0;bottom:0;background:var(--white);padding:10px 14px;font-size:14.5px;font-weight:600;max-width:90%}
+.ph figcaption small{display:block;font-family:var(--m);font-size:11px;font-weight:400;text-transform:uppercase;color:var(--brick)}
+.c1{grid-column:1/8;grid-row:1/3;aspect-ratio:auto;min-height:520px}
+.c2{grid-column:8/13;aspect-ratio:5/4}
+.c3{grid-column:8/13;aspect-ratio:5/4}
+.casco-text{grid-column:1/13;display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:clamp(28px,3vw,44px);align-items:start}
+.casco-text p{color:var(--ink2)}
+@media(max-width:900px){.c1,.c2,.c3{grid-column:1/13;grid-row:auto;min-height:0;aspect-ratio:4/3}.casco-text{grid-template-columns:1fr}}
+
+/* mapa */
+.map-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.mapbox{position:relative;background:var(--white);border:1px solid var(--line);padding:10px}
+.mapbox svg{width:100%;height:auto}
+.pin{cursor:pointer}
+.pin circle.halo{fill:var(--brick);opacity:.18;transform-box:fill-box;transform-origin:center;animation:pulse 2.6s var(--ease) infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.35}80%,100%{transform:scale(1.9);opacity:0}}
+.pin circle.dot{fill:var(--brick);stroke:#fff;stroke-width:3;transition:r .2s}
+.pin.on circle.dot{fill:var(--ink)}
+.pin text{font-family:var(--f);font-weight:700;font-size:17px;fill:var(--ink);font-stretch:112%}
+.pin text.c{font-family:var(--m);font-weight:400;font-size:11.5px;fill:var(--ink2)}
+.place{border-top:1.5px solid var(--ink);padding-top:18px;min-height:280px}
+.place h3{font-size:clamp(28px,2.6vw,38px);margin:4px 0 10px}
+.place ul{list-style:none;margin:16px 0 0;padding:0}
+.place li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;justify-content:space-between;gap:12px}
+.place li span{font-family:var(--m);font-size:11.5px;text-transform:uppercase;color:var(--ink2);white-space:nowrap;padding-top:3px}
+.place-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.place-tabs button{border:1.5px solid var(--line);background:none;padding:8px 12px;font:600 14px var(--f);cursor:pointer;color:var(--ink)}
+.place-tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media(max-width:900px){.map-grid{grid-template-columns:1fr}}
+
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);counter-reset:s}
+.step{padding:26px 22px 8px 0;position:relative}
+.step+.step{padding-left:22px;border-left:1px dashed var(--line)}
+.step .mono{color:var(--brick);display:block;margin-bottom:28px}
+.step h3{margin-bottom:10px}
+.step p{color:var(--ink2);font-size:15.5px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.step,.step+.step{padding:22px 0;border-left:0;border-bottom:1px dashed var(--line)}}
+
+/* guías */
+.guides{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,22px)}
+.guide{text-decoration:none;display:flex;flex-direction:column;gap:12px;padding:22px;background:var(--white);border:1px solid var(--line);min-height:230px;transition:border-color .25s,transform .3s var(--ease)}
+.guide:hover{border-color:var(--ink);transform:translateY(-3px)}
+.guide .mono{color:var(--brick)}
+.guide b{font-size:18px;font-stretch:108%;line-height:1.25;letter-spacing:-.01em}
+.guide span{margin-top:auto;font-size:14.5px;font-weight:600;display:flex;gap:8px;align-items:center}
+@media(max-width:1000px){.guides{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.guides{grid-template-columns:1fr}.guide{min-height:0}}
+
+/* contacto */
+.contact{background:var(--brick);color:#fff}
+.contact .eyebrow{color:#ffe2d6}.contact .eyebrow b{color:#fff}
+.ct-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.contact .lead{color:#ffe7dd;margin-top:22px}
+.direct{margin-top:34px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.35)}
+.direct a,.direct div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.35);text-decoration:none;font-size:18px;font-weight:600}
+.direct span{font-family:var(--m);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:#ffe2d6;font-weight:400;padding-top:4px}
+form.q{background:var(--white);color:var(--ink);padding:clamp(22px,3vw,36px)}
+.q fieldset{border:0;margin:0 0 20px;padding:0}
+.q legend{font-family:var(--m);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);margin-bottom:10px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:inline-block;border:1.5px solid var(--line);padding:10px 14px;font-size:15px;font-weight:600;cursor:pointer;transition:.2s}
+.opts input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.opts input:focus-visible+span{outline:2px solid var(--brick);outline-offset:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.q input[type=text],.q input[type=tel]{width:100%;height:50px;border:1.5px solid var(--line);padding:0 14px;font:500 16px var(--f);background:var(--bg)}
+.q input[type=text]:focus,.q input[type=tel]:focus{border-color:var(--ink);outline:none}
+.q .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.preview{margin:18px 0;padding:14px 16px;background:var(--stone);font-family:var(--m);font-size:12.5px;line-height:1.6;white-space:pre-wrap;color:var(--ink2);border-left:3px solid var(--brick)}
+.send{display:flex;flex-wrap:wrap;gap:10px}
+.fine{font-size:12.5px;color:var(--ink2);margin-top:12px}
+@media(max-width:900px){.ct-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#bdbbd6;padding:56px 0 110px;font-size:15px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer .logo .w{color:#fff}footer .logo .s{color:#9e9cc0}
+footer h4{margin:0 0 12px;font-family:var(--m);font-size:11.5px;font-weight:400;text-transform:uppercase;letter-spacing:.08em;color:#8d8bb0}
+footer a{text-decoration:none;display:block;padding:3px 0;color:#e4e3f2}
+footer a:hover{color:#ff9a76}
+.f-bottom{margin-top:40px;padding-top:20px;border-top:1px solid #34325a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#8d8bb0}
+@media(max-width:900px){.f-grid{grid-template-columns:1fr 1fr}}
+
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1fr 1fr;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:58px;color:#fff;text-decoration:none;font-weight:600}
+.mbar a+a{background:var(--brick)}
+.mbar svg{width:18px;height:18px}
+@media(max-width:820px){.mbar{display:grid}}
+
+@media(max-width:560px){.tag{flex-direction:column;align-items:flex-start}.tag .pr{text-align:left}.spec{grid-template-columns:1fr}.spec div:nth-child(odd){border-right:0;padding-right:0}.spec div:nth-child(even){padding-left:0}.eyebrow{flex-wrap:wrap;gap:4px 10px}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+</style>
+</head>
+<body>
+<a class="skip" href="#venta">Saltar al contenido</a>
+
+<header id="top">
+  <div class="wrap hbar">
+    <a class="logo" href="#top" aria-label="EPRYCON, inicio"><span class="w">EPR<i>Y</i>CON</span><span class="s">Construcciones Eprycon, S.L.</span></a>
+    <nav class="main" aria-label="Principal">
+      <a href="#venta">En venta</a>
+      <a href="#familia">La empresa</a>
+      <a href="#obras">Obras</a>
+      <a href="#zona">Dónde</a>
+      <a href="#guias">Guías</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="hcall" href="tel:+34925360236"><small>Llámanos</small><b>925 360 236</b></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="top">Menú</button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow rv">Constructora y promotora <b>· Mocejón, Toledo · desde 1989</b></div>
+        <h1 class="rv d1">Casas hechas en Toledo, <span class="br">por la familia que las construye.</span></h1>
+        <p class="lead rv d2">Promovemos, construimos y vendemos viviendas en Toledo, Olías del Rey y Mocejón. También reformamos edificios en el Casco Histórico y hacemos obra pública. Sin intermediarios: hablas con quien levanta la casa.</p>
+        <div class="finder rv d3">
+          <span class="mono">¿Qué estás buscando?</span>
+          <div class="chips">
+            <a class="chip" href="#contacto" data-pick="Piso">Piso <small>desde 140.000 €</small></a>
+            <a class="chip" href="#contacto" data-pick="Chalet adosado">Chalet adosado <small>desde 210.000 €</small></a>
+            <a class="chip" href="#contacto" data-pick="Parcela">Parcela</a>
+            <a class="chip" href="#contacto" data-pick="Plaza de garaje">Garaje</a>
+            <a class="chip" href="#contacto" data-pick="Reforma u obra">Reforma u obra</a>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-img rv" style="margin:0">
+        <img src="img/624.webp" alt="Edificio Piedrabuena en Toledo, promoción de 9 viviendas de EPRYCON" fetchpriority="high">
+        <svg class="dims" viewBox="0 0 400 430" preserveAspectRatio="none" aria-hidden="true"><g stroke="#fff" stroke-width="1" stroke-dasharray="4 4" fill="none" opacity=".75"><path d="M24 20H376"/><path d="M24 14v12M376 14v12"/></g></svg>
+        <div class="tag"><div><b>Edificio Piedrabuena</b><span>9 viviendas en Toledo · 1, 2 y 3 dormitorios</span></div><div class="pr"><small>En venta, desde</small><strong>140.000 €</strong></div></div>
+      </figure>
+    </div>
+    <div class="facts">
+      <div class="rv"><b data-count="1989">1989</b><span>Año en que empezamos, en Mocejón</span></div>
+      <div class="rv d1"><b>3</b><span>Promociones de vivienda a la venta ahora</span></div>
+      <div class="rv d2"><b>4</b><span>Líneas: promoción, construcción, reforma y obra pública</span></div>
+      <div class="rv d3"><b>1</b><span>Familia al frente: Ángel, Angélica y Laura Ruano</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- EN VENTA -->
+<section id="venta">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">En venta ahora <b>· obra nueva</b></div><h2 class="rv">Viviendas que construimos nosotros.</h2></div>
+      <p class="lead rv">Te enviamos planos, memoria de calidades y formas de pago de cada promoción. Pide la información y te llamamos para enseñarte la obra.</p>
+    </div>
+    <div class="sale">
+      <article class="listing rv">
+        <div class="l-img"><img src="img/624.webp" alt="Edificio Piedrabuena, Toledo" loading="lazy"><span class="badge">En venta</span></div>
+        <div class="l-body">
+          <span class="mono">Toledo · Apartamentos</span>
+          <h3>9 viviendas en el Edificio Piedrabuena</h3>
+          <p>Apartamentos en una de las mejores zonas de Toledo, de 1, 2 y 3 dormitorios. Posibilidad de plaza de garaje y trastero.</p>
+          <dl class="spec">
+            <div><dt>Dormitorios</dt><dd>1, 2 o 3</dd></div>
+            <div><dt>Baños</dt><dd>Hasta 2</dd></div>
+            <div><dt>Garaje y trastero</dt><dd>Opcional</dd></div>
+            <div><dt>Construcción</dt><dd>Obra nueva</dd></div>
+          </dl>
+          <div class="l-foot"><div class="price"><small>Desde</small><b>140.000 €</b></div><a class="btn" href="#contacto" data-pick="Piso" data-promo="Edificio Piedrabuena (Toledo)">Pedir planos y precios <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <article class="listing rv">
+        <div class="l-img"><img src="img/630.webp" alt="Viviendas adosadas en Puerta de Alcántara, Olías del Rey" loading="lazy"><span class="badge">En venta</span></div>
+        <div class="l-body">
+          <span class="mono">Olías del Rey · Chalets adosados</span>
+          <h3>11 adosados en Puerta de Alcántara</h3>
+          <p>Viviendas modernas de una sola planta, con cubierta plana y fachada de mortero de cal y porcelánico. Suelo radiante y refrescante con aerotermia.</p>
+          <dl class="spec">
+            <div><dt>Dormitorios</dt><dd>3</dd></div>
+            <div><dt>Baños</dt><dd>2</dd></div>
+            <div><dt>Vivienda</dt><dd>≈ 98 m²</dd></div>
+            <div><dt>Parcela</dt><dd>≈ 150 m²</dd></div>
+          </dl>
+          <div class="l-foot"><div class="price"><small>Desde</small><b>210.000 €</b> <em>+ IVA</em></div><a class="btn" href="#contacto" data-pick="Chalet adosado" data-promo="Adosados Puerta de Alcántara (Olías del Rey)">Pedir planos y precios <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <article class="listing rv">
+        <div class="l-img plan"><svg viewBox="0 0 520 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Esquema de planta de un piso de la promoción">
+<defs><pattern id="g2" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#3a35a0" stroke-opacity=".12"/></pattern></defs>
+<rect width="520" height="360" fill="#f6dfd4"/><rect width="520" height="360" fill="url(#g2)"/>
+<g fill="none" stroke="#1d1b3a" stroke-width="6" stroke-linejoin="round"><path d="M80 70H440V300H80Z"/><path d="M250 70V180M250 220V300M80 190H160M200 190H250M330 180V300M330 180H440"/></g>
+<g fill="none" stroke="#c4532c" stroke-width="1.5" stroke-dasharray="5 5"><path d="M80 48H440M80 42v12M440 42v12"/><path d="M462 70V300M456 70h12M456 300h12"/></g>
+<g font-family="IBM Plex Mono" font-size="12" fill="#1d1b3a"><text x="110" y="135">SALÓN-COCINA</text><text x="278" y="135">DORMITORIO 1</text><text x="100" y="255">DORMITORIO 2</text><text x="262" y="255">BAÑO</text><text x="350" y="255">DORMITORIO 3</text></g>
+<text x="260" y="36" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" fill="#c4532c">ESQUEMA ORIENTATIVO · PLANOS REALES A PETICIÓN</text>
+</svg><span class="badge new">Próxima construcción</span></div>
+        <div class="l-body">
+          <span class="mono">Olías del Rey · Pisos</span>
+          <h3>Pisos en Travesía de la Fuente</h3>
+          <p>Próxima construcción de pisos de 1, 2 y 3 dormitorios, con trastero y plaza de garaje. Apúntate y te avisamos en cuanto abramos la venta.</p>
+          <dl class="spec">
+            <div><dt>Dormitorios</dt><dd>1, 2 o 3</dd></div>
+            <div><dt>Garaje y trastero</dt><dd>Incluidos</dd></div>
+            <div><dt>Zona</dt><dd>Olías del Rey</dd></div>
+            <div><dt>Estado</dt><dd>Próximamente</dd></div>
+          </dl>
+          <div class="l-foot"><div class="price"><small>Desde</small><b>145.000 €</b></div><a class="btn" href="#contacto" data-pick="Piso" data-promo="Pisos Travesía de la Fuente (Olías del Rey)">Apuntarme a la lista <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </article>
+      <div class="extra">
+        <div class="mini rv">
+          <svg viewBox="0 0 150 150" aria-hidden="true"><rect x="1" y="1" width="148" height="148" fill="#f6dfd4"/><g fill="none" stroke="#c4532c" stroke-width="1.5"><path d="M22 34h106v82H22z"/><path d="M75 34v82M22 75h106" stroke-dasharray="4 4"/></g><g stroke="#1d1b3a" stroke-width="1" fill="none"><path d="M22 22h106M22 18v8M128 18v8"/><path d="M138 34v82M134 34h8M134 116h8"/></g><text x="75" y="15" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#1d1b3a">PARCELA</text></svg>
+          <div><span class="mono">Villaseca de la Sagra · Mocejón</span><h3>Parcelas y terrenos</h3><p>Tenemos parcelas disponibles. Si quieres construir tu casa, te contamos superficies, precio y qué se puede hacer en cada una.</p><a class="tlink" href="#contacto" data-pick="Parcela">Preguntar por parcelas <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div class="mini rv d1">
+          <svg viewBox="0 0 150 150" aria-hidden="true"><rect x="1" y="1" width="148" height="148" fill="#eceae5"/><g fill="none" stroke="#1d1b3a" stroke-width="1.5"><path d="M30 28v94M60 28v94M90 28v94M120 28v94"/></g><rect x="66" y="52" width="18" height="34" rx="4" fill="#3a35a0"/><text x="75" y="112" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#1d1b3a">1-21</text></svg>
+          <div><span class="mono">Toledo · Sótano 1</span><h3>Plaza de garaje 1-21</h3><p>Plaza de garaje en venta en Toledo, en el sótano 1.</p><div class="l-foot" style="margin-top:6px"><div class="price"><small>Precio</small><b style="font-size:26px">6.500 €</b></div><a class="tlink" href="#contacto" data-pick="Plaza de garaje">Me interesa <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAMILIA -->
+<section class="family" id="familia">
+  <div class="wrap fam-grid">
+    <div>
+      <div class="eyebrow">La empresa <b>· desde junio de 1989</b></div>
+      <h2 class="rv">Más de 30 años construyendo en la provincia, con trato de familia.</h2>
+      <p class="lead rv">EPRYCON nació en Mocejón con un objetivo sencillo: construir toda clase de obras, bien hechas. Hoy la dirige Ángel Ruano junto a sus hijas, Angélica y Laura. Seguimos en Mocejón, con el mismo trato cercano del primer día.</p>
+      <div class="people rv">
+        <div><b>Ángel Ruano</b><span>Dirección</span></div>
+        <div><b>Angélica Ruano</b><span>Dirección</span></div>
+        <div><b>Laura Ruano</b><span>Dirección</span></div>
+      </div>
+      <div class="values rv"><span>Calidad</span><span>Seguridad</span><span>Compromiso</span><span>Proximidad</span><span>Sostenibilidad</span><span>Profesionalidad</span></div>
+    </div>
+    <div class="ruler rv d1">
+      <span class="cota">Lo que hacemos</span>
+      <ol class="tl">
+        <li><span class="y">01</span><div><b>Promoción de viviendas</b><p>Buscamos el suelo, proyectamos, construimos y vendemos. Adosados y pisos en Toledo, Olías del Rey y Mocejón.</p></div></li>
+        <li><span class="y">02</span><div><b>Construcción de chalets y casas</b><p>Viviendas unifamiliares por encargo en Toledo capital y provincia.</p></div></li>
+        <li><span class="y">03</span><div><b>Rehabilitación y reformas</b><p>Edificios y apartamentos en el Casco Histórico de Toledo: Alfileritos, Sillería, San Bartolomé, Bajada del Barco, Tintes.</p></div></li>
+        <li><span class="y">04</span><div><b>Obra pública</b><p>Aparcamientos, peatonalizaciones, aseos públicos y contenedores soterrados en Toledo.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHIVO -->
+<section id="obras">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Obras hechas <b>· archivo</b></div><h2 class="rv">Lo que hemos construido.</h2></div>
+      <p class="lead rv">Promociones vendidas, chalets por encargo, reformas en el Casco y obra pública. Pasa el ratón por cada obra para verla.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Tipo de obra">
+      <button role="tab" aria-selected="true" data-f="all">Todas <small id="c-all"></small></button>
+      <button role="tab" aria-selected="false" data-f="viv">Viviendas <small id="c-viv"></small></button>
+      <button role="tab" aria-selected="false" data-f="ref">Reformas <small id="c-ref"></small></button>
+      <button role="tab" aria-selected="false" data-f="pub">Obra pública <small id="c-pub"></small></button>
+    </div>
+    <div class="archive short" id="archive"></div>
+    <div class="more"><button class="btn ghost" id="showall" type="button">Ver las 34 obras</button><span>¿Quieres ver alguna obra en persona o hablar con quien vive en ella? Pregúntanos.</span></div>
+  </div>
+  <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+</section>
+
+<!-- CASCO -->
+<section class="casco" id="casco">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Rehabilitación <b>· Casco Histórico de Toledo</b></div><h2 class="rv">Reformar en el Casco tiene sus reglas. Las conocemos.</h2></div>
+      <p class="lead rv">Calles estrechas, fachadas protegidas, licencias especiales y acceso difícil para la obra. Hemos rehabilitado edificios y apartamentos en pleno centro de Toledo.</p>
+    </div>
+    <div class="casco-grid">
+      <figure class="ph c1 rv"><img src="img/145.webp" alt="Portada de piedra en calle Alfileritos, Toledo" loading="lazy"><figcaption><small>Calle Alfileritos</small>Apartamentos en el Casco Histórico</figcaption></figure>
+      <figure class="ph c2 rv d1"><img src="img/415.webp" alt="Edificio en calle San Bartolomé, Toledo" loading="lazy"><figcaption><small>Calle San Bartolomé</small>Rehabilitación de edificio</figcaption></figure>
+      <figure class="ph c3 rv d2"><img src="img/617.webp" alt="Apartamentos en Bajada del Barco, Toledo" loading="lazy"><figcaption><small>Bajada del Barco</small>5 apartamentos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section id="zona">
+  <div class="wrap map-grid">
+    <div class="mapbox rv">
+      <svg viewBox="0 0 640 440" role="img" aria-label="Mapa de las localidades donde trabaja EPRYCON">
+        <defs><pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3a35a0" stroke-opacity=".08"/></pattern></defs>
+        <rect width="640" height="440" fill="url(#gr)"/>
+        <path d="M640 236C560 230 520 214 468 222S380 262 330 268 250 300 214 330 170 392 132 384 96 344 60 352 18 372 0 368" fill="none" stroke="#9fb6d8" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+        <text x="520" y="252" font-family="IBM Plex Mono" font-size="11" fill="#5b7398" transform="rotate(-6 520 252)">RÍO TAJO</text>
+        <path d="M150 352 252 120 M252 120 L428 138 L548 92 M150 352 C230 300 330 200 428 138" fill="none" stroke="#1d1b3a" stroke-opacity=".18" stroke-width="2" stroke-dasharray="6 6"/>
+        <g class="pin" data-p="toledo" tabindex="0"><circle class="halo" cx="150" cy="352" r="22"/><circle class="dot" cx="150" cy="352" r="10"/><text x="172" y="358">Toledo</text><text class="c" x="172" y="376">28 OBRAS</text></g>
+        <g class="pin" data-p="olias" tabindex="0"><circle class="halo" cx="252" cy="120" r="22"/><circle class="dot" cx="252" cy="120" r="10"/><text x="200" y="90">Olías del Rey</text><text class="c" x="200" y="74">4 PROMOCIONES</text></g>
+        <g class="pin" data-p="mocejon" tabindex="0"><circle class="halo" cx="428" cy="138" r="22"/><circle class="dot" cx="428" cy="138" r="10"/><text x="404" y="182">Mocejón</text><text class="c" x="404" y="200">SEDE · PARCELAS</text></g>
+        <g class="pin" data-p="villaseca" tabindex="0"><circle class="halo" cx="548" cy="92" r="22"/><circle class="dot" cx="548" cy="92" r="10"/><text x="580" y="56" text-anchor="end">Villaseca de la Sagra</text><text class="c" x="580" y="40" text-anchor="end">CHALETS · PARCELAS</text></g>
+      </svg>
+    </div>
+    <div>
+      <div class="eyebrow">Dónde construimos <b>· provincia de Toledo</b></div>
+      <div class="place-tabs" role="group" aria-label="Localidad">
+        <button data-p="toledo" aria-pressed="true">Toledo</button>
+        <button data-p="olias" aria-pressed="false">Olías del Rey</button>
+        <button data-p="mocejon" aria-pressed="false">Mocejón</button>
+        <button data-p="villaseca" aria-pressed="false">Villaseca</button>
+      </div>
+      <div class="place" id="place" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PASOS -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Comprar con nosotros <b>· paso a paso</b></div><h2 class="rv">De la primera llamada a las llaves.</h2></div>
+      <p class="lead rv">Somos la promotora y la constructora. Por eso puedes preguntar cualquier cosa de la obra a quien la está haciendo.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="mono">Paso 01</span><h3>Nos cuentas qué buscas</h3><p>Por teléfono, WhatsApp o el formulario: zona, dormitorios, presupuesto y cuándo te quieres mudar.</p></div>
+      <div class="step rv d1"><span class="mono">Paso 02</span><h3>Te enviamos la información</h3><p>Planos, memoria de calidades, precios y formas de pago de la vivienda que encaja contigo.</p></div>
+      <div class="step rv d2"><span class="mono">Paso 03</span><h3>Visitas la obra</h3><p>Te enseñamos la promoción o la parcela y resolvemos dudas sobre acabados y plazos.</p></div>
+      <div class="step rv d3"><span class="mono">Paso 04</span><h3>Reservas tu vivienda</h3><p>Te explicamos la reserva y te acompañamos hasta la entrega de llaves.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GUÍAS -->
+<section id="guias" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Guías <b>· del blog de EPRYCON</b></div><h2 class="rv">Antes de comprar o construir, léete esto.</h2></div>
+    </div>
+    <div class="guides">
+      <a class="guide rv" href="https://www.eprycon.es/smartblog.html"><span class="mono">Ayudas 2026</span><b>Ayudas a la vivienda en Castilla-La Mancha 2026: guía completa</b><span>Leer guía <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="guide rv d1" href="https://www.eprycon.es/smartblog.html"><span class="mono">Primera vivienda</span><b>Menos impuestos y más facilidades para tu primera vivienda en Castilla-La Mancha</b><span>Leer guía <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="guide rv d2" href="https://www.eprycon.es/smartblog.html"><span class="mono">Unifamiliares</span><b>Qué tener en cuenta antes de construir tu vivienda unifamiliar</b><span>Leer guía <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="guide rv d3" href="https://www.eprycon.es/smartblog.html"><span class="mono">Fachadas</span><b>Los 5 revestimientos de fachada que mejor funcionan en la zona centro</b><span>Leer guía <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+  <div class="wrap ct-grid">
+    <div>
+      <div class="eyebrow">Contacto <b>· te contestamos nosotros</b></div>
+      <h2 class="rv">Cuéntanos qué buscas y te llamamos.</h2>
+      <p class="lead rv">Marca cuatro opciones y nos llega tu mensaje ya ordenado. Así te respondemos con la vivienda, la parcela o el presupuesto que te encaja, sin vueltas.</p>
+      <div class="direct rv">
+        <a href="tel:+34925360236"><span>Teléfono</span>925 360 236</a>
+        <a href="mailto:info@eprycon.es"><span>Email</span>info@eprycon.es</a>
+        <div><span>Oficina</span><p style="text-align:right">Avda. Castilla la Mancha, 70, nave 1<br>Mocejón (Toledo)</p></div>
+      </div>
+    </div>
+    <form class="q rv d1" id="q" novalidate>
+      <fieldset><legend>1 · Qué buscas</legend><div class="opts" data-k="busca">
+        <label><input type="radio" name="busca" value="Piso"><span>Piso</span></label>
+        <label><input type="radio" name="busca" value="Chalet adosado"><span>Chalet adosado</span></label>
+        <label><input type="radio" name="busca" value="Parcela"><span>Parcela</span></label>
+        <label><input type="radio" name="busca" value="Plaza de garaje"><span>Garaje</span></label>
+        <label><input type="radio" name="busca" value="Reforma u obra"><span>Reforma u obra</span></label>
+      </div></fieldset>
+      <fieldset><legend>2 · Dónde</legend><div class="opts">
+        <label><input type="radio" name="zona" value="Toledo"><span>Toledo</span></label>
+        <label><input type="radio" name="zona" value="Olías del Rey"><span>Olías del Rey</span></label>
+        <label><input type="radio" name="zona" value="Mocejón"><span>Mocejón</span></label>
+        <label><input type="radio" name="zona" value="Villaseca de la Sagra"><span>Villaseca</span></label>
+        <label><input type="radio" name="zona" value="Me da igual"><span>Me da igual</span></label>
+      </div></fieldset>
+      <fieldset><legend>3 · Presupuesto aproximado</legend><div class="opts">
+        <label><input type="radio" name="pres" value="Menos de 150.000 €"><span>&lt; 150.000 €</span></label>
+        <label><input type="radio" name="pres" value="150.000 – 200.000 €"><span>150–200.000 €</span></label>
+        <label><input type="radio" name="pres" value="Más de 200.000 €"><span>&gt; 200.000 €</span></label>
+        <label><input type="radio" name="pres" value="Aún no lo sé"><span>Aún no lo sé</span></label>
+      </div></fieldset>
+      <fieldset><legend>4 · Cuándo</legend><div class="opts">
+        <label><input type="radio" name="cuando" value="Lo antes posible"><span>Lo antes posible</span></label>
+        <label><input type="radio" name="cuando" value="En 3–6 meses"><span>En 3–6 meses</span></label>
+        <label><input type="radio" name="cuando" value="Más adelante"><span>Más adelante</span></label>
+      </div></fieldset>
+      <div class="two">
+        <label><span class="sr">Nombre</span><input type="text" name="nombre" placeholder="Tu nombre" autocomplete="name"></label>
+        <label><span class="sr">Teléfono</span><input type="tel" name="tel" placeholder="Tu teléfono" autocomplete="tel"></label>
+      </div>
+      <div class="preview" id="pv"></div>
+      <div class="send">
+        <a class="btn" id="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Enviar por WhatsApp</a>
+        <a class="btn ghost" id="ml" href="#">Enviar por email</a>
+      </div>
+      <p class="fine">Usaremos tus datos solo para responderte. Puedes pedir que los borremos cuando quieras.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><a class="logo" href="#top"><span class="w">EPR<i>Y</i>CON</span><span class="s">Construcciones Eprycon, S.L.</span></a><p style="margin-top:18px;max-width:34ch">Constructora y promotora familiar de Mocejón (Toledo), desde 1989.</p></div>
+      <div><h4>Viviendas</h4><a href="#venta">En venta</a><a href="#venta">Parcelas</a><a href="#obras">Obras hechas</a></div>
+      <div><h4>Empresa</h4><a href="#familia">Quiénes somos</a><a href="#casco">Casco Histórico</a><a href="#guias">Guías</a></div>
+      <div><h4>Contacto</h4><a href="tel:+34925360236">925 360 236</a><a href="mailto:info@eprycon.es">info@eprycon.es</a><span style="display:block;padding-top:3px">Avda. Castilla la Mancha, 70, nave 1, Mocejón</span></div>
+    </div>
+    <div class="f-bottom"><span>© 2026 Construcciones Eprycon, S.L.</span><span><a href="#" style="display:inline">Aviso legal</a> · <a href="#" style="display:inline">Privacidad</a> · <a href="#" style="display:inline">Cookies</a></span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:+34925360236"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Llamar</a><a href="#contacto">Pedir información</a></div>
+
+<script>
+// Número de WhatsApp de empresa: pendiente de que EPRYCON nos dé un móvil.
+const WA = "";
+const BIG=[128,145,415,441,451,467,442,617];
+const IMG = id => BIG.includes(id)?`img/${id}.webp`:`img/t${id}.webp`;
+const W = [
+ ["viv","Viviendas unifamiliares en C/ Bolivia, Urb. La Cuesta","Mocejón","Promoción vendida",556],
+ ["viv","7 viviendas en Urb. Puerta de Alcántara","Olías del Rey","Promoción vendida",621],
+ ["viv","13 viviendas en Puerta de Alcántara","Olías del Rey","Promoción vendida",618],
+ ["viv","Apartamentos en C/ Tintes, 2 y 4","Toledo","Promoción vendida",614],
+ ["viv","Viviendas unifamiliares adosadas","Toledo","Promoción vendida",494],
+ ["viv","Chalets en calle Ecuador","Toledo","Chalets",97],
+ ["viv","Chalets en Villaseca","Villaseca de la Sagra","Chalets",128],
+ ["viv","Casas particulares","Provincia de Toledo","Por encargo",165],
+ ["viv","Apartamentos en calle Andalucía","Toledo","Apartamentos",250],
+ ["viv","Chalets en calle Joan Miró","Toledo","Chalets",252],
+ ["viv","Chalets en calle Magallanes","Toledo","Chalets",253],
+ ["viv","Chalets en calle Cristóbal Colón","Toledo","Chalets",257],
+ ["viv","Chalets en calle Méjico","Toledo","Chalets",273],
+ ["viv","Viviendas en calle Panamá","Toledo","Viviendas",301],
+ ["viv","Viviendas y locales en calle Santa Bárbara","Toledo","Viviendas y locales",327],
+ ["viv","Viviendas en calle Alta","Toledo","Viviendas",358],
+ ["viv","Viviendas en calle Cristóbal Colón","Toledo","Viviendas",363],
+ ["viv","Chalets en calle Juan Pascual de Mena","Toledo","Chalets",387],
+ ["viv","Chalets en Paseo de los Molinos","Toledo","Chalets",414],
+ ["ref","5 apartamentos en Bajada del Barco","Casco Histórico, Toledo","Rehabilitación",617],
+ ["ref","Apartamentos en calle Alfileritos","Casco Histórico, Toledo","Rehabilitación",145],
+ ["ref","Apartamentos en calle Sillería","Casco Histórico, Toledo","Rehabilitación",365],
+ ["ref","Edificio en calle San Bartolomé","Casco Histórico, Toledo","Rehabilitación",415],
+ ["ref","Apartamentos en C/ Tintes, 12","Casco Histórico, Toledo","Rehabilitación",616],
+ ["ref","Vivienda en Villaseca","Villaseca de la Sagra","Reforma",441],
+ ["pub","Plaza de Zocodover","Toledo","Obra pública",451],
+ ["pub","Peatonalización de Puerta del Sol","Toledo","Obra pública",467],
+ ["pub","Parking del Paseo del Tránsito","Toledo","Obra pública",442],
+ ["pub","Aparcamiento de calle Dinamarca","Toledo","Obra pública",457],
+ ["pub","Aparcamiento Safón","Toledo","Obra pública",464],
+ ["pub","Aparcamiento de calle Santa Teresa","Toledo","Obra pública",472],
+ ["pub","Aseos públicos en el parque del Tránsito","Toledo","Obra pública",481],
+ ["pub","Ensanchamiento de la subida de la Granja","Toledo","Obra pública",474],
+ ["pub","Contenedores soterrados","Toledo","Obra pública",487]
+];
+const ar=document.getElementById('archive');
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+ar.innerHTML=W.map((w,i)=>`<a class="row${i>=10?' x':''}" href="#contacto" data-f="${w[0]}" data-img="${IMG(w[4])}"><img class="th" src="${IMG(w[4])}" alt="" loading="lazy"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${w[1]}</span><span class="p">${w[2]}</span><span class="k">${w[3]}</span>${arrow}</a>`).join('');
+const sa=document.getElementById('showall');sa.addEventListener('click',()=>{ar.classList.remove('short');sa.remove()});
+const cnt=f=>W.filter(w=>f==='all'||w[0]===f).length;
+['all','viv','ref','pub'].forEach(f=>document.getElementById('c-'+f).textContent=cnt(f));
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));ar.classList.remove('short');if(sa.isConnected)sa.remove();
+  const f=b.dataset.f;let k=0;
+  ar.querySelectorAll('.row').forEach(r=>{const s=f==='all'||r.dataset.f===f;r.hidden=!s;if(s)r.querySelector('.n').textContent=String(++k).padStart(2,'0')});
+}));
+// imagen que sigue al ratón
+const pk=document.getElementById('peek'),pi=pk.querySelector('img');let mx=0,my=0,px=0,py=0,raf;
+ar.addEventListener('mousemove',e=>{mx=e.clientX+170;my=e.clientY;if(!raf)loop()});
+ar.addEventListener('mouseover',e=>{const r=e.target.closest('.row');if(r){pi.src=r.dataset.img;pk.classList.add('on')}});
+ar.addEventListener('mouseleave',()=>pk.classList.remove('on'));
+function loop(){px+=(mx-px)*.18;py+=(my-py)*.18;pk.style.left=px+'px';pk.style.top=py+'px';raf=Math.abs(mx-px)+Math.abs(my-py)>.5?requestAnimationFrame(loop):0}
+
+// mapa
+const P={
+ toledo:{t:"Toledo",s:"Capital y Casco Histórico",i:[["Edificio Piedrabuena · 9 viviendas","En venta"],["Rehabilitaciones en el Casco Histórico","5 obras"],["Chalets y viviendas en la ciudad","14 obras"],["Plaza de Zocodover, Puerta del Sol, Tránsito…","9 obras públicas"],["Plaza de garaje, sótano 1","En venta"]]},
+ olias:{t:"Olías del Rey",s:"Obra nueva a 10 minutos de Toledo",i:[["11 adosados en Puerta de Alcántara","En venta"],["Pisos en Travesía de la Fuente","Próximamente"],["13 viviendas en Puerta de Alcántara","Vendida"],["7 viviendas en Urb. Puerta de Alcántara","Vendida"]]},
+ mocejon:{t:"Mocejón",s:"Nuestra casa desde 1989",i:[["Oficina: Avda. Castilla la Mancha, 70, nave 1","Sede"],["Viviendas adosadas en C/ Bolivia, Urb. La Cuesta","Vendidas"],["Parcelas y terrenos","Disponibles"]]},
+ villaseca:{t:"Villaseca de la Sagra",s:"Chalets, reformas y suelo",i:[["Chalets en Villaseca","Construidos"],["Reforma de vivienda","Hecha"],["Parcelas y terrenos","Disponibles"]]}
+};
+const pl=document.getElementById('place');
+function show(k){const d=P[k];pl.innerHTML=`<span class="mono" style="color:var(--brick)">${d.s}</span><h3>${d.t}</h3><ul>${d.i.map(x=>`<li>${x[0]}<span>${x[1]}</span></li>`).join('')}</ul>`;
+ document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',p.dataset.p===k));
+ document.querySelectorAll('.place-tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===k))}
+document.querySelectorAll('.pin,.place-tabs button').forEach(el=>{el.addEventListener('click',()=>show(el.dataset.p));el.addEventListener('keydown',e=>{if(e.key==='Enter')show(el.dataset.p)})});
+show('toledo');
+
+// formulario → WhatsApp / email
+const f=document.getElementById('q'),pv=document.getElementById('pv'),wa=document.getElementById('wa'),ml=document.getElementById('ml');let promo="";
+function msg(){const v=n=>(f.querySelector(`[name=${n}]:checked`)||{}).value;
+ const l=["Hola, EPRYCON. Os escribo desde la web."];
+ if(promo)l.push("Me interesa: "+promo);
+ l.push("Busco: "+(v('busca')||"—"),"Zona: "+(v('zona')||"—"),"Presupuesto: "+(v('pres')||"—"),"Cuándo: "+(v('cuando')||"—"));
+ const n=f.nombre.value.trim(),t=f.tel.value.trim();if(n)l.push("Me llamo "+n+".");if(t)l.push("Mi teléfono: "+t);
+ return l.join("\n")}
+function upd(){const m=msg();pv.textContent=m;wa.href=WA?`https://wa.me/${WA}?text=${encodeURIComponent(m)}`:`https://wa.me/?text=${encodeURIComponent(m)}`;ml.href=`mailto:info@eprycon.es?subject=${encodeURIComponent("Información desde la web")}&body=${encodeURIComponent(m)}`}
+f.addEventListener('input',upd);upd();
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const r=f.querySelector(`[name=busca][value="${a.dataset.pick}"]`);if(r)r.checked=true;promo=a.dataset.promo||"";upd()}));
+
+// cabecera y menú
+const h=document.querySelector('header'),mb=document.querySelector('.menu-btn');
+addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>8),{passive:true});
+mb.addEventListener('click',()=>{const o=h.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Cerrar':'Menú'});
+document.querySelectorAll('nav.main a').forEach(a=>a.addEventListener('click',()=>{h.classList.remove('open');mb.textContent='Menú'}));
+
+// aparición al hacer scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px"});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

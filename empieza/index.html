@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TENVIO · Empieza aquí</title>
+<meta name="claude:search" content="Landing de una sola pantalla para el enlace de la bio de Instagram, dirigida a empresas de reformas. El visitante elige su situación y responde un formulario de 7 pasos con una línea de progreso (gremio, equipo, plazo, facturación, nombre, móvil y email) y termina eligiendo hora para una llamada. Estilo oscuro con cuadrícula de plano de obra y acentos naranjas, tipo quiz o formulario por pasos.">
+<meta name="description" content="Para empresas de reformas en Toledo. Prueba 7 días gratis. Responde 7 preguntas y elige hora para una llamada de 15 min.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#10131A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='18' fill='%23FF4D2E'/%3E%3Cpath d='M12 24 L24 12 M14 12 H24 V22' stroke='%2310131A' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#10131A;--deep:#0B0D12;--cream:#F3F2EE;--orange:#FF4D2E;--blue:#2B3BFF;--lblue:#A9B0FF;--line:rgba(169,176,255,.12);--mute:rgba(243,242,238,.62);--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{height:100%}
+body{background:var(--dark);color:var(--cream);font:500 16px/1.45 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100dvh;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(130% 75% at 50% 0%,#000 25%,transparent 85%);-webkit-mask-image:radial-gradient(130% 75% at 50% 0%,#000 25%,transparent 85%)}
+body::after{content:"";position:fixed;left:-20vw;bottom:-20vh;width:70vw;height:50vh;z-index:-1;background:radial-gradient(closest-side,rgba(43,59,255,.22),transparent);pointer-events:none}
+
+.wrap{width:min(520px,100%);margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 22px max(22px,env(safe-area-inset-bottom));min-height:100dvh;display:flex;flex-direction:column}
+.screen{display:none;flex:1;flex-direction:column}
+.screen.on{display:flex}
+h1,h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.035em}
+h1 em,h2 em{font-style:normal;color:var(--orange)}
+.eyebrow{display:flex;align-items:center;gap:7px;font:600 13px "Instrument Sans";color:var(--lblue);margin-bottom:12px}
+
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:2px;font:800 22px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;color:var(--cream);text-decoration:none}
+.logo svg{width:19px;height:19px;margin-top:2px}
+.for{font-size:13.5px;color:var(--mute)}
+.hero{flex:1;display:flex;flex-direction:column;justify-content:center;padding:36px 0 12px}
+h1{font-size:clamp(42px,12.5vw,60px);line-height:.98;margin-bottom:16px}
+.sub{color:var(--mute);font-size:16.5px;margin-bottom:24px;max-width:30em}
+.choice{position:relative;display:flex;align-items:center;gap:14px;width:100%;text-align:left;border-radius:18px;padding:20px 18px;cursor:pointer;font-family:inherit;border:1px solid rgba(169,176,255,.25);background:rgba(243,242,238,.05);color:var(--cream);margin-bottom:12px;transition:transform .15s,filter .2s,border-color .2s;-webkit-tap-highlight-color:transparent}
+.choice b{display:block;font:800 21px/1.1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin-bottom:5px}
+.choice span.s{display:block;font-size:14px;opacity:.75}
+.choice .go{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(243,242,238,.1);font-size:18px}
+.choice.main{background:var(--orange);border-color:var(--orange);color:var(--dark)}
+.choice.main span.s{opacity:.8}
+.choice.main .go{background:var(--dark);color:var(--cream)}
+.badge{position:absolute;top:-10px;right:16px;background:var(--dark);color:var(--cream);border:1px solid rgba(243,242,238,.3);font:600 11.5px "Instrument Sans";padding:3px 9px;border-radius:99px}
+.choice:active{transform:scale(.985)}
+@media (hover:hover){.choice:hover{filter:brightness(1.06);border-color:rgba(255,77,46,.7)}}
+.how{display:inline-flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-size:14.5px;margin:10px 0 0;font-weight:600}
+.how i{width:30px;height:30px;border-radius:50%;border:1px dashed var(--lblue);display:grid;place-items:center;font-style:normal;color:var(--orange);font-size:12px}
+.how small{color:var(--mute);font-weight:500}
+.proof{margin-top:26px;padding-top:16px;border-top:1px dashed rgba(169,176,255,.3);font-size:14px;color:var(--mute)}
+.proof strong{color:var(--cream)}
+
+.ftop{display:flex;align-items:center;gap:14px;min-height:44px}
+.back{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(169,176,255,.3);background:rgba(243,242,238,.05);color:var(--cream);font-size:18px;cursor:pointer}
+.track{flex:1;height:30px}
+.track svg{width:100%;height:100%;overflow:visible}
+.track .base{stroke:rgba(169,176,255,.35);stroke-dasharray:3 4;fill:none;stroke-width:1.5}
+.track .fill{stroke:var(--orange);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke-dashoffset .6s var(--ease)}
+.track circle{fill:var(--orange)}
+.num{font:600 13px "Instrument Sans";color:var(--mute);min-width:28px;text-align:right}
+.q{display:none;flex:1;flex-direction:column;padding-top:28px}
+.q.on{display:flex;animation:in .45s var(--ease) both}
+.q.on.rev{animation-name:inr}
+@keyframes in{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes inr{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
+.hint{color:var(--mute);margin-bottom:6px}
+.opts{display:grid;gap:10px;margin-top:20px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:rgba(243,242,238,.04);border:1px solid rgba(169,176,255,.22);color:var(--cream);border-radius:14px;padding:16px;font:600 16.5px/1.25 "Instrument Sans";cursor:pointer;transition:background .2s,border-color .2s,transform .12s;-webkit-tap-highlight-color:transparent}
+.opt::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(169,176,255,.6);transition:.2s}
+@media (hover:hover){.opt:hover{background:rgba(255,77,46,.07);border-color:rgba(255,77,46,.55)}}
+.opt:active{transform:scale(.985)}
+.opt.sel{background:rgba(255,77,46,.12);border-color:var(--orange)}
+.opt.sel::before{border:6px solid var(--orange)}
+.field{width:100%;background:transparent;border:0;border-bottom:2px solid rgba(169,176,255,.45);color:var(--cream);font:600 24px "Instrument Sans";padding:14px 0 10px;outline:none;margin-top:22px;border-radius:0;transition:border-color .2s}
+.field.small{font-size:18px}
+.field::placeholder{color:rgba(243,242,238,.3)}
+.field:focus,.field.bad{border-color:var(--orange)}
+.err{color:#FF8A73;font-size:14px;margin-top:8px}
+.legal{font-size:13px;color:var(--mute);margin-top:22px}
+.legal a{color:var(--lblue)}
+.spacer{flex:1;min-height:24px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;border:0;border-radius:16px;padding:10px 10px 10px 22px;background:var(--cream);color:var(--dark);font:700 17px "Instrument Sans";cursor:pointer;text-decoration:none;position:sticky;bottom:max(14px,env(safe-area-inset-bottom))}
+.cta i{width:40px;height:40px;border-radius:12px;background:var(--dark);color:var(--cream);display:grid;place-items:center;font-style:normal}
+.cta.or{background:var(--orange)}
+.cta:active{transform:scale(.985)}
+.link2{display:block;text-align:center;color:var(--lblue);font-weight:600;margin-top:16px;text-decoration:none}
+.small-foot{text-align:center;font-size:12px;color:rgba(243,242,238,.4);padding-top:18px}
+.small-foot a{color:rgba(243,242,238,.65)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="screen on" id="start">
+    <div class="head">
+      <a class="logo" href="https://tenvioagency.es/" aria-label="TENVIO">tenvi<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#FF4D2E"/><path d="M12 24 L24 12 M14 12 H24 V22" stroke="#10131A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+      <span class="for">Para empresas de reformas</span>
+    </div>
+    <div class="hero">
+      <div class="eyebrow"><svg width="16" height="10" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 9 L6 4 L9 7 L15 1" stroke="#A9B0FF" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Reformas en Toledo</div>
+      <h1>Llenamos tu agenda de <em>presupuestos.</em></h1>
+      <p class="sub">Prueba 7 días gratis. ¿En qué punto estás ahora mismo?</p>
+      <button class="choice main" type="button" data-sit="Necesito más obras"><span class="badge">60 seg</span><span><b>Necesito más obras</b><span class="s">Mira si tu zona sigue libre</span></span><span class="go">→</span></button>
+      <button class="choice" type="button" data-sit="Ya voy lleno"><span><b>Ya voy lleno</b><span class="s">Cambia obras pequeñas por otras más grandes</span></span><span class="go">→</span></button>
+      <a class="how" href="https://tenvioagency.es/" target="_blank" rel="noopener"><i>▶</i>Mira cómo funciona <small>· web completa</small></a>
+      <p class="proof">Trabajamos con <strong>una sola empresa por gremio y zona.</strong> Agencia de Toledo especializada en reformas.</p>
+    </div>
+  </section>
+
+  <section class="screen" id="form">
+    <div class="ftop">
+      <button class="back" id="back" type="button" aria-label="Atrás">←</button>
+      <div class="track" aria-hidden="true"><svg viewBox="0 0 240 30" preserveAspectRatio="none"><polyline class="base" id="base"/><polyline class="fill" id="fill"/><circle id="dot" r="4"/></svg></div>
+      <span class="num" id="num" aria-live="polite">1/7</span>
+    </div>
+
+    <form id="f" novalidate autocomplete="on" style="display:flex;flex-direction:column;flex:1">
+      <div class="q" data-q="1">
+        <div class="eyebrow">Tu gremio</div>
+        <h2>¿A qué se dedica tu empresa?</h2>
+        <div class="opts" data-name="gremio">
+          <button class="opt" type="button">Reformas integrales</button>
+          <button class="opt" type="button">Ampliaciones y buhardillas</button>
+          <button class="opt" type="button">Cocinas y baños</button>
+          <button class="opt" type="button">Tejados y cubiertas</button>
+          <button class="opt" type="button">Exteriores: patios, jardín y accesos</button>
+          <button class="opt" type="button">Pintura</button>
+          <button class="opt" type="button">Fontanería y electricidad</button>
+          <button class="opt" type="button">Otro</button>
+        </div>
+      </div>
+
+      <div class="q" data-q="2">
+        <div class="eyebrow">Tu equipo</div>
+        <h2>¿Cuántas personas trabajan en la empresa?</h2>
+        <p class="hint">Contándote a ti.</p>
+        <div class="opts" data-name="equipo">
+          <button class="opt" type="button">Solo yo</button>
+          <button class="opt" type="button">2 a 5</button>
+          <button class="opt" type="button">6 a 15</button>
+          <button class="opt" type="button">16 o más</button>
+        </div>
+      </div>
+
+      <div class="q" data-q="3">
+        <div class="eyebrow">Plazo</div>
+        <h2>¿Cuándo quieres tener más obras en la agenda?</h2>
+        <div class="opts" data-name="plazo">
+          <button class="opt" type="button">Cuanto antes</button>
+          <button class="opt" type="button">En 1 a 3 meses</button>
+          <button class="opt" type="button">Solo estoy mirando</button>
+        </div>
+      </div>
+
+      <div class="q" data-q="4">
+        <div class="eyebrow">Facturación</div>
+        <h2>¿Cuánto factura la empresa al mes, más o menos?</h2>
+        <div class="opts" data-name="facturacion">
+          <button class="opt" type="button" data-low="1">Menos de 5.000 €</button>
+          <button class="opt" type="button">5.000 a 15.000 €</button>
+          <button class="opt" type="button">15.000 a 40.000 €</button>
+          <button class="opt" type="button">Más de 40.000 €</button>
+        </div>
+      </div>
+
+      <div class="q" data-q="5">
+        <div class="eyebrow">Casi está</div>
+        <h2>Buenas noticias. ¿Cómo te llamas?</h2>
+        <input class="field" id="nombre" name="nombre" autocomplete="given-name" placeholder="Tu nombre" enterkeyhint="next">
+        <p class="err" id="e5" hidden>Escribe tu nombre.</p>
+        <div class="spacer"></div>
+        <button class="cta" type="button" data-next="5">Continuar <i>→</i></button>
+      </div>
+
+      <div class="q" data-q="6">
+        <div class="eyebrow">Tu móvil</div>
+        <h2>Gracias. ¿A qué móvil te llamamos?</h2>
+        <input class="field" id="movil" name="movil" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000" enterkeyhint="next">
+        <p class="err" id="e6" hidden>Pon un móvil de 9 cifras.</p>
+        <div class="spacer"></div>
+        <button class="cta" type="button" data-next="6">Continuar <i>→</i></button>
+      </div>
+
+      <div class="q" data-q="7">
+        <div class="eyebrow">Último paso</div>
+        <h2>¿Dónde te enviamos la cita?</h2>
+        <input class="field" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tu@empresa.es">
+        <p class="err" id="e7" hidden>Revisa el email.</p>
+        <input id="empresa" name="empresa" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <input class="field small" id="web" name="web" autocomplete="url" placeholder="Web o Instagram (opcional)">
+        <p class="legal">Al continuar aceptas que TENVIO te contacte por teléfono, SMS, WhatsApp y email sobre tu solicitud. <a href="https://tenvioagency.es/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
+        <div class="spacer"></div>
+        <button class="cta or" type="submit">Elegir hora <i>→</i></button>
+      </div>
+    </form>
+  </section>
+
+  <section class="screen" id="done">
+    <div class="hero">
+      <div class="eyebrow">Hecho</div>
+      <h2><span id="hola">Gracias</span>, ya casi está: <em>elige hora.</em></h2>
+      <p class="sub" style="margin-top:8px">Una llamada de 15 min para ver tu zona y si te encaja la prueba de 7 días. Sin compromiso.</p>
+      <a class="cta or" id="cal" href="https://calendly.com/tenvioagency/30min" target="_blank" rel="noopener" style="position:static">Elegir hora para la llamada <i>→</i></a>
+      <a class="link2" id="wa" href="https://wa.me/34689725031" target="_blank" rel="noopener">Prefiero que me escribáis</a>
+    </div>
+  </section>
+
+  <section class="screen" id="nofit">
+    <div class="hero">
+      <div class="eyebrow">Gracias por ser sincero</div>
+      <h2>Todavía no es <em>el momento.</em></h2>
+      <p class="sub" style="margin-top:8px">Trabajamos con empresas que facturan más de 5.000 € al mes. Por debajo, la inversión en anuncios (de 500 a 1.000 € al mes, que se paga aparte a Meta) sería difícil de recuperar.</p>
+      <p class="sub">Cuando pases de 5.000 € al mes, vuelve y miramos si tu zona sigue libre.</p>
+      <a class="link2" href="#" id="nfback" style="text-align:left">← Cambiar mi respuesta</a>
+    </div>
+  </section>
+
+  <footer class="small-foot">Los resultados dependen de cada negocio. TENVIO no garantiza resultados concretos. · <a href="https://tenvioagency.es/privacidad.html">Privacidad</a></footer>
+</div>
+
+<script>
+{
+  const TOTAL = 7, WA = '34689725031', CAL = 'https://calendly.com/tenvioagency/30min';
+  // URL de la aplicación web de Apps Script que guarda en la hoja y avisa por email (pegar aquí)
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycby_FVcAA0_VTHBAyMQdgRuzyKtbTeFrX5Mo1flQGKoic26EMMNJA2cloCwNHzknJdta/exec';
+  const save = d => { if (!ENDPOINT) return; try { fetch(ENDPOINT, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body: JSON.stringify(d), keepalive:true}).catch(()=>{}); } catch(e){} };
+  const $ = s => document.querySelector(s);
+  const screens = ['start','form','done','nofit'];
+  const qs = [...document.querySelectorAll('.q')];
+  const data = {};
+  let cur = 0;
+
+  const pts = [[0,26],[34,20],[68,23],[102,14],[136,17],[170,9],[204,11],[240,3]];
+  const poly = pts.map(p => p.join(',')).join(' ');
+  $('#base').setAttribute('points', poly);
+  const fill = $('#fill'); fill.setAttribute('points', poly);
+  let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0]-pts[i-1][0], pts[i][1]-pts[i-1][1]);
+  fill.style.strokeDasharray = len;
+
+  function show(id){ screens.forEach(s => $('#'+s).classList.toggle('on', s === id)); window.scrollTo({top:0}); }
+  function go(n, rev){
+    if (cur) qs[cur-1].classList.remove('on','rev');
+    cur = n;
+    const q = qs[n-1];
+    if (rev) q.classList.add('rev');
+    q.classList.add('on');
+    $('#num').textContent = n + '/' + TOTAL;
+    const target = len * n / TOTAL; let acc = 0, p = pts[pts.length-1];
+    for (let i = 1; i < pts.length; i++){
+      const d = Math.hypot(pts[i][0]-pts[i-1][0], pts[i][1]-pts[i-1][1]);
+      if (acc + d >= target){ const t = (target-acc)/d; p = [pts[i-1][0]+(pts[i][0]-pts[i-1][0])*t, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*t]; break; }
+      acc += d;
+    }
+    fill.style.strokeDashoffset = len - target;
+    $('#dot').setAttribute('cx', p[0]); $('#dot').setAttribute('cy', p[1]);
+    const f = q.querySelector('.field');
+    if (f && matchMedia('(hover:hover)').matches) setTimeout(() => f.focus(), 350);
+  }
+
+  document.querySelectorAll('.choice').forEach(b => b.addEventListener('click', () => {
+    data.situacion = b.dataset.sit; show('form'); go(1);
+    if (window.fbq) fbq('trackCustom','FormStart');
+  }));
+
+  document.querySelectorAll('.opts').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('.opt'); if (!b) return;
+    g.querySelectorAll('.opt').forEach(o => o.classList.remove('sel'));
+    b.classList.add('sel');
+    data[g.dataset.name] = b.textContent.trim();
+    const n = +g.closest('.q').dataset.q;
+    setTimeout(() => { if (b.dataset.low){ save(Object.assign({encaja:'No'}, data)); show('nofit'); } else go(n+1); }, 230);
+  }));
+
+  $('#back').addEventListener('click', () => { if (cur > 1) go(cur-1, true); else { qs[0].classList.remove('on'); cur = 0; show('start'); } });
+  $('#nfback').addEventListener('click', e => { e.preventDefault(); show('form'); go(4, true); });
+
+  const tel = v => v.replace(/[^\d+]/g,'').replace(/^(\+34|0034)/,'');
+  function check(n){
+    if (n === 5){ const ok = !!$('#nombre').value.trim(); $('#nombre').classList.toggle('bad',!ok); $('#e5').hidden = ok; if (ok) data.nombre = $('#nombre').value.trim(); return ok; }
+    if (n === 6){ const t = tel($('#movil').value), ok = /^[6789]\d{8}$/.test(t); $('#movil').classList.toggle('bad',!ok); $('#e6').hidden = ok; if (ok) data.movil = t; return ok; }
+    if (n === 7){ const v = $('#email').value.trim(), ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); $('#email').classList.toggle('bad',!ok); $('#e7').hidden = ok; if (ok){ data.email = v; data.web = $('#web').value.trim(); } return ok; }
+  }
+  document.querySelectorAll('[data-next]').forEach(b => b.addEventListener('click', () => { const n = +b.dataset.next; if (check(n)) go(n+1); }));
+  ['#nombre','#movil'].forEach((s,i) => $(s).addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); if (check(5+i)) go(6+i); } }));
+
+  $('#f').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!check(7)) return;
+    const L = {situacion:'Situación',gremio:'Gremio',equipo:'Equipo',plazo:'Plazo',facturacion:'Facturación/mes',nombre:'Nombre',movil:'Móvil',email:'Email',web:'Web'};
+    const txt = ['¡Hola! Vengo de Instagram y quiero ver si mi zona sigue libre.']
+      .concat(Object.keys(L).filter(k => data[k]).map(k => L[k] + ': ' + data[k])).join('\n');
+    $('#hola').textContent = data.nombre.split(' ')[0];
+    $('#wa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
+    $('#cal').href = CAL + '?' + new URLSearchParams({name: data.nombre, email: data.email, a1: txt});
+    save(Object.assign({encaja:'Sí', empresa: $('#empresa').value}, data));
+    if (window.fbq) fbq('track','Lead');
+    show('done');
+  });
+}
+</script>
+</body>
+</html>

@@ -838,6 +838,33 @@ input[type=range]{touch-action:pan-y}
 .enc-p .btn.sec{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.4)!important;color:#fff!important}
 .enc-p small{font-size:13px;color:#cfd3ff}
 @media(max-width:900px){.enc-g{grid-template-columns:minmax(0,1fr)}.enc-p{position:static}.enc-f{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,255,255,.85)}}
+<style>
+/* Menos aspecto "hecho con IA": colores de marca planos, sin etiquetas decorativas, sin tarjetas iguales */
+/* 1. Colores: solo los de marca (oscuro, crema, naranja, azul), sin degradados morados ni rosas */
+.lq-blobs i:nth-child(3),.lq-blobs i:nth-child(4){display:none}
+.cream{background:#F3F2EE!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.build2{background:#2B3BFF!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.ticket{background:#10131A!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.res{background:#FF4D2E!important;backdrop-filter:none!important;box-shadow:0 30px 60px -34px rgba(255,77,46,.7)!important}
+.plan.hot{background:#10131A!important;backdrop-filter:none!important}
+.p2.hot{background:#10131A!important;box-shadow:0 40px 80px -36px rgba(16,19,26,.8)!important}
+.p2.hot::before{display:none}
+.enc-p{background:#10131A!important;box-shadow:0 40px 80px -36px rgba(16,19,26,.8)!important}
+.p2.hot .p2-fit{color:#A9B0FF}
+.p2.hot .p2-btn{background:#FF4D2E!important}
+/* 2. Garantías como texto normal, sin píldoras ni puntos */
+.p2-trust{gap:6px 28px}
+.p2-trust span{padding:0;background:none;border:0;border-radius:0;font-weight:600}
+.p2-trust span::before{display:none}
+/* 3. "Hablamos el idioma de la obra": lista con líneas, no fila de 4 tarjetas */
+.why{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:40px}
+.cream .wc,.wc{background:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important;border-top:1.5px solid #10131A!important;border-radius:0!important;box-shadow:none!important;padding:28px 0 36px;display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:28px;row-gap:8px;align-content:start}
+.wc .art{grid-row:span 2;height:124px;margin:0;border-radius:14px}
+.wc h3{font-size:clamp(22px,2vw,26px);align-self:end}
+.wc p{margin:0;max-width:34ch}
+.why .rv{transform:translateY(24px)}
+@media(max-width:1000px){.why{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cream .wc,.wc{grid-template-columns:minmax(0,1fr)!important;padding:24px 0 30px}.wc .art{grid-row:auto;height:140px;margin-bottom:8px}}
 </style></head>
 <body><div class="lq-blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -942,7 +969,6 @@ input[type=range]{touch-action:pan-y}
 </section>
 
 <div class="ig" aria-label="Integraciones">
-<p class="ig-l"><span data-l="es">Integraciones</span><span data-l="en" lang="en">Integrations</span></p>
 <div class="ig-t"><a href="https://openai.com" target="_blank" rel="noopener noreferrer" aria-label="OpenAI"><img class="" src="/img/logos/openai.png" loading="lazy" decoding="async" alt=""><b>OpenAI</b></a><a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" aria-label="Anthropic"><img class="c" src="/img/logos/anthropic.png" loading="lazy" decoding="async" alt=""><b>Anthropic</b></a><a href="https://mailchimp.com" target="_blank" rel="noopener noreferrer" aria-label="Mailchimp"><img class="wm" src="/img/logos/mailchimp.png" loading="lazy" decoding="async" alt="Mailchimp"></a><a href="https://higgsfield.ai" target="_blank" rel="noopener noreferrer" aria-label="Higgsfield"><img class="c" src="/img/logos/higgsfield.png" loading="lazy" decoding="async" alt=""><b>Higgsfield</b></a><a href="https://www.meta.com" target="_blank" rel="noopener noreferrer" aria-label="Meta"><img class="c k wm" src="/img/logos/meta.png" loading="lazy" decoding="async" alt="Meta"></a><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img class="c" src="/img/logos/instagram.png" loading="lazy" decoding="async" alt=""><b>Instagram</b></a><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img class="c k" src="/img/logos/tiktok.png" loading="lazy" decoding="async" alt=""><b>TikTok</b></a><a href="https://openai.com" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="" src="/img/logos/openai.png" loading="lazy" decoding="async" alt=""><b>OpenAI</b></a><a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="c" src="/img/logos/anthropic.png" loading="lazy" decoding="async" alt=""><b>Anthropic</b></a><a href="https://mailchimp.com" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="wm" src="/img/logos/mailchimp.png" loading="lazy" decoding="async" alt="Mailchimp"></a><a href="https://higgsfield.ai" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="c" src="/img/logos/higgsfield.png" loading="lazy" decoding="async" alt=""><b>Higgsfield</b></a><a href="https://www.meta.com" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="c k wm" src="/img/logos/meta.png" loading="lazy" decoding="async" alt="Meta"></a><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="c" src="/img/logos/instagram.png" loading="lazy" decoding="async" alt=""><b>Instagram</b></a><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"><img class="c k" src="/img/logos/tiktok.png" loading="lazy" decoding="async" alt=""><b>TikTok</b></a></div>
 </div>
 
@@ -1079,7 +1105,6 @@ input[type=range]{touch-action:pan-y}
 
 <section class="band" id="calculadora">
   <div class="wrap">
-    <span class="lab"><span data-l="es">Calculadora</span><span data-l="en" lang="en">Calculator</span></span>
     <h2 class="rv-h"><span data-l="es" data-split>¿Cuánto se te escapa por contestar tarde?</span><span data-l="en" lang="en" data-split>How much slips away by replying late?</span></h2>
     <p class="lede mute rv" style="--d:2"><span data-l="es">Pon tus números reales. En diez segundos ves cuánto podría estar yéndose a otra empresa cada mes.</span><span data-l="en" lang="en">Use your real numbers. In ten seconds you see how much could be going to another company each month.</span></p>
     <div class="calc c2">
@@ -1220,7 +1245,6 @@ input[type=range]{touch-action:pan-y}
 
 <section class="band cream lift" id="encaja" data-prog="enter">
   <div class="wrap">
-    <span class="lab"><span data-l="es">En 30 segundos</span><span data-l="en" lang="en">In 30 seconds</span></span>
     <h2 class="rv-h"><span data-l="es" data-split>¿Encaja contigo? Dínoslo en 30 segundos.</span><span data-l="en" lang="en" data-split>Is it a fit? Tell us in 30 seconds.</span></h2>
     <p class="lede mute rv" style="--d:2"><span data-l="es">Marca lo que haces y te preparamos el mensaje. Te contestamos con cómo sería tu prueba gratis.</span><span data-l="en" lang="en">Tick what you do and we'll write the message for you. We reply with what your free trial would look like.</span></p>
     <div class="enc-g rv" style="--d:3">
@@ -1252,7 +1276,7 @@ input[type=range]{touch-action:pan-y}
 
     <div class="ticket rv" style="--d:2">
       <div class="tk-l">
-        <span class="tk-b"><span data-l="es">Gratis · 7 días</span><span data-l="en" lang="en">Free · 7 days</span></span>
+        
         <h3><span data-l="es">Prueba gratis de gestión de Meta Ads</span><span data-l="en" lang="en">Free Meta Ads management trial</span></h3>
         <p><span data-l="es">Montamos y gestionamos tus anuncios de Instagram y Facebook durante 7 días para que veas cómo funciona antes de decidir.</span><span data-l="en" lang="en">We set up and run your Instagram and Facebook ads for 7 days so you can see how it works before you decide.</span></p>
         <ul><li><span data-l="es">Campaña configurada</span><span data-l="en" lang="en">Campaign set up</span></li><li><span data-l="es">Gestión durante 7 días</span><span data-l="en" lang="en">7 days of management</span></li><li><span data-l="es">Sin compromiso</span><span data-l="en" lang="en">No commitment</span></li></ul>

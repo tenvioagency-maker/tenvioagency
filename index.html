@@ -1447,7 +1447,7 @@ input[type=range]{touch-action:pan-y}
 </div>
 
 <div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies" hidden>
-  <p><b><span data-l="es">Usamos cookies</span><span data-l="en" lang="en">We use cookies</span></b><br><span data-l="es">Las técnicas son necesarias para que la web funcione. Con tu permiso, también usamos el píxel de Meta para medir nuestros anuncios.</span><span data-l="en" lang="en">Technical ones are needed for the site to work. With your permission, we also use the Meta pixel to measure our ads.</span> <a href="cookies.html"><span data-l="es">Más información</span><span data-l="en" lang="en">Learn more</span></a></p>
+  <p><b><span data-l="es">Usamos cookies</span><span data-l="en" lang="en">We use cookies</span></b><br><span data-l="es">Las técnicas son necesarias para que la web funcione. Con tu permiso, también usamos Google Analytics para contar las visitas y el píxel de Meta para medir nuestros anuncios.</span><span data-l="en" lang="en">Technical ones are needed for the site to work. With your permission, we also use Google Analytics to count visits and the Meta pixel to measure our ads.</span> <a href="cookies.html"><span data-l="es">Más información</span><span data-l="en" lang="en">Learn more</span></a></p>
   <div class="cb"><button class="btn out" type="button" id="ckNo"><span data-l="es">Rechazar</span><span data-l="en" lang="en">Reject</span></button><button class="btn dark" type="button" id="ckYes"><span data-l="es">Aceptar</span><span data-l="en" lang="en">Accept</span></button></div>
 </div>
 
@@ -1473,10 +1473,13 @@ const L=()=>lang==='en'?1:0;
 /* PÍXEL DE META: pega aquí tu ID (solo números) entre las comillas. Si está vacío, no se carga nada. */
 const PIXEL_ID='1161770363219849';
 let pixelOn=false;
-function loadPixel(){if(pixelOn||!PIXEL_ID)return;pixelOn=true;
+/* GOOGLE ANALYTICS 4: solo se carga si se aceptan las cookies */
+const GA_ID='G-XC9RWYKD9B';
+function loadGA(){if(!GA_ID||window.gtag)return;const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA_ID)}
+function loadPixel(){loadGA();if(pixelOn||!PIXEL_ID)return;pixelOn=true;
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init',PIXEL_ID);fbq('track','PageView')}
-const track=(ev)=>{try{if(pixelOn&&window.fbq)fbq('track',ev)}catch(e){}};
+const track=(ev)=>{try{if(pixelOn&&window.fbq)fbq('track',ev)}catch(e){}try{if(window.gtag)gtag('event',ev==='Contact'?'generate_lead':ev==='Schedule'?'reservar_llamada':ev.toLowerCase())}catch(e){}};
 /* aviso de cookies */
 let consent=null;try{consent=localStorage.getItem('tv-consent')}catch(e){}
 const ck=$('ck');

@@ -8,8 +8,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="/fonts/fonts.css" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#F4F1EC;color:#10131A;font:17px/1.65 'Instrument Sans',system-ui,sans-serif}
@@ -36,7 +35,7 @@ button.cfg{font:inherit;font-size:15px;color:#fff;background:#10131A;border:0;bo
 <header><a href="index.html" aria-label="TENVIO, volver a la web"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#FF4D2E"/><path d="M12 24 L24 12 M14 12 H24 V22" stroke="#10131A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>tenvio</a></header>
 <main>
 <h1>Política de cookies</h1>
-<p class="upd">Última actualización: 1 de diciembre de 2026</p>
+<p class="upd">Última actualización: 24 de diciembre de 2026</p>
 
 <h2>1. Qué son las cookies</h2>
 <p>Las cookies y tecnologías similares (como el almacenamiento local del navegador) son pequeños archivos o datos que una web guarda en tu dispositivo para que funcione o para recoger información sobre cómo se usa.</p>
@@ -47,23 +46,26 @@ button.cfg{font:inherit;font-size:15px;color:#fff;background:#10131A;border:0;bo
 <tbody>
 <tr><td>tv-consent</td><td>TENVIO</td><td>Recordar si has aceptado o rechazado las cookies</td><td>Hasta que borres los datos del navegador</td><td>Técnica (exenta de consentimiento)</td></tr>
 <tr><td>tv-lang</td><td>TENVIO</td><td>Recordar el idioma que eliges (ES/EN)</td><td>Hasta que borres los datos del navegador</td><td>Técnica (exenta de consentimiento)</td></tr>
+<tr><td>tenvio-encaja</td><td>TENVIO</td><td>Recordar en tu navegador lo que marcas en el cuestionario de la portada (tipo de obra, zona, capacidad y anuncios), para que no tengas que repetirlo</td><td>Hasta que borres los datos del navegador</td><td>Técnica (exenta de consentimiento)</td></tr>
 <tr><td>_fbp</td><td>Meta Platforms</td><td>Medir y mejorar nuestros anuncios en Instagram y Facebook</td><td>3 meses</td><td>Publicidad (solo si aceptas)</td></tr>
 <tr><td>fr</td><td>Meta Platforms</td><td>Mostrar y medir anuncios a usuarios de Facebook e Instagram</td><td>3 meses</td><td>Publicidad (solo si aceptas)</td></tr>
 <tr><td>_ga, _ga_*</td><td>Google (Google Analytics)</td><td>Saber cuántas personas visitan la web, qué páginas ven y de dónde llegan</td><td>2 años</td><td>Analítica (solo si aceptas)</td></tr>
 </tbody></table></div>
 <p>Las cookies de Meta y de Google Analytics solo se instalan si pulsas «Aceptar» en el aviso de cookies. Si pulsas «Rechazar», no se carga ni el píxel de Meta ni Google Analytics.</p>
-<p>Las tipografías de la web se cargan desde Google Fonts. Este servicio no instala cookies, pero Google recibe tu dirección IP al descargarlas.</p>
+<p>Si aceptas y más tarde cambias a «Rechazar», dejamos de cargar esos servicios y borramos sus cookies de este dominio. La cookie «fr» la guarda Facebook en su propio dominio, así que solo puedes borrarla desde tu navegador.</p>
+<p>Las tipografías están alojadas en nuestra propia web: no se piden a Google.</p>
 <p>Al pulsar en enlaces a Calendly, WhatsApp, Instagram o TikTok sales de esta web. Esos servicios usan sus propias cookies, que se rigen por sus políticas.</p>
 
 <h2>3. Cómo cambiar tu elección</h2>
 <p>Puedes cambiar tu elección en cualquier momento:</p>
 <p><button class="cfg" type="button" id="reset">Volver a elegir cookies</button></p>
-<p id="msg" style="font-size:15px;color:#4A5260" hidden>Listo. Al volver a la web verás de nuevo el aviso de cookies.</p>
+<p id="msg" style="font-size:15px;color:#4A5260" hidden>Listo. Hemos borrado las cookies de Google Analytics y Meta de este dominio. Al volver a la web verás de nuevo el aviso de cookies.</p>
 <p>También puedes borrar o bloquear las cookies desde la configuración de tu navegador (Chrome, Safari, Firefox o Edge). Si las bloqueas todas, algunas funciones de la web pueden no recordar tus preferencias.</p>
 
 <h2>4. Más información</h2>
 <p>Para saber cómo tratamos tus datos, consulta la <a href="privacidad.html">Política de privacidad</a>. Si tienes dudas, escríbenos a <a href="mailto:tenvioagency@gmail.com">tenvioagency@gmail.com</a>.</p>
-<script>{const b=document.getElementById('reset');b.addEventListener('click',()=>{try{localStorage.removeItem('tv-consent')}catch(e){}document.getElementById('msg').hidden=false})}</script>
+<script>{const clearCk=()=>{const h=location.hostname.replace(/^www\./,'');document.cookie.split(';').map(c=>c.split('=')[0].trim()).filter(n=>/^(_ga|_gid|_gat|_fbp|_fbc)/.test(n)).forEach(n=>['','; domain='+h,'; domain=.'+h].forEach(d=>{document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+d}))};
+const b=document.getElementById('reset');b.addEventListener('click',()=>{try{localStorage.removeItem('tv-consent')}catch(e){}clearCk();document.getElementById('msg').hidden=false})}</script>
 
 <nav class="legal" aria-label="Legal"><a href="index.html">Volver a la web</a><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Política de privacidad</a><a href="cookies.html">Política de cookies</a></nav>
 </main>

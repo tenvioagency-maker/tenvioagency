@@ -25,9 +25,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"TENVIO","url":"https://tenvioagency.es/","image":"https://tenvioagency.es/img/portada-reformas.jpg","description":"Marketing para empresas de construcción y reformas: anuncios en Instagram y Facebook, respuesta inmediata a cada solicitud y reserva de visitas técnicas. También gimnasios y otros negocios locales.","email":"tenvioagency@gmail.com","areaServed":{"@type":"Country","name":"España"},"address":{"@type":"PostalAddress","addressLocality":"Toledo","addressCountry":"ES"},"sameAs":["https://www.instagram.com/tenvioagency/","https://www.tiktok.com/@tenvioagency"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="/fonts/fonts.css" rel="stylesheet">
 <style>
 /* VOICE: directa, honesta, de oficio. Un socio que entiende la obra.
    IDEA: un plano de obra: retícula, cotas y bloques que se apilan. La agenda de la empresa se va llenando.
@@ -1431,11 +1429,14 @@ let consent=null;try{consent=localStorage.getItem('tv-consent')}catch(e){}
 const ck=$('ck');
 const showCk=()=>{ck.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>ck.classList.add('on')))};
 const hideCk=()=>{ck.classList.remove('on');setTimeout(()=>ck.hidden=true,400)};
-const setConsent=v=>{consent=v;try{localStorage.setItem('tv-consent',v)}catch(e){}hideCk();if(v==='yes')loadPixel()};
+/* borra las cookies de Google Analytics y Meta de este dominio */
+const clearCk=()=>{const h=location.hostname.replace(/^www\./,'');document.cookie.split(';').map(c=>c.split('=')[0].trim()).filter(n=>/^(_ga|_gid|_gat|_fbp|_fbc)/.test(n)).forEach(n=>['','; domain='+h,'; domain=.'+h].forEach(d=>{document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+d}))};
+const setConsent=v=>{consent=v;try{localStorage.setItem('tv-consent',v)}catch(e){}hideCk();if(v==='yes'){loadPixel();return}
+  if(GA_ID)window['ga-disable-'+GA_ID]=true;clearCk();if(pixelOn||window.gtag)location.reload()};
 $('ckYes').addEventListener('click',()=>setConsent('yes'));
 $('ckNo').addEventListener('click',()=>setConsent('no'));
 $('ckcfg').addEventListener('click',showCk);
-if(consent==='yes')loadPixel();else if(consent!=='no')setTimeout(showCk,1200);
+if(consent==='yes')loadPixel();else{clearCk();if(consent!=='no')setTimeout(showCk,1200)}
 document.querySelectorAll('[data-ev]').forEach(a=>a.addEventListener('click',()=>track(a.dataset.ev)));
 
 /* titulares: palabras que suben desde una máscara */

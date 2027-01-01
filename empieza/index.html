@@ -169,7 +169,8 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
 
       <div class="q" data-q="5">
         <div class="eyebrow">Casi está</div>
-        <h2>Buenas noticias. ¿Cómo te llamas?</h2>
+        <h2 id="h5">Buenas noticias. ¿Cómo te llamas?</h2>
+        <p class="sub" id="bajo5" hidden style="margin-top:0">Solemos trabajar con empresas que facturan más de 5.000 € al mes. Déjanos tu contacto y miramos tu caso.</p>
         <input class="field" id="nombre" name="nombre" autocomplete="given-name" placeholder="Tu nombre" enterkeyhint="next">
         <p class="err" id="e5" hidden>Escribe tu nombre.</p>
         <div class="spacer"></div>
@@ -178,9 +179,10 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
 
       <div class="q" data-q="6">
         <div class="eyebrow">Tu móvil</div>
-        <h2>Gracias. ¿A qué móvil te llamamos?</h2>
+        <h2 id="h6">Gracias. ¿A qué móvil te llamamos?</h2>
         <input class="field" id="movil" name="movil" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000" enterkeyhint="next">
         <p class="err" id="e6" hidden>Pon un móvil de 9 cifras.</p>
+        <p class="legal" id="bajo6" hidden>Al continuar aceptas que TENVIO te contacte por teléfono, SMS y WhatsApp sobre tu solicitud. <a href="https://tenvioagency.es/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
         <div class="spacer"></div>
         <button class="cta" type="button" data-next="6">Continuar <i>→</i></button>
       </div>
@@ -211,10 +213,10 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
 
   <section class="screen" id="nofit">
     <div class="hero">
-      <div class="eyebrow">Gracias por ser sincero</div>
-      <h2>Todavía no es <em>el momento.</em></h2>
-      <p class="sub" style="margin-top:8px">Trabajamos con empresas que facturan más de 5.000 € al mes. Por debajo, la inversión en anuncios (de 500 a 1.000 € al mes, que se paga aparte a Meta) sería difícil de recuperar.</p>
-      <p class="sub">Cuando pases de 5.000 € al mes, vuelve y miramos si tu zona sigue libre.</p>
+      <div class="eyebrow">Contacto guardado</div>
+      <h2>Gracias. <em>Miramos tu caso.</em></h2>
+      <p class="sub" style="margin-top:8px">Solemos trabajar con empresas que facturan más de 5.000 € al mes. Por debajo, la inversión en anuncios (de 500 a 1.000 € al mes, que se paga aparte a Meta) sería difícil de recuperar.</p>
+      <p class="sub">Si vemos que te podemos ayudar, te escribimos. Y si pasas de 5.000 € al mes, vuelve y miramos si tu zona sigue libre.</p>
       <a class="link2" href="#" id="nfback" style="text-align:left">← Cambiar mi respuesta</a>
     </div>
   </section>
@@ -224,7 +226,7 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
 
 <script>
 {
-  const TOTAL = 7, WA = '34689725031', CAL = 'https://calendly.com/tenvioagency/30min';
+  const WA = '34689725031', CAL = 'https://calendly.com/tenvioagency/30min';
   // URL de la aplicación web de Apps Script que guarda en la hoja y avisa por email (pegar aquí)
   const ENDPOINT = 'https://script.google.com/macros/s/AKfycby_FVcAA0_VTHBAyMQdgRuzyKtbTeFrX5Mo1flQGKoic26EMMNJA2cloCwNHzknJdta/exec';
   const save = d => { if (!ENDPOINT) return; try { fetch(ENDPOINT, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body: JSON.stringify(d), keepalive:true}).catch(()=>{}); } catch(e){} };
@@ -232,7 +234,14 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
   const screens = ['start','form','done','nofit'];
   const qs = [...document.querySelectorAll('.q')];
   const data = {};
-  let cur = 0;
+  let cur = 0, baja = false;
+  // Facturación baja: se piden solo nombre y móvil (6 pasos) y se guarda aparte
+  function setBaja(v){
+    baja = v;
+    $('#h5').textContent = v ? '¿Cómo te llamas?' : 'Buenas noticias. ¿Cómo te llamas?';
+    $('#h6').textContent = v ? 'Gracias. ¿Cuál es tu móvil?' : 'Gracias. ¿A qué móvil te llamamos?';
+    $('#bajo5').hidden = $('#bajo6').hidden = !v;
+  }
 
   const pts = [[0,26],[34,20],[68,23],[102,14],[136,17],[170,9],[204,11],[240,3]];
   const poly = pts.map(p => p.join(',')).join(' ');
@@ -245,6 +254,7 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
   function go(n, rev){
     if (cur) qs[cur-1].classList.remove('on','rev');
     cur = n;
+    const TOTAL = baja ? 6 : 7;
     const q = qs[n-1];
     if (rev) q.classList.add('rev');
     q.classList.add('on');
@@ -272,7 +282,7 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
     b.classList.add('sel');
     data[g.dataset.name] = b.textContent.trim();
     const n = +g.closest('.q').dataset.q;
-    setTimeout(() => { if (b.dataset.low){ save(Object.assign({encaja:'No'}, data, {nombre:'', movil:'', email:'', web:''})); show('nofit'); } else go(n+1); }, 230);
+    setTimeout(() => { if (n === 4) setBaja(!!b.dataset.low); go(n+1); }, 230);
   }));
 
   $('#back').addEventListener('click', () => { if (cur > 1) go(cur-1, true); else { qs[0].classList.remove('on'); cur = 0; show('start'); } });
@@ -284,8 +294,13 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
     if (n === 6){ const t = tel($('#movil').value), ok = /^[6789]\d{8}$/.test(t); $('#movil').classList.toggle('bad',!ok); $('#e6').hidden = ok; if (ok) data.movil = t; return ok; }
     if (n === 7){ const v = $('#email').value.trim(), ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); $('#email').classList.toggle('bad',!ok); $('#e7').hidden = ok; if (ok){ data.email = v; data.web = $('#web').value.trim(); } return ok; }
   }
-  document.querySelectorAll('[data-next]').forEach(b => b.addEventListener('click', () => { const n = +b.dataset.next; if (check(n)) go(n+1); }));
-  ['#nombre','#movil'].forEach((s,i) => $(s).addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); if (check(5+i)) go(6+i); } }));
+  function next(n){
+    if (!check(n)) return;
+    if (n === 6 && baja){ save(Object.assign({}, data, {encaja:'Facturación baja', empresa: $('#empresa').value, email:'', web:''})); show('nofit'); }
+    else go(n+1);
+  }
+  document.querySelectorAll('[data-next]').forEach(b => b.addEventListener('click', () => next(+b.dataset.next)));
+  ['#nombre','#movil'].forEach((s,i) => $(s).addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); next(5+i); } }));
 
   $('#f').addEventListener('submit', e => {
     e.preventDefault();

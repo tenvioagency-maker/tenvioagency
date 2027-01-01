@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TENVIO · Baja hecha</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;min-width:0}
+body{color-scheme:dark;background:#10131A;color:#F3F2EE;font:500 18px/1.5 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.top{position:relative;isolation:isolate;min-height:100vh;min-height:100dvh}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(169,176,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(169,176,255,.12) 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+.in{width:min(620px,100%);min-height:inherit;margin:0 auto;padding:20px 22px 36px;display:flex;flex-direction:column}
+.logo{display:flex;align-items:center;gap:2px;align-self:flex-start;min-height:44px;font:800 24px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.035em;color:#F3F2EE;text-decoration:none}
+.logo svg{width:20px;height:20px;margin-top:4px}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;padding-block:40px}
+h1{font:800 clamp(44px,12vw,68px)/.98 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.035em}
+h1 em{font-style:normal;color:#FF4D2E}
+p{max-width:30em;color:#D4D4D3}
+.back{margin-top:22px;padding-top:22px;border-top:1px dashed rgba(169,176,255,.4);width:100%}
+.btn{display:inline-flex;align-items:center;min-height:52px;margin-top:14px;padding:0 24px;border-radius:14px;background:#F3F2EE;color:#10131A;font-weight:700;text-decoration:none}
+.btn:hover{background:#fff}
+:focus-visible{outline:3px solid #A9B0FF;outline-offset:3px}
+footer{font-size:15px;color:#ABACB0}
+footer a{color:#A9B0FF}
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+<a class="logo" href="/" aria-label="TENVIO, ir a la web">tenvi<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#FF4D2E"/><path d="M12 24 24 12M14 12h10v10" stroke="#10131A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a>
+<main>
+<h1>Hecho. <em>Estás de baja.</em></h1>
+<p>No te enviaremos más consejos. Gracias por el tiempo que has estado.</p>
+<div class="back">
+<p>¿Ha sido sin querer?</p>
+<a class="btn" href="/consejos/">Volver a apuntarme</a>
+</div>
+</main>
+<footer>¿Alguna duda? Escríbenos a <a href="mailto:tenvioagency@gmail.com">tenvioagency@gmail.com</a></footer>
+</div></div>
+</body>
+</html>

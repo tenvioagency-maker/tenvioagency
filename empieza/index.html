@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' data: blob: https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TENVIO · Empieza aquí</title>
 <meta name="claude:search" content="Landing de una sola pantalla para el enlace de la bio de Instagram, dirigida a empresas de reformas. El visitante elige su situación y responde un formulario de 7 pasos con una línea de progreso (gremio, equipo, plazo, facturación, nombre, móvil y email) y termina eligiendo hora para una llamada. Estilo oscuro con cuadrícula de plano de obra y acentos naranjas, tipo quiz o formulario por pasos.">
@@ -270,7 +272,7 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
     b.classList.add('sel');
     data[g.dataset.name] = b.textContent.trim();
     const n = +g.closest('.q').dataset.q;
-    setTimeout(() => { if (b.dataset.low){ save(Object.assign({encaja:'No'}, data)); show('nofit'); } else go(n+1); }, 230);
+    setTimeout(() => { if (b.dataset.low){ save(Object.assign({encaja:'No'}, data, {nombre:'', movil:'', email:'', web:''})); show('nofit'); } else go(n+1); }, 230);
   }));
 
   $('#back').addEventListener('click', () => { if (cur > 1) go(cur-1, true); else { qs[0].classList.remove('on'); cur = 0; show('start'); } });

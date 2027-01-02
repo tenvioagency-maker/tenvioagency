@@ -6,8 +6,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TENVIO · Empieza aquí</title>
-<meta name="claude:search" content="Landing de una sola pantalla para el enlace de la bio de Instagram, dirigida a empresas de reformas. El visitante elige su situación y responde un formulario de 7 pasos con una línea de progreso (gremio, equipo, plazo, facturación, nombre, móvil y email) y termina eligiendo hora para una llamada. Estilo oscuro con cuadrícula de plano de obra y acentos naranjas, tipo quiz o formulario por pasos.">
-<meta name="description" content="Para empresas de reformas en Toledo. Prueba 10 días gratis. Responde 7 preguntas y elige hora para una llamada de 15 min.">
+<meta name="claude:search" content="Landing de una sola pantalla para el enlace de la bio de Instagram, dirigida a empresas de reformas. El visitante elige su situación y responde un formulario de 6 pasos con una línea de progreso (gremio, equipo, plazo, facturación, nombre, móvil y email) y termina eligiendo hora para una llamada. Estilo oscuro con cuadrícula de plano de obra y acentos naranjas, tipo quiz o formulario por pasos.">
+<meta name="description" content="Para empresas de reformas en Toledo. Prueba 10 días gratis. Responde 6 preguntas y elige hora para una llamada de 15 min.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#10131A">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -115,7 +115,7 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
     <div class="ftop">
       <button class="back" id="back" type="button" aria-label="Atrás">←</button>
       <div class="track" aria-hidden="true"><svg viewBox="0 0 240 30" preserveAspectRatio="none"><polyline class="base" id="base"/><polyline class="fill" id="fill"/><circle id="dot" r="4"/></svg></div>
-      <span class="num" id="num" aria-live="polite">1/7</span>
+      <span class="num" id="num" aria-live="polite">1/6</span>
     </div>
 
     <form id="f" novalidate autocomplete="on" style="display:flex;flex-direction:column;flex:1">
@@ -182,21 +182,10 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
         <h2 id="h6">Gracias. ¿A qué móvil te llamamos?</h2>
         <input class="field" id="movil" name="movil" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000" enterkeyhint="next">
         <p class="err" id="e6" hidden>Pon un móvil de 9 cifras.</p>
-        <p class="legal" id="bajo6" hidden>Al continuar aceptas que TENVIO te contacte por teléfono, SMS y WhatsApp sobre tu solicitud. <a href="https://tenvioagency.es/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
-        <div class="spacer"></div>
-        <button class="cta" type="button" data-next="6">Continuar <i>→</i></button>
-      </div>
-
-      <div class="q" data-q="7">
-        <div class="eyebrow">Último paso</div>
-        <h2>¿Dónde te enviamos la cita?</h2>
-        <input class="field" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="tu@empresa.es">
-        <p class="err" id="e7" hidden>Revisa el email.</p>
         <input id="empresa" name="empresa" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-        <input class="field small" id="web" name="web" autocomplete="url" placeholder="Web o Instagram (opcional)">
-        <p class="legal">Al continuar aceptas que TENVIO te contacte por teléfono, SMS, WhatsApp y email sobre tu solicitud. <a href="https://tenvioagency.es/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
+        <p class="legal">Al continuar aceptas que TENVIO te contacte por teléfono, SMS y WhatsApp sobre tu solicitud. <a href="https://tenvioagency.es/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a>.</p>
         <div class="spacer"></div>
-        <button class="cta or" type="submit">Elegir hora <i>→</i></button>
+        <button class="cta or" type="submit"><span id="fin">Elegir hora</span> <i>→</i></button>
       </div>
     </form>
   </section>
@@ -235,12 +224,13 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
   const qs = [...document.querySelectorAll('.q')];
   const data = {};
   let cur = 0, baja = false;
-  // Facturación baja: se piden solo nombre y móvil (6 pasos) y se guarda aparte
+  // Facturación baja: se guarda aparte y no se ofrece llamada
   function setBaja(v){
     baja = v;
     $('#h5').textContent = v ? '¿Cómo te llamas?' : 'Buenas noticias. ¿Cómo te llamas?';
     $('#h6').textContent = v ? 'Gracias. ¿Cuál es tu móvil?' : 'Gracias. ¿A qué móvil te llamamos?';
-    $('#bajo5').hidden = $('#bajo6').hidden = !v;
+    $('#bajo5').hidden = !v;
+    $('#fin').textContent = v ? 'Enviar' : 'Elegir hora';
   }
 
   const pts = [[0,26],[34,20],[68,23],[102,14],[136,17],[170,9],[204,11],[240,3]];
@@ -254,7 +244,7 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
   function go(n, rev){
     if (cur) qs[cur-1].classList.remove('on','rev');
     cur = n;
-    const TOTAL = baja ? 6 : 7;
+    const TOTAL = 6;
     const q = qs[n-1];
     if (rev) q.classList.add('rev');
     q.classList.add('on');
@@ -292,29 +282,30 @@ h2{font-size:clamp(30px,8.4vw,38px);line-height:1.04;margin-bottom:8px}
   function check(n){
     if (n === 5){ const ok = !!$('#nombre').value.trim(); $('#nombre').classList.toggle('bad',!ok); $('#e5').hidden = ok; if (ok) data.nombre = $('#nombre').value.trim(); return ok; }
     if (n === 6){ const t = tel($('#movil').value), ok = /^[6789]\d{8}$/.test(t); $('#movil').classList.toggle('bad',!ok); $('#e6').hidden = ok; if (ok) data.movil = t; return ok; }
-    if (n === 7){ const v = $('#email').value.trim(), ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); $('#email').classList.toggle('bad',!ok); $('#e7').hidden = ok; if (ok){ data.email = v; data.web = $('#web').value.trim(); } return ok; }
   }
   function next(n){
     if (!check(n)) return;
-    if (n === 6 && baja){ save(Object.assign({}, data, {encaja:'Facturación baja', empresa: $('#empresa').value, email:'', web:''})); show('nofit'); }
-    else go(n+1);
+    if (n === 6) finish(); else go(n+1);
   }
   document.querySelectorAll('[data-next]').forEach(b => b.addEventListener('click', () => next(+b.dataset.next)));
   ['#nombre','#movil'].forEach((s,i) => $(s).addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); next(5+i); } }));
 
   $('#f').addEventListener('submit', e => {
     e.preventDefault();
-    if (!check(7)) return;
-    const L = {situacion:'Situación',gremio:'Gremio',equipo:'Equipo',plazo:'Plazo',facturacion:'Facturación/mes',nombre:'Nombre',movil:'Móvil',email:'Email',web:'Web'};
+    next(cur);
+  });
+  function finish(){
+    if (baja){ save(Object.assign({}, data, {encaja:'Facturación baja', empresa: $('#empresa').value, email:'', web:''})); show('nofit'); return; }
+    const L = {situacion:'Situación',gremio:'Gremio',equipo:'Equipo',plazo:'Plazo',facturacion:'Facturación/mes',nombre:'Nombre',movil:'Móvil'};
     const txt = ['¡Hola! Vengo de Instagram y quiero ver si mi zona sigue libre.']
       .concat(Object.keys(L).filter(k => data[k]).map(k => L[k] + ': ' + data[k])).join('\n');
     $('#hola').textContent = data.nombre.split(' ')[0];
     $('#wa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt);
-    $('#cal').href = CAL + '?' + new URLSearchParams({name: data.nombre, email: data.email, a1: txt});
-    save(Object.assign({encaja:'Sí', empresa: $('#empresa').value}, data));
+    $('#cal').href = CAL + '?' + new URLSearchParams({name: data.nombre, a1: txt});
+    save(Object.assign({encaja:'Sí', empresa: $('#empresa').value, email:'', web:''}, data));
     if (window.fbq) fbq('track','Lead');
     show('done');
-  });
+  }
 }
 </script>
 </body>

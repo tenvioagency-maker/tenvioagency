@@ -588,52 +588,7 @@ body.mb .bot{bottom:158px;height:min(520px,calc(100dvh - 190px))}
 html{scrollbar-color:#3A3F4D #0B0D12;scrollbar-width:thin}
 @media(max-width:600px){.ck{padding:14px 16px;border-radius:18px}.ck p{font-size:13px;line-height:1.4}.ck .cb{margin-top:10px}.ck .btn{min-height:42px}}
 /* portada: recorrido anuncio → WhatsApp → visita */
-#scene{position:relative}
-#scene .stage{position:relative;padding:0;transition:none;transform:none;width:560px;height:600px;transform-origin:0 0;scale:var(--s,1);margin-bottom:calc((var(--s,1) - 1) * 600px)}
-#scene .sun{position:absolute;left:250px;top:90px;width:420px;height:420px;border-radius:50%;background:#2B3BFF;opacity:.9}
-#scene .plano{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 @media(max-width:600px){#scene .cota{display:none}}
-#scene .plano .ruta{fill:none;stroke:#A9B0FF;stroke-width:2.5;stroke-dasharray:8 8;stroke-linecap:round}
-#scene .cota path{fill:none;stroke:rgba(243,242,238,.35);stroke-width:1.2}
-#scene .cota text{fill:rgba(243,242,238,.55);font:600 11px "Instrument Sans",sans-serif;letter-spacing:.12em;text-anchor:middle}
-#scene .card{position:absolute;border-radius:22px;box-shadow:0 40px 70px -30px rgba(0,0,0,.85),0 2px 0 rgba(255,255,255,.04) inset}
-#scene .card .hd{display:flex;align-items:center;gap:10px}
-#scene .card .hd b{display:block;font-size:13.5px;line-height:1.2}
-#scene .card .hd small{display:block;font-size:11.5px;opacity:.7}
-#scene .av{width:30px;height:30px;border-radius:50%;flex:none;background:#FF4D2E;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px;color:#10131A}
-#scene .av.b{background:#F3F2EE}
-#scene .step{position:absolute;left:18px;top:-30px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#A9B0FF;white-space:nowrap}
-#scene .ad{left:0;top:0;width:262px;padding:14px;background:#F3F2EE;color:#10131A;rotate:-3deg}
-#scene .ad .ph{position:relative;height:150px;margin:12px 0 10px;border-radius:14px;overflow:hidden;background:#E9E4DA}
-#scene .ad .tile{position:absolute;inset:0 0 38% 0;background:linear-gradient(#E9E4DA 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,#E9E4DA 1px,transparent 1px) 0 0/22px 22px,#D9D2C4}
-#scene .ad .tub{position:absolute;left:14%;right:28%;bottom:12%;height:30%;border-radius:10px 10px 22px 22px;background:#fff;box-shadow:0 10px 18px -10px rgba(0,0,0,.35)}
-#scene .ad .mirror{position:absolute;right:10%;top:12%;width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 5px #C9A97A}
-#scene .tag3d{position:absolute;left:10px;top:10px;padding:4px 9px;border-radius:999px;background:#10131A;color:#F3F2EE;font-size:11px;font-weight:700;letter-spacing:.1em}
-#scene .ad p{font-size:13px;line-height:1.35}
-#scene .ad .cta{display:flex;justify-content:center;margin-top:10px;padding:9px;border-radius:10px;background:#2B3BFF;color:#fff;font-size:13px;font-weight:700}
-#scene .chat{left:300px;top:168px;width:260px;padding:14px;background:#181C26;color:#F3F2EE;border:1px solid #2A2F3A}
-#scene .chat .hd{padding-bottom:10px;border-bottom:1px solid #2A2F3A}
-#scene .chat small.on{color:#7CE0A3;opacity:1}
-#scene .msgs{display:flex;flex-direction:column;gap:7px;padding-top:10px;min-height:178px}
-#scene .wm{max-width:88%;padding:8px 11px;font-size:12.5px;line-height:1.35;border-radius:14px;opacity:0;translate:0 8px;scale:.96;transition:opacity .35s var(--e),translate .45s var(--e),scale .45s var(--e)}
-#scene .wm.in{align-self:flex-start;background:#242935;border-bottom-left-radius:5px}
-#scene .wm.out{align-self:flex-end;background:#FF4D2E;color:#10131A;font-weight:500;border-bottom-right-radius:5px}
-#scene .wm.show{opacity:1;translate:0 0;scale:1}
-#scene .cal{left:40px;top:430px;width:400px;padding:16px;background:#F3F2EE;color:#10131A}
-#scene .cal .hd{justify-content:space-between}
-#scene .cal .cnt{font-size:12px;font-weight:700;color:#2B3BFF;transition:scale .25s var(--e)}
-#scene .cal .cnt.bump{scale:1.15}
-#scene .days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:12px}
-#scene .day{display:flex;flex-direction:column;gap:5px}
-#scene .day>span{font-size:10.5px;font-weight:700;letter-spacing:.12em;color:#5A5F6B;text-align:center}
-#scene .vs{height:30px;border-radius:9px;border:1.5px dashed #C9C7BF;position:relative;overflow:hidden}
-#scene .vs .vc{opacity:1;transform:none;display:block;position:absolute;inset:0;border-radius:8px;padding:4px 6px;font-size:10px;font-weight:700;line-height:1.15;background:#FF4D2E;color:#10131A;clip-path:inset(0 100% 0 0 round 8px);transition:clip-path .5s var(--e)}
-#scene .vs .vc.alt{background:#2B3BFF;color:#fff}#scene .vs .vc.dk{background:#10131A;color:#F3F2EE}
-#scene .vs.f{border-color:transparent}#scene .vs.f .vc{clip-path:inset(0 0 0 0 round 8px)}
-#scene .ball{position:absolute;left:0;top:0;width:58px;height:58px;margin:-29px 0 0 -29px;z-index:6;offset-rotate:0deg;filter:drop-shadow(0 14px 22px rgba(255,77,46,.55))}
-#scene .ball svg{width:100%;height:100%;display:block}
-#scene .plus{position:absolute;left:330px;top:470px;z-index:7;padding:6px 12px;border-radius:999px;background:#10131A;color:#F3F2EE;font-size:13px;font-weight:700;opacity:0}
-#scene .plus.on{animation:rise 1.2s var(--e) forwards}
 @media(max-width:900px){#scene .scene{max-width:560px;width:100%;margin:0 auto}}
 @media(prefers-reduced-motion:reduce){#scene .wm{opacity:1;translate:none;scale:1}}
 
@@ -692,13 +647,6 @@ html{scrollbar-color:#3A3F4D #0B0D12;scrollbar-width:thin}
 <style id="estilo-liquid-glass">.pv-badge{position:fixed;left:50%;transform:translateX(-50%);top:auto;bottom:14px;z-index:9999;font:600 12.5px "Instrument Sans",sans-serif;padding:8px 14px;border-radius:99px;background:#10131A;color:#fff;box-shadow:0 8px 24px -10px rgba(0,0,0,.6);pointer-events:none;white-space:nowrap}@media(max-width:900px){.pv-badge{bottom:auto;top:76px}}
 :root{--bg:#0a0c16;--line:rgba(255,255,255,.16)}
 body{background:#0a0c16}
-.lq-blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#0a0c16}
-.lq-blobs i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75;animation:lqf 24s ease-in-out infinite alternate}
-.lq-blobs i:nth-child(1){width:52vw;height:52vw;background:#2B3BFF;left:-14vw;top:4vh}
-.lq-blobs i:nth-child(2){width:44vw;height:44vw;background:#FF4D2E;right:-10vw;top:-10vh;animation-delay:-7s}
-.lq-blobs i:nth-child(3){width:36vw;height:36vw;background:#ff6f9c;right:14vw;top:52vh;opacity:.5;animation-delay:-13s}
-.lq-blobs i:nth-child(4){width:34vw;height:34vw;background:#A9B0FF;left:22vw;bottom:-14vh;opacity:.55;animation-delay:-3s}
-@keyframes lqf{to{transform:translate(7vw,9vh) scale(1.18)}}
 main{position:relative;z-index:0}
 .hero,.band:not(.cream),.pin,.pin2,.mq,.ig,.ft,.build,.also{background:transparent!important}
 .hero::before{opacity:.5}
@@ -707,7 +655,6 @@ main{position:relative;z-index:0}
 header.sc{background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.04))!important;backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid rgba(255,255,255,.28)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.55)!important;border-radius:0 0 24px 24px}
 header.sc{background:rgba(20,24,40,.35)!important}
 .agenda,.phone,.svc,.ticket,.calc .ins,.pz,.sp.on,.bot,.mbar,.panel>div{background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.04))!important;backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid rgba(255,255,255,.28)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.55)!important}
-#scene .card,.cream .wc,.cream .race,.cream details,.cream .plan:not(.hot),.cream form,.ck,.cream .phs .pz{background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.38))!important;backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid rgba(255,255,255,.9)!important;box-shadow:inset 0 1px 0 #fff,0 24px 50px -28px rgba(16,19,26,.35)!important}
 .plan.hot{background:linear-gradient(160deg,rgba(16,19,26,.78),rgba(43,59,255,.55))!important;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.35)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 30px 60px -30px rgba(16,19,26,.6)!important}
 .res{background:linear-gradient(135deg,rgba(255,77,46,.85),rgba(255,111,156,.65))!important;backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 30px 60px -30px rgba(255,77,46,.6)}
 .btn.sec{background:rgba(255,255,255,.12)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.4)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
@@ -717,7 +664,6 @@ header.sc{background:rgba(20,24,40,.35)!important}
 .bigw{color:rgba(255,255,255,.1)!important;-webkit-text-stroke:1px rgba(255,255,255,.35)}
 .mq{border-color:rgba(255,255,255,.15)}
 .orb{filter:drop-shadow(0 30px 60px rgba(255,77,46,.35))}
-@media(prefers-reduced-motion:reduce){.lq-blobs i{animation:none}}
 .ticket{background:linear-gradient(135deg,rgba(16,19,26,.82),rgba(43,59,255,.55))!important}
 /* planes nuevos */
 .plans2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px;align-items:stretch}
@@ -756,8 +702,6 @@ header.sc{background:rgba(20,24,40,.35)!important}
 /* móvil */
 @media(max-width:900px){
  .pv-badge{display:none}
- .lq-blobs i{filter:blur(60px);animation:none}
- .lq-blobs i:nth-child(3),.lq-blobs i:nth-child(4){display:none}
  .cream{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(243,242,238,.94)!important}
  .mbar{background:rgba(16,19,26,.82)!important}
  .mbar .btn.sec{color:#fff!important;background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.35)!important}
@@ -843,7 +787,6 @@ input[type=range]{touch-action:pan-y}
 <style>
 /* Menos aspecto "hecho con IA": colores de marca planos, sin etiquetas decorativas, sin tarjetas iguales */
 /* 1. Colores: solo los de marca (oscuro, crema, naranja, azul), sin degradados morados ni rosas */
-.lq-blobs i:nth-child(3),.lq-blobs i:nth-child(4){display:none}
 .cream{background:#F3F2EE!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .build2{background:#2B3BFF!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .ticket{background:#10131A!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
@@ -887,9 +830,78 @@ input[type=range]{touch-action:pan-y}
 .sg-x{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:12px;font-weight:600;font-size:14.5px;color:#10131A;transition:opacity .4s}.sg-x.off{opacity:0}.sg-x.off *{animation-play-state:paused}
 .sg-x .sg-up{animation-name:sgSide}}
 @media(max-width:360px){.sg{left:12px;transform:translate(0,14px)}.sg.on{transform:none}}
+
+/* PLANO: color liso, sin degradados ni cristal */
+:root{--bg:#0B0D12;--line:#272D39}
+body{background:#0B0D12}
+.hero,.ig{background:#10131A!important;-webkit-mask-image:none;mask-image:none}
+.band:not(.cream),.pin,.mq,.ft,.also{background:#0B0D12!important}
+.cream{background:#F3F2EE!important;backdrop-filter:none;-webkit-backdrop-filter:none}
+.build2{background:#2B3BFF!important;backdrop-filter:none;-webkit-backdrop-filter:none;border:0}.build2 .band{background:transparent!important}
+.prog{background:#FF4D2E}
+header{background:transparent}
+header.sc{background:#10131A!important;backdrop-filter:none;-webkit-backdrop-filter:none;border:0!important;border-bottom:1px solid #272D39!important;box-shadow:none!important;border-radius:0}
+.agenda,.phone,.svc,.c2-row,.sp.on,.bot,.mbar,.panel>div{background:#171B24!important;backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid #2F3644!important;box-shadow:none!important}
+@media(max-width:900px){.sp{background:#171B24!important;border:1px solid #272D39!important;box-shadow:none!important}.cream{background:#F3F2EE!important}.mbar{background:#10131A!important}.mbar .btn.sec{background:transparent!important}}
+.svc::before{content:none}.svc .art{background:#10131A}
+.ad-img,.rr.me .trk i{background:#FF4D2E}
+.cream .race,.cream details,.ck,.p2{background:#fff!important;backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid #DDD9CE!important;box-shadow:none!important}
+.p2.hot{background:#2B3BFF!important;border-color:#2B3BFF!important}.p2.hot::before{content:none}.p2.hot:hover{box-shadow:none!important}
+.p2.hot .p2-price{background:#4351FF}.p2.hot .p2-fit{color:#E3E5FF}
+.p2.hot .p2-btn{background:#FF4D2E!important;color:#10131A!important;box-shadow:none}
+.p2-rib{color:#10131A;box-shadow:none}
+.ticket{background:#10131A!important;backdrop-filter:none;-webkit-backdrop-filter:none;border:0!important;box-shadow:none!important}.ticket::before{content:none}
+.res{background:#FF4D2E!important;backdrop-filter:none;border:0;box-shadow:none!important}.c2-mini{background:#FF4D2E!important;backdrop-filter:none!important;box-shadow:none!important}
+.btn.sec{background:transparent!important;backdrop-filter:none;-webkit-backdrop-filter:none;border:0!important;box-shadow:inset 0 0 0 1.5px currentColor}
+.cream .btn.sec{background:transparent!important}
+.btn.pri,.btn.pri:hover{box-shadow:none}.bot-btn{background:#F3F2EE;backdrop-filter:none;border:0}.orb{filter:none}
+/* portada: la casa */
+.hero{padding:clamp(104px,9vw,128px) var(--pad) 40px;min-height:100svh;display:flex;align-items:center}
+.hero::before{opacity:1;transform:none;-webkit-mask-image:none;mask-image:none;background-size:48px 48px;background-image:linear-gradient(#171B24 1px,transparent 1px),linear-gradient(90deg,#171B24 1px,transparent 1px)}
+.hgrid{width:100%;max-width:1200px;grid-template:"t o" auto "k o" 1fr/minmax(0,1.04fr) minmax(0,.96fr);gap:0 clamp(32px,4vw,64px);align-items:start}
+.h-tx{grid-area:t;padding-top:clamp(0px,5vh,56px)}.obra{grid-area:o}.hero .ticks{grid-area:k}
+.hero h1{margin:0;font-size:clamp(42px,5.5vw,78px);line-height:.97;letter-spacing:-.04em}
+.hero .lede{color:#D5D7DE;font-size:clamp(18px,1.6vw,21px)}.hero .micro{color:#A9B0BD}
+.hero .ticks{margin-top:30px;padding-top:22px;border-color:#272D39;font-size:14.5px}
+.hero .ticks li{display:flex;gap:10px;align-items:baseline}.hero .ticks li::before{transform:translateY(.1em)}
+.ob-st{position:relative;aspect-ratio:760/758;border-bottom:4px solid #F3F2EE}
+.ob-bg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;display:block}
+.gr{fill:none;stroke:#A9B0FF;stroke-width:3;stroke-linejoin:round}
+.gancho{transition:transform .9s cubic-bezier(.65,0,.35,1)}
+.rm{position:absolute;padding:0;border:0;background:none;cursor:pointer;color:#10131A;font:inherit;-webkit-tap-highlight-color:transparent}
+.rm-in{position:absolute;inset:0;overflow:hidden;background:#10131A;display:block}
+.rm svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rm-pl *{fill:none!important;stroke:#7480F5!important;stroke-width:1.5px!important}
+.rm-pl{background:#10131A}
+.rm-ok{clip-path:inset(100% 0 0 0);transition:clip-path .75s var(--e)}
+.rm[aria-pressed=true] .rm-ok{clip-path:inset(0)}
+.rm-buh{left:12.9%;width:58.4%;top:23.9%;height:17.8%}.rm-buh .rm-in{clip-path:polygon(50% 0,100% 100%,0 100%)}
+.rm-ban{left:10.79%}.rm-dor{left:42.89%}.rm-coc{left:10.79%}.rm-sal{left:42.89%}
+.rm-ban,.rm-dor,.rm-coc,.rm-sal{width:30.53%;height:26.2%}
+.rm-ban,.rm-dor{top:44.9%}.rm-coc,.rm-sal{top:72.3%}
+.rm-n{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rm-q{position:absolute;z-index:5;left:50%;bottom:58%;width:max-content;max-width:210px;padding:10px 14px;border-radius:16px 16px 16px 4px;background:#fff;color:#10131A;font-size:14px;font-weight:600;line-height:1.3;text-align:left;opacity:0;scale:.9;translate:-18% 8px;transform-origin:0 100%;transition:opacity .2s,scale .35s var(--e),translate .35s var(--e);pointer-events:none}
+.rm.q{z-index:6}.rm.q .rm-q{opacity:1;scale:1;translate:-18% 0}
+.rm:focus-visible{outline-offset:-3px;z-index:7}
+@media(hover:hover){.rm:not(.rm-buh):hover .rm-in{box-shadow:0 0 0 4px #FF4D2E}}
+.rm:active .rm-in{opacity:.85}
+.wk{margin-top:12px}
+.wk>p{font-size:13.5px;line-height:1.25;color:#F3F2EE;font-weight:600;margin-bottom:8px}
+.wk-g{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.wk-d b{display:block;font-size:12px;color:#A9B0BD;font-weight:600;margin-bottom:4px}
+.wk-s{position:relative;display:block;height:46px;border-radius:8px;border:1.5px dashed #3A4150;overflow:hidden}
+.wk-s em,.wk-s i{position:relative;display:block;font-style:normal;font-size:12px;line-height:1.25;font-weight:700;padding-left:8px;white-space:nowrap;opacity:0;transition:opacity .2s}
+.wk-s em{padding-top:7px}.wk-s i{font-weight:500}
+.wk-s::before{content:"";position:absolute;inset:-2px;background:var(--w);transform:translateY(102%);transition:transform .5s var(--e)}
+.wk-s.o{--w:#FF4D2E;color:#10131A}.wk-s.b{--w:#2B3BFF;color:#fff}.wk-s.l{--w:#A9B0FF;color:#10131A}
+.wk-s.on{border-color:transparent}.wk-s.on::before{transform:none}.wk-s.on em,.wk-s.on i{opacity:1;transition-delay:.15s}
+.obra .cap{text-align:right;margin-top:10px;color:#A9B0BD}
+@media(min-width:901px){.ob-st{max-width:calc((100svh - 276px)*1.0026);min-width:440px;margin-inline:auto}.wk,.obra .cap{max-width:max(440px,calc((100svh - 276px)*1.0026));margin-inline:auto}}
+@media(max-width:900px){.hero{padding:96px var(--pad) 36px}.hgrid{grid-template:"t" auto "o" auto "k" auto/minmax(0,1fr)}.h-tx{padding:0}.obra{margin-top:28px;max-width:560px;width:100%;margin-inline:auto}.hero .ctas{margin-top:24px}.rm-q{font-size:13px;max-width:170px;padding:8px 12px}.wk-s em,.wk-s i{font-size:11px;padding-left:5px;letter-spacing:-.02em}}
+@media(prefers-reduced-motion:reduce){.rm-ok,.gancho,.wk-s::before{transition:none}}
 </style>
 </head>
-<body><div class="lq-blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<body>
 <div class="prog" id="prog" aria-hidden="true"></div>
 
 <header id="hd">
@@ -929,65 +941,43 @@ input[type=range]{touch-action:pan-y}
 <main id="top">
 <section class="hero" id="hero">
   <div class="hgrid">
-    <div>
+    <div class="h-tx">
       <h1>
         <span class="ln"><i style="--i:0"><span data-l="es">Consigue más obras cada mes,</span><span data-l="en" lang="en">Win more jobs every month,</span></i></span>
         <span class="ln a"><i style="--i:1"><span data-l="es">sin depender del boca a boca.</span><span data-l="en" lang="en">without relying on word of mouth.</span></i></span>
       </h1>
-      <p class="lede mute rv" style="--d:6;color:#D5D7DE"><span data-l="es">Visitas directas a tu calendario. Tú solo vas a presupuestar.</span><span data-l="en" lang="en">Site visits straight to your calendar. You just show up and quote.</span></p>
-      <div class="ctas rv" style="--d:8">
+      <p class="lede"><span data-l="es">Visitas directas a tu calendario. Tú solo vas a presupuestar.</span><span data-l="en" lang="en">Site visits straight to your calendar. You just show up and quote.</span></p>
+      <div class="ctas">
         <a class="btn pri mag" data-ev="Contact" href="https://wa.me/34689725031?text=Hola%2C%20quiero%20probar%20los%2010%20d%C3%ADas%20gratis%20de%20TENVIO" target="_blank" rel="noopener"><span data-l="es">Prueba 10 días gratis</span><span data-l="en" lang="en">Try 10 days free</span> <svg class="ar" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 10.5 3.5M5 3.5h5.5V9"/></svg></a>
         <a class="btn sec mag" data-ev="Schedule" href="https://calendly.com/tenvioagency/30min" target="_blank" rel="noopener"><span data-l="es">Llamada de 15 min</span><span data-l="en" lang="en">15-min call</span></a>
       </div>
-      <p class="micro mute rv" style="--d:9"><span data-l="es">Te escribimos por WhatsApp. 10 días de gestión gratis (valor 190 €).</span><span data-l="en" lang="en">We reply on WhatsApp. 10 days of free management (worth €190).</span></p>
-      <ul class="ticks rv" style="--d:10">
-        <li><span data-l="es">Especialistas en reformas, en Toledo</span><span data-l="en" lang="en">Renovation specialists in Toledo</span></li>
-        <li><span data-l="es">Cancela con 30 días de preaviso</span><span data-l="en" lang="en">Cancel with 30 days' notice</span></li>
-        <li><span data-l="es">Cuota de instalación única</span><span data-l="en" lang="en">One-time setup fee</span></li>
-        <li><span data-l="es">La inversión en anuncios es aparte y la pagas tú a la plataforma</span><span data-l="en" lang="en">Ad spend is separate and paid by you to the platform</span></li>
-      </ul>
+      <p class="micro"><span data-l="es">Te escribimos por WhatsApp. 10 días de gestión gratis (valor 190 €).</span><span data-l="en" lang="en">We reply on WhatsApp. 10 days of free management (worth €190).</span></p>
     </div>
-    <div class="scene rv" id="scene" style="--d:3">
-      <div class="stage" id="stage">
-        <div class="sun" aria-hidden="true"></div>
-        <svg class="plano" viewBox="0 0 560 600" aria-hidden="true">
-          <g class="cota"><path d="M0 -48H262M0 -54V-42M262 -54V-42"/><text x="131" y="-56">2,62 m</text></g>
-          <g class="cota"><path d="M574 168V420M568 168H580M568 420H580"/><text x="590" y="298" transform="rotate(90 590 298)">2,52 m</text></g>
-          <path id="rutaA" class="ruta" d="M214 236 C 262 252 268 270 316 278"/>
-          <path id="rutaB" class="ruta" d="M450 438 C 440 476 360 490 300 522"/>
-          <path class="ruta" d="M316 278 L 450 438" style="opacity:0"/>
+    <div class="obra" id="obra" role="group" aria-label="Ilustración: una casa en obras. Cada habitación se termina cuando entra una visita en la agenda.">
+      <div class="ob-st">
+        <svg class="ob-bg" viewBox="0 0 760 758" aria-hidden="true">
+          <rect x="600" y="430" width="160" height="328" fill="#2B3BFF"/><rect x="638" y="456" width="26" height="34" fill="#10131A"/><rect x="682" y="456" width="26" height="34" fill="#10131A"/><rect x="726" y="456" width="26" height="34" fill="#10131A"/><rect x="638" y="516" width="26" height="34" fill="#10131A"/><rect x="682" y="516" width="26" height="34" fill="#10131A"/><rect x="726" y="516" width="26" height="34" fill="#10131A"/><rect x="638" y="576" width="26" height="34" fill="#10131A"/><rect x="682" y="576" width="26" height="34" fill="#10131A"/><rect x="726" y="576" width="26" height="34" fill="#10131A"/><rect x="638" y="636" width="26" height="34" fill="#10131A"/><rect x="682" y="636" width="26" height="34" fill="#10131A"/><rect x="726" y="636" width="26" height="34" fill="#10131A"/>
+          <path class="gr" d="M60 46H752M60 66H752M60 66l10-20 10 20M80 66l10-20 10 20M100 66l10-20 10 20M120 66l10-20 10 20M140 66l10-20 10 20M160 66l10-20 10 20M180 66l10-20 10 20M200 66l10-20 10 20M220 66l10-20 10 20M240 66l10-20 10 20M260 66l10-20 10 20M280 66l10-20 10 20M300 66l10-20 10 20M320 66l10-20 10 20M340 66l10-20 10 20M360 66l10-20 10 20M380 66l10-20 10 20M400 66l10-20 10 20M420 66l10-20 10 20M440 66l10-20 10 20M460 66l10-20 10 20M480 66l10-20 10 20M500 66l10-20 10 20M520 66l10-20 10 20M540 66l10-20 10 20M560 66l10-20 10 20M580 66l10-20 10 20M600 66l10-20 10 20M620 66l10-20 10 20M640 66l10-20 10 20M660 66l10-20 10 20M680 66l10-20 10 20M700 66l10-20 10 20M720 66l10-20 10 20M740 66l10-20 10 20"/><path class="gr" d="M672 46V758M696 46V758M672 46l12-34 12 34M684 12L300 46M684 12L752 46M672 66l24 30M696 66l-24 30M672 96l24 30M696 96l-24 30M672 126l24 30M696 126l-24 30M672 156l24 30M696 156l-24 30M672 186l24 30M696 186l-24 30M672 216l24 30M696 216l-24 30M672 246l24 30M696 246l-24 30M672 276l24 30M696 276l-24 30M672 306l24 30M696 306l-24 30M672 336l24 30M696 336l-24 30M672 366l24 30M696 366l-24 30M672 396l24 30M696 396l-24 30M672 426l24 30M696 426l-24 30M672 456l24 30M696 456l-24 30M672 486l24 30M696 486l-24 30M672 516l24 30M696 516l-24 30M672 546l24 30M696 546l-24 30M672 576l24 30M696 576l-24 30M672 606l24 30M696 606l-24 30M672 636l24 30M696 636l-24 30M672 666l24 30M696 666l-24 30M672 696l24 30M696 696l-24 30M672 726l24 30M696 726l-24 30"/><rect x="700" y="66" width="44" height="34" fill="#A9B0FF"/><rect x="664" y="66" width="40" height="30" fill="#F3F2EE" rx="3"/>
+          <g class="gancho" id="gancho"><rect x="306" y="60" width="28" height="12" fill="#F3F2EE"/><path d="M320 72V82" stroke="#F3F2EE" stroke-width="3"/><circle cx="320" cy="112" r="31" fill="#FF4D2E"/><path d="M310 122L330 102M313 102h17v17" fill="none" stroke="#10131A" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <rect x="440" y="182" width="40" height="90" fill="#F3F2EE"/><rect x="434" y="174" width="52" height="12" fill="#FF4D2E"/>
+          <path d="M14 318L320 148L626 318V330H14Z" fill="#FF4D2E"/>
+          <rect x="70" y="328" width="500" height="430" fill="#F3F2EE"/>
         </svg>
-
-        <article class="ad card c1" aria-hidden="true">
-          <div class="hd"><i class="av"></i><span><b data-l="es">Tu empresa</b><b data-l="en" lang="en">Your company</b><small data-l="es">Patrocinado</small><small data-l="en" lang="en">Sponsored</small></span></div>
-          <div class="ph"><div class="tile"></div><div class="tub"></div><div class="mirror"></div><span class="tag3d">3D</span></div>
-          <p><span data-l="es">Reforma tu baño en Toledo. Te lo enseñamos en 3D antes de empezar.</span><span data-l="en" lang="en">Renovate your bathroom in Toledo. See it in 3D before we start.</span></p>
-          <span class="cta"><span data-l="es">Enviar mensaje</span><span data-l="en" lang="en">Send message</span></span>
-          <span class="step">01 · <span data-l="es">Anuncio</span><span data-l="en" lang="en">Ad</span></span>
-        </article>
-
-        <article class="chat card c2" aria-hidden="true">
-          <div class="hd"><i class="av b">L</i><span><b>Lucía</b><small class="on"><span data-l="es">en línea</span><span data-l="en" lang="en">online</span></small></span></div>
-          <div class="msgs" id="msgs">
-            <p class="wm in"><span data-l="es">Hola, ¿cuánto costaría reformar mi baño?</span><span data-l="en" lang="en">Hi, how much would my bathroom cost?</span></p>
-            <p class="wm out"><span data-l="es">¡Hola Lucía! ¿Qué zona y para cuándo?</span><span data-l="en" lang="en">Hi Lucía! Which area and when?</span></p>
-            <p class="wm in"><span data-l="es">Bargas, en febrero.</span><span data-l="en" lang="en">Bargas, in February.</span></p>
-            <p class="wm out"><span data-l="es">¿Te va bien el jueves a las 18:00?</span><span data-l="en" lang="en">Does Thursday 6pm work?</span></p>
-          </div>
-          <span class="step">02 · WhatsApp</span>
-        </article>
-
-        <article class="cal card c3" aria-hidden="true">
-          <div class="hd"><b><span data-l="es">Tu agenda de visitas</span><span data-l="en" lang="en">Your visit calendar</span></b><span class="cnt" id="cnt">+<span id="cntn">0</span>&nbsp;<span data-l="es">esta semana</span><span data-l="en" lang="en">this week</span></span></div>
-          <div class="days" id="days"></div>
-          <span class="step">03 · <span data-l="es">Visita</span><span data-l="en" lang="en">Visit</span></span>
-        </article>
-
-        <div class="ball" id="ball" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#FF4D2E"/><path d="M12 24 L24 12 M14 12 H24 V22" stroke="#10131A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
-        <div class="plus" id="pop" aria-hidden="true">+1 <span data-l="es">visita</span><span data-l="en" lang="en">visit</span></div>
+          <button class="rm rm-buh" type="button" data-r="buh" aria-pressed="true"><span class="rm-in"><svg class="rm-ok" viewBox="0 0 444 135" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="444" height="135" fill="#A9B0FF"/><rect x="0" y="121" width="444" height="14" fill="#10131A"/><circle cx="222" cy="54" r="18" fill="#F3F2EE"/><path class="s" d="M222 36V72M204 54H240" fill="none" stroke="#2B3BFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="150" y="88" width="92" height="7" fill="#10131A" rx="2"/><path class="s" d="M158 95v26M234 95v26" fill="none" stroke="#10131A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="176" y="66" width="36" height="22" fill="#10131A" rx="3"/><rect x="180" y="70" width="28" height="14" fill="#FF4D2E"/><rect x="190" y="88" width="8" height="2" fill="#10131A"/><rect x="256" y="84" width="10" height="37" fill="#FF4D2E" rx="4"/><rect x="256" y="100" width="30" height="8" fill="#FF4D2E" rx="3"/><path class="s" d="M262 108v13M282 108v13" fill="none" stroke="#10131A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="310" y="82" width="60" height="39" fill="#F3F2EE"/><path class="s" d="M310 95h60M310 108h60" fill="none" stroke="#10131A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="92" y="97" width="34" height="24" fill="#FF4D2E" rx="3"/><path class="s" d="M109 97V74M109 88q-11-2-11-13M109 84q11-2 11-13" fill="none" stroke="#10131A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="rm-n"><span data-l="es">Buhardilla</span><span data-l="en" lang="en">Attic</span></span><span class="rm-q" aria-hidden="true"><span data-l="es">¿Se puede habitar mi buhardilla?</span><span data-l="en" lang="en">Can my attic be converted?</span></span></button>
+          <button class="rm rm-ban" type="button" data-r="ban" aria-pressed="true"><span class="rm-in"><svg class="rm-ok" viewBox="0 0 232 206" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="232" height="206" fill="#A9B0FF"/><path class="s" d="M0 34H232" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M0 68H232" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M0 102H232" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M0 136H232" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M39 0V170" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M78 0V170" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M117 0V170" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M156 0V170" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M195 0V170" fill="none" stroke="#C5CAFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="0" y="170" width="232" height="36" fill="#2B3BFF"/><circle cx="62" cy="62" r="29" fill="#FF4D2E"/><circle cx="62" cy="62" r="23" fill="#F3F2EE"/><rect x="34" y="112" width="58" height="12" fill="#F3F2EE" rx="3"/><rect x="40" y="124" width="46" height="46" fill="#10131A"/><rect x="60" y="134" width="6" height="10" fill="#A9B0FF" rx="3"/><path class="s" d="M63 112v-9q0-5 6-5" fill="none" stroke="#10131A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 116h110v22q0 36-34 36h-42q-34 0-34-36z" fill="#F3F2EE"/><rect x="104" y="110" width="122" height="10" fill="#FFFFFF" rx="5"/><path class="s" d="M204 110V70q0-8-9-8h-7" fill="none" stroke="#10131A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="178" y="62" width="20" height="5" fill="#10131A" rx="2"/><rect x="122" y="120" width="26" height="34" fill="#FF4D2E" rx="3"/><rect x="128" y="174" width="10" height="8" fill="#10131A"/><rect x="192" y="174" width="10" height="8" fill="#10131A"/></svg></span><span class="rm-n"><span data-l="es">Baño</span><span data-l="en" lang="en">Bathroom</span></span><span class="rm-q" aria-hidden="true"><span data-l="es">¿Cuánto cuesta reformar un baño?</span><span data-l="en" lang="en">How much is a new bathroom?</span></span></button>
+          <button class="rm rm-dor" type="button" data-r="dor" aria-pressed="true"><span class="rm-in"><svg class="rm-ok" viewBox="0 0 232 206" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="232" height="206" fill="#2B3BFF"/><rect x="0" y="176" width="232" height="30" fill="#10131A"/><rect x="22" y="24" width="64" height="66" fill="#A9B0FF"/><path class="s" d="M54 24V90M22 57H86" fill="none" stroke="#F3F2EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="42" r="9" fill="#F3F2EE"/><rect x="206" y="84" width="12" height="98" fill="#F3F2EE" rx="4"/><rect x="70" y="140" width="140" height="34" fill="#F3F2EE" rx="8"/><path d="M70 140h86v34H78q-8 0-8-8z" fill="#FF4D2E"/><rect x="168" y="122" width="36" height="24" fill="#FFFFFF" rx="8"/><rect x="80" y="174" width="8" height="12" fill="#F3F2EE"/><rect x="196" y="174" width="8" height="12" fill="#F3F2EE"/><path class="s" d="M140 0V30" fill="none" stroke="#F3F2EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 52q0-24 22-24t22 24z" fill="#F3F2EE"/><circle cx="140" cy="55" r="6" fill="#FF4D2E"/><rect x="28" y="150" width="26" height="36" fill="#F3F2EE" rx="3"/><path class="s" d="M34 166h14" fill="none" stroke="#10131A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="36" y="134" width="10" height="16" fill="#FF4D2E" rx="2"/></svg></span><span class="rm-n"><span data-l="es">Dormitorio</span><span data-l="en" lang="en">Bedroom</span></span><span class="rm-q" aria-hidden="true"><span data-l="es">Quiero cambiar el dormitorio</span><span data-l="en" lang="en">I want to redo the bedroom</span></span></button>
+          <button class="rm rm-coc" type="button" data-r="coc" aria-pressed="true"><span class="rm-in"><svg class="rm-ok" viewBox="0 0 232 206" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="232" height="206" fill="#FF4D2E"/><rect x="0" y="176" width="232" height="30" fill="#10131A"/><rect x="10" y="18" width="62" height="46" fill="#F3F2EE" rx="3"/><rect x="160" y="18" width="62" height="46" fill="#F3F2EE" rx="3"/><path class="s" d="M41 18V64M191 18V64" fill="none" stroke="#10131A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 64h56l-12-30h-32z" fill="#10131A"/><rect x="106" y="0" width="20" height="36" fill="#10131A"/><rect x="10" y="116" width="212" height="10" fill="#10131A" rx="2"/><rect x="14" y="126" width="60" height="52" fill="#F3F2EE"/><rect x="158" y="126" width="60" height="52" fill="#F3F2EE"/><rect x="78" y="126" width="76" height="52" fill="#2B3BFF"/><rect x="86" y="138" width="60" height="30" fill="#10131A" rx="4"/><path class="s" d="M88 132h56" fill="none" stroke="#A9B0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M44 126v52M188 126v52" fill="none" stroke="#10131A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="98" y="100" width="28" height="16" fill="#F3F2EE" rx="3"/><path class="s" d="M126 105h14" fill="none" stroke="#F3F2EE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M188 116V96q0-9 9-9t9 9" fill="none" stroke="#10131A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="22" y="94" width="12" height="22" fill="#2B3BFF" rx="2"/><rect x="38" y="86" width="12" height="30" fill="#F3F2EE" rx="2"/></svg></span><span class="rm-n"><span data-l="es">Cocina</span><span data-l="en" lang="en">Kitchen</span></span><span class="rm-q" aria-hidden="true"><span data-l="es">¿Hacéis cocinas?</span><span data-l="en" lang="en">Do you do kitchens?</span></span></button>
+          <button class="rm rm-sal" type="button" data-r="sal" aria-pressed="true"><span class="rm-in"><svg class="rm-ok" viewBox="0 0 232 206" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="0" width="232" height="206" fill="#DAD7CC"/><rect x="0" y="176" width="232" height="30" fill="#2B3BFF"/><rect x="74" y="24" width="76" height="54" fill="#10131A"/><rect x="80" y="30" width="64" height="42" fill="#FF4D2E"/><path d="M80 72l22-26 16 16 10-10 16 20z" fill="#F3F2EE"/><circle cx="128" cy="42" r="6" fill="#F3F2EE"/><rect x="44" y="112" width="128" height="40" fill="#2B3BFF" rx="12"/><rect x="34" y="126" width="24" height="52" fill="#2B3BFF" rx="9"/><rect x="158" y="126" width="24" height="52" fill="#2B3BFF" rx="9"/><rect x="56" y="142" width="104" height="30" fill="#4C59FF" rx="6"/><path class="s" d="M108 144v26" fill="none" stroke="#2B3BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="62" y="124" width="28" height="22" fill="#FF4D2E" rx="5"/><rect x="46" y="176" width="8" height="8" fill="#10131A"/><rect x="162" y="176" width="8" height="8" fill="#10131A"/><path class="s" d="M206 180V76" fill="none" stroke="#10131A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M188 78h36l-9-30h-18z" fill="#FF4D2E"/><rect x="194" y="178" width="24" height="6" fill="#10131A" rx="3"/><rect x="8" y="152" width="22" height="28" fill="#10131A" rx="3"/><path class="s" d="M19 152V112M19 138q-13-3-13-17M19 130q13-3 13-19" fill="none" stroke="#10131A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="106" r="8" fill="#10131A"/></svg></span><span class="rm-n"><span data-l="es">Salón</span><span data-l="en" lang="en">Living room</span></span><span class="rm-q" aria-hidden="true"><span data-l="es">¿Podéis ver mi salón?</span><span data-l="en" lang="en">Could you look at my living room?</span></span></button>
       </div>
-      <p class="cap" role="img" aria-label="Ilustración: un anuncio de reformas lleva a una conversación de WhatsApp que termina en una visita reservada en la agenda"><span data-l="es">Ilustración. Así llega un cliente: anuncio, WhatsApp y visita.</span><span data-l="en" lang="en">Illustration. How a client arrives: ad, WhatsApp, visit.</span></p>
+      <div class="wk"><p><span data-l="es">Visitas de la semana</span><span data-l="en" lang="en">This week&#39;s visits</span></p><div class="wk-g"><div class="wk-d"><b><span data-l="es">L</span><span data-l="en" lang="en">Mon</span></b><span class="wk-s on l" data-w="coc"><em><span data-l="es">Cocina</span><span data-l="en" lang="en">Kitchen</span></em><i>10:00</i></span></div><div class="wk-d"><b><span data-l="es">M</span><span data-l="en" lang="en">Tue</span></b><span class="wk-s on o" data-w="buh"><em><span data-l="es">Buhardilla</span><span data-l="en" lang="en">Attic</span></em><i>17:00</i></span></div><div class="wk-d"><b><span data-l="es">X</span><span data-l="en" lang="en">Wed</span></b><span class="wk-s on b" data-w="ban"><em><span data-l="es">Baño</span><span data-l="en" lang="en">Bathroom</span></em><i>18:00</i></span></div><div class="wk-d"><b><span data-l="es">J</span><span data-l="en" lang="en">Thu</span></b><span class="wk-s on o" data-w="dor"><em><span data-l="es">Dormitorio</span><span data-l="en" lang="en">Bedroom</span></em><i>9:30</i></span></div><div class="wk-d"><b><span data-l="es">V</span><span data-l="en" lang="en">Fri</span></b><span class="wk-s on l" data-w="sal"><em><span data-l="es">Salón</span><span data-l="en" lang="en">Living</span></em><i>12:00</i></span></div></div></div>
+      <p class="cap"><span data-l="es">Ilustración. Pulsa una habitación para verla en plano o terminada.</span><span data-l="en" lang="en">Illustration. Tap a room to see it as a plan or finished.</span></p>
     </div>
+    <ul class="ticks">
+      <li><span data-l="es">Especialistas en reformas, en Toledo</span><span data-l="en" lang="en">Renovation specialists in Toledo</span></li>
+      <li><span data-l="es">Cancela con 30 días de preaviso</span><span data-l="en" lang="en">Cancel with 30 days&#39; notice</span></li>
+      <li><span data-l="es">Cuota de instalación única</span><span data-l="en" lang="en">One-time setup fee</span></li>
+      <li><span data-l="es">La inversión en anuncios es aparte y la pagas tú a la plataforma</span><span data-l="en" lang="en">Ad spend is separate and paid by you to the platform</span></li>
+    </ul>
   </div>
 </section>
 
@@ -1353,48 +1343,18 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>$('hero').classList.add('go'
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv,.rv-h').forEach(el=>io.observe(el));
 
-/* portada: el logo recorre anuncio → WhatsApp → agenda */
-const days=[['L','M','X','J','V'],['Mon','Tue','Wed','Thu','Fri']];
-const jobs=[['Lucía · Baño','Lucía · Bath'],['Javier · Cocina','Javier · Kitchen'],['Marta · Integral','Marta · Full'],['Antonio · Tejado','Antonio · Roof'],['Carmen · Suelos','Carmen · Floors'],['Raúl · Fachada','Raúl · Façade'],['Elena · Baño','Elena · Bath'],['Sergio · Cocina','Sergio · Kitchen']];
-const order=[3,7,1,13,5,9,11,0];
-const daysEl=$('days');
-function buildGrid(){daysEl.textContent='';days[L()].forEach((d,i)=>{const c=document.createElement('div');c.className='day';const h=document.createElement('span');h.textContent=d;c.appendChild(h);for(let k=0;k<3;k++){const s=document.createElement('div');s.className='vs';const ch=document.createElement('div');ch.className='vc';s.appendChild(ch);c.appendChild(s)}daysEl.appendChild(c)})}
-buildGrid();
-const slotsAt=i=>{const d=daysEl.children[i%5];return d?d.querySelectorAll('.vs')[Math.floor(i/5)]:null};
-let filled=0;
-function land(){
-  if(filled>=order.length){daysEl.querySelectorAll('.vs').forEach(s=>s.classList.remove('f'));filled=0}
-  const s=slotsAt(order[filled]);if(!s)return;const j=jobs[filled],c=s.querySelector('.vc');
-  c.textContent=j[L()];c.className='vc'+(filled%3===1?' alt':filled%3===2?' dk':'');s.classList.add('f');
-  filled++;$('cntn').textContent=filled;const cn=$('cnt');cn.classList.add('bump');setTimeout(()=>cn.classList.remove('bump'),250);
-  const p=$('pop');p.classList.remove('on');void p.offsetWidth;p.classList.add('on')}
-const msgs=[...document.querySelectorAll('#msgs .wm')];
-const showMsgs=n=>msgs.forEach((m,i)=>m.classList.toggle('show',i<n));
-/* escala de la escena al ancho disponible */
-const scene=$('scene'),stage=$('stage');
-const fit=()=>{const w=scene.clientWidth;stage.style.setProperty('--s',Math.min(1,w/600).toFixed(3))};
-fit();addEventListener('resize',fit);
-const ball=$('ball'),A=$('rutaA'),B=$('rutaB');
-const CAN=CSS.supports('offset-path','path("M0 0")')&&ball.animate;
-if(RM||!CAN){showMsgs(4);for(let i=0;i<4;i++)land();if(CAN){ball.style.offsetPath=`path("${B.getAttribute('d')}")`;ball.style.offsetDistance='100%'}else ball.hidden=true}
-else{
-  const T=7200,pa=`path("${A.getAttribute('d')}")`,pb=`path("${B.getAttribute('d')}")`,ease='cubic-bezier(.65,0,.35,1)';
-  const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-  const run=async()=>{
-    showMsgs(0);ball.style.offsetPath=pa;
-    await ball.animate([{offsetDistance:'0%',scale:.6,opacity:0},{offsetDistance:'0%',scale:1,opacity:1,offset:.25},{offsetDistance:'100%',scale:1,opacity:1}],{duration:1100,easing:ease,fill:'forwards'}).finished;
-    for(let i=1;i<=4;i++){showMsgs(i);await sleep(650)}
-    ball.style.offsetPath=pb;
-    await ball.animate([{offsetDistance:'0%'},{offsetDistance:'100%'}],{duration:1000,easing:ease,fill:'forwards'}).finished;
-    await ball.animate([{scale:'1 1'},{scale:'1.18 .82',offset:.3},{scale:'.94 1.06',offset:.65},{scale:'1 1'}],{duration:420,easing:'ease-out'}).finished;
-    land();await sleep(1500);
-    await ball.animate([{opacity:1,scale:1},{opacity:0,scale:.6}],{duration:300,easing:'ease-in',fill:'forwards'}).finished;
-    await sleep(250);run()};
-  const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!stage.dataset.go){stage.dataset.go=1;run()}});io.observe(stage);
-}
-
-/* inclinación de la escena con el ratón */
-if(HOVER&&!RM){$('hero').addEventListener('pointermove',e=>{const r=scene.getBoundingClientRect();const x=(e.clientX-(r.left+r.width/2))/r.width,y=(e.clientY-(r.top+r.height/2))/r.height;stage.style.rotate='';stage.style.transform=`perspective(1000px) rotateX(${(-y*6).toFixed(2)}deg) rotateY(${(x*8).toFixed(2)}deg)`});$('hero').addEventListener('pointerleave',()=>stage.style.transform='')}
+/* portada: cada visita que entra termina una habitación */
+{const ob=$('obra'),rs=[...ob.querySelectorAll('.rm')],by=k=>rs.find(r=>r.dataset.r===k),gan=$('gancho');
+rs.forEach(r=>{const c=r.querySelector('.rm-ok').cloneNode(true);c.setAttribute('class','rm-pl');r.querySelector('.rm-in').prepend(c)});
+const set=(r,v)=>{r.setAttribute('aria-pressed',v);ob.querySelector('[data-w="'+r.dataset.r+'"]').classList.toggle('on',v)};
+const GX={buh:0,ban:-130,dor:130,coc:-190,sal:190};let tm=[];
+const ask=r=>{rs.forEach(x=>x.classList.toggle('q',x===r));gan.style.transform='translateX('+GX[r.dataset.r]+'px)'};
+const stop=()=>{tm.forEach(clearTimeout);tm=[];rs.forEach(x=>x.classList.remove('q'))};
+if(!RM){rs.forEach(r=>set(r,false));
+  const run=()=>{let t=500;['ban','coc','sal','dor','buh'].forEach((k,i)=>{const r=by(k);tm.push(setTimeout(()=>ask(r),t));t+=i?1050:1350;tm.push(setTimeout(()=>set(r,true),t));t+=650;tm.push(setTimeout(()=>r.classList.remove('q'),t-150))});tm.push(setTimeout(()=>{gan.style.transform='';tm=[]},t))};
+  const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();run()}},{threshold:.15});o.observe(ob)}
+rs.forEach(r=>r.addEventListener('click',()=>{if(tm.length){stop();rs.forEach(x=>{if(x!==r)set(x,true)})}
+  const v=r.getAttribute('aria-pressed')!=='true';set(r,v);if(v){ask(r);tm=[setTimeout(stop,1500)]}else stop()}))}
 
 /* botones magnéticos y foco en tarjetas */
 if(HOVER&&!RM){
@@ -1464,7 +1424,6 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('op
 
 /* idioma con transición */
 function applyLang(){root.lang=lang;try{localStorage.setItem('tv-lang',lang)}catch(e){}$('bin').placeholder=lang==='es'?'Escribe tu pregunta':'Type your question';
-  buildGrid();const keep=filled;filled=0;waitReset=0;for(let i=0;i<keep;i++){const s=slots()[order[i]];const c=s.querySelector('.ch');c.textContent=innerWidth>480?jobs[i][L()]:jobs[i][L()].split(' · ')[1];c.classList.toggle('alt',i%3===1);c.classList.toggle('bl',i%3===2);s.classList.add('f')}filled=keep;
   calc();renderBot()}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=lang==='es'?'en':'es';if(document.startViewTransition&&!RM)document.startViewTransition(applyLang);else applyLang()}));
 

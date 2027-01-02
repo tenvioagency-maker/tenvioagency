@@ -31,7 +31,7 @@ Quien pide presupuesto de una reforma suele escribir a tres empresas y se queda 
 ## Precios y condiciones
 
 - Prueba gratis: 10 días de gestión de Meta Ads (valor 190 €) y análisis gratuito.
-- Tres paquetes mensuales (Mínimo, Medio y Máximo) con precio a medida, más una cuota de instalación única. Precios sin IVA.
+- Tres paquetes mensuales (Mínimo, Medio y Máximo) con precio a medida, más una cuota de instalación única. Precios con IVA incluido.
 - Sin permanencia larga: se cancela con 30 días de preaviso.
 - La inversión en anuncios es aparte y se paga directamente a Meta. Recomendación: entre 500 y 1.000 € al mes.
 - No se garantizan resultados: se construye el sistema y se optimiza cada mes. Fases: construir (meses 1–2), optimizar (meses 3–6) y acumular (desde el mes 6).
